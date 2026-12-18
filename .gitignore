@@ -1,5 +1,7 @@
 node_modules/
 .next/
+.wrangler/
+.open-next/
 out/
 .vercel/
 *.tsbuildinfo
