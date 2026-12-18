@@ -1,0 +1,1268 @@
+[
+  {
+    "id": "qrMNdLNOe",
+    "type": "FrameNode",
+    "name": "Services",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "UWuBT2eia",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "PFEAy8Cgv",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "end",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "kcn542gs3",
+                "type": "FrameNode",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.5fr",
+                "children": [
+                  {
+                    "id": "YediXGyKe",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "BpAIawRZt",
+                        "type": "FrameNode",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "yJA2_CfMQ",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Soluções contábeis",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:yJA2_CfMQ:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:yJA2_CfMQ:0:0",
+                                "type": "TextRun",
+                                "text": "Soluções contábeis",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "V61Yoixe7",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Tudo que sua empresa precisa em um só lugar.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:V61Yoixe7:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:V61Yoixe7:0:0",
+                            "type": "TextRun",
+                            "text": "Tudo que sua empresa precisa ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:V61Yoixe7:0:1",
+                            "type": "TextRun",
+                            "text": "em um só lugar.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "y7HFL3sQw",
+                "type": "FrameNode",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VssWQCMUq",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "380px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Da primeira ideia à rotina de uma empresa em crescimento. Quatro frentes conectadas para organizar, simplificar e apoiar decisões melhores.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VssWQCMUq:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:VssWQCMUq:0:0",
+                            "type": "TextRun",
+                            "text": "Da primeira ideia à rotina de uma empresa em crescimento. Quatro frentes conectadas para organizar, simplificar e apoiar decisões melhores.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "icualVz6I",
+            "type": "FrameNode",
+            "name": "Service List",
+            "collectionList": {
+              "collection": "RCzKWhqpc",
+              "repeatedDescendantId": "tBPmHuB9q",
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "xqo8r1tf_",
+                    "providerId": "icualVz6I"
+                  },
+                  "direction": "asc"
+                }
+              ]
+            },
+            "gap": "8px",
+            "gridAlignment": "start",
+            "gridColumnCount": 3,
+            "gridColumnMinWidth": "50px",
+            "height": "auto",
+            "layout": "grid",
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "tBPmHuB9q",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Service Card",
+                "paginationVariants": null,
+                "component": "BJFTQvifP",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__cU3H4lRjG": {
+                  "type": "reference",
+                  "id": "Sfgu2RED6",
+                  "providerId": "icualVz6I"
+                },
+                "$control__nDQDB4leo": {
+                  "type": "reference",
+                  "id": "uw0Hr7yEY",
+                  "providerId": "icualVz6I"
+                },
+                "$control__dXOfZcf_Z": {
+                  "type": "reference",
+                  "id": "YYWejARfS",
+                  "providerId": "icualVz6I"
+                },
+                "$control__J5xlx3PIx": {
+                  "href": "/services/:RCzKWhqpc",
+                  "collectionItem": {
+                    "type": "reference",
+                    "id": "tn0G8IiBw",
+                    "providerId": "icualVz6I"
+                  }
+                },
+                "$control__svcIconImg": {
+                  "type": "reference",
+                  "id": "k9SvcIcon",
+                  "providerId": "icualVz6I"
+                }
+              }
+            ]
+          },
+          {
+            "id": "hTwoqmgOq",
+            "type": "FrameNode",
+            "gap": "0px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "center",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "AoYXdyO3j",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Button",
+                "paginationVariants": null,
+                "component": "zQFLIJJh9",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "auto",
+                "$control__variant": "h9wYzz5lo",
+                "$control__bNkEyTSCI": "Ver Todos os Serviços",
+                "$control__mLChxkvv0": "/services"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aUJduosaLqrMNdLNOe",
+    "type": "FrameNode",
+    "name": "Services",
+    "$originalId": "qrMNdLNOe",
+    "$replicaId": "aUJduosaL",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLUWuBT2eia",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "UWuBT2eia",
+        "$replicaId": "aUJduosaL",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLPFEAy8Cgv",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "$originalId": "PFEAy8Cgv",
+            "$replicaId": "aUJduosaL",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "end",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLkcn542gs3",
+                "type": "FrameNode",
+                "$originalId": "kcn542gs3",
+                "$replicaId": "aUJduosaL",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.5fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLYediXGyKe",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "YediXGyKe",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLBpAIawRZt",
+                        "type": "FrameNode",
+                        "$originalId": "BpAIawRZt",
+                        "$replicaId": "aUJduosaL",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "aUJduosaLyJA2_CfMQ",
+                        "type": "RichTextNode",
+                        "$originalId": "yJA2_CfMQ",
+                        "$replicaId": "aUJduosaL",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Soluções contábeis",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLyJA2_CfMQ:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLyJA2_CfMQ:0:0",
+                                "type": "TextRun",
+                                "text": "Soluções contábeis",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLV61Yoixe7",
+                    "type": "RichTextNode",
+                    "$originalId": "V61Yoixe7",
+                    "$replicaId": "aUJduosaL",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Tudo que sua empresa precisa em um só lugar.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLV61Yoixe7:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLV61Yoixe7:0:0",
+                            "type": "TextRun",
+                            "text": "Tudo que sua empresa precisa ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:aUJduosaLV61Yoixe7:0:1",
+                            "type": "TextRun",
+                            "text": "em um só lugar.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLy7HFL3sQw",
+                "type": "FrameNode",
+                "$originalId": "y7HFL3sQw",
+                "$replicaId": "aUJduosaL",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLVssWQCMUq",
+                    "type": "RichTextNode",
+                    "$originalId": "VssWQCMUq",
+                    "$replicaId": "aUJduosaL",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "380px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Da primeira ideia à rotina de uma empresa em crescimento. Quatro frentes conectadas para organizar, simplificar e apoiar decisões melhores.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLVssWQCMUq:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLVssWQCMUq:0:0",
+                            "type": "TextRun",
+                            "text": "Da primeira ideia à rotina de uma empresa em crescimento. Quatro frentes conectadas para organizar, simplificar e apoiar decisões melhores.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aUJduosaLicualVz6I",
+            "type": "FrameNode",
+            "name": "Service List",
+            "$originalId": "icualVz6I",
+            "$replicaId": "aUJduosaL",
+            "collectionList": {
+              "collection": "RCzKWhqpc",
+              "repeatedDescendantId": "tBPmHuB9q",
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "xqo8r1tf_",
+                    "providerId": "aUJduosaLicualVz6I"
+                  },
+                  "direction": "asc"
+                }
+              ]
+            },
+            "gap": "8px",
+            "gridAlignment": "start",
+            "gridColumnCount": 2,
+            "gridColumnMinWidth": "50px",
+            "height": "auto",
+            "layout": "grid",
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLtBPmHuB9q",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Service Card",
+                "$originalId": "tBPmHuB9q",
+                "$replicaId": "aUJduosaL",
+                "paginationVariants": null,
+                "component": "BJFTQvifP",
+                "height": "380px",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__cU3H4lRjG": {
+                  "type": "reference",
+                  "id": "Sfgu2RED6",
+                  "providerId": "icualVz6I"
+                },
+                "$control__nDQDB4leo": {
+                  "type": "reference",
+                  "id": "uw0Hr7yEY",
+                  "providerId": "icualVz6I"
+                },
+                "$control__dXOfZcf_Z": {
+                  "type": "reference",
+                  "id": "YYWejARfS",
+                  "providerId": "icualVz6I"
+                },
+                "$control__J5xlx3PIx": {
+                  "href": "/services/:RCzKWhqpc",
+                  "collectionItem": {
+                    "type": "reference",
+                    "id": "tn0G8IiBw",
+                    "providerId": "icualVz6I"
+                  }
+                },
+                "$control__svcIconImg": {
+                  "type": "reference",
+                  "id": "k9SvcIcon",
+                  "providerId": "icualVz6I"
+                }
+              }
+            ]
+          },
+          {
+            "id": "aUJduosaLhTwoqmgOq",
+            "type": "FrameNode",
+            "$originalId": "hTwoqmgOq",
+            "$replicaId": "aUJduosaL",
+            "gap": "0px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "center",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLAoYXdyO3j",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Button",
+                "$originalId": "AoYXdyO3j",
+                "$replicaId": "aUJduosaL",
+                "paginationVariants": null,
+                "component": "zQFLIJJh9",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "auto",
+                "$control__variant": "h9wYzz5lo",
+                "$control__bNkEyTSCI": "Ver Todos os Serviços",
+                "$control__mLChxkvv0": "/services"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VFRN02zstqrMNdLNOe",
+    "type": "FrameNode",
+    "name": "Services",
+    "$originalId": "qrMNdLNOe",
+    "$replicaId": "VFRN02zst",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zstUWuBT2eia",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "UWuBT2eia",
+        "$replicaId": "VFRN02zst",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zstPFEAy8Cgv",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "$originalId": "PFEAy8Cgv",
+            "$replicaId": "VFRN02zst",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "20px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstkcn542gs3",
+                "type": "FrameNode",
+                "$originalId": "kcn542gs3",
+                "$replicaId": "VFRN02zst",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstYediXGyKe",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "YediXGyKe",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstBpAIawRZt",
+                        "type": "FrameNode",
+                        "$originalId": "BpAIawRZt",
+                        "$replicaId": "VFRN02zst",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "VFRN02zstyJA2_CfMQ",
+                        "type": "RichTextNode",
+                        "$originalId": "yJA2_CfMQ",
+                        "$replicaId": "VFRN02zst",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Soluções contábeis",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstyJA2_CfMQ:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstyJA2_CfMQ:0:0",
+                                "type": "TextRun",
+                                "text": "Soluções contábeis",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstV61Yoixe7",
+                    "type": "RichTextNode",
+                    "$originalId": "V61Yoixe7",
+                    "$replicaId": "VFRN02zst",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Tudo que sua empresa precisa em um só lugar.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstV61Yoixe7:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstV61Yoixe7:0:0",
+                            "type": "TextRun",
+                            "text": "Tudo que sua empresa precisa ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:VFRN02zstV61Yoixe7:0:1",
+                            "type": "TextRun",
+                            "text": "em um só lugar.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zsty7HFL3sQw",
+                "type": "FrameNode",
+                "$originalId": "y7HFL3sQw",
+                "$replicaId": "VFRN02zst",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstVssWQCMUq",
+                    "type": "RichTextNode",
+                    "$originalId": "VssWQCMUq",
+                    "$replicaId": "VFRN02zst",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "380px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Da primeira ideia à rotina de uma empresa em crescimento. Quatro frentes conectadas para organizar, simplificar e apoiar decisões melhores.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstVssWQCMUq:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstVssWQCMUq:0:0",
+                            "type": "TextRun",
+                            "text": "Da primeira ideia à rotina de uma empresa em crescimento. Quatro frentes conectadas para organizar, simplificar e apoiar decisões melhores.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "VFRN02zsticualVz6I",
+            "type": "FrameNode",
+            "name": "Service List",
+            "$originalId": "icualVz6I",
+            "$replicaId": "VFRN02zst",
+            "collectionList": {
+              "collection": "RCzKWhqpc",
+              "repeatedDescendantId": "tBPmHuB9q",
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "xqo8r1tf_",
+                    "providerId": "VFRN02zsticualVz6I"
+                  },
+                  "direction": "asc"
+                }
+              ]
+            },
+            "gap": "8px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zsttBPmHuB9q",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Service Card",
+                "$originalId": "tBPmHuB9q",
+                "$replicaId": "VFRN02zst",
+                "paginationVariants": null,
+                "component": "BJFTQvifP",
+                "height": "300px",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__cU3H4lRjG": {
+                  "type": "reference",
+                  "id": "Sfgu2RED6",
+                  "providerId": "icualVz6I"
+                },
+                "$control__nDQDB4leo": {
+                  "type": "reference",
+                  "id": "uw0Hr7yEY",
+                  "providerId": "icualVz6I"
+                },
+                "$control__dXOfZcf_Z": {
+                  "type": "reference",
+                  "id": "YYWejARfS",
+                  "providerId": "icualVz6I"
+                },
+                "$control__J5xlx3PIx": {
+                  "href": "/services/:RCzKWhqpc",
+                  "collectionItem": {
+                    "type": "reference",
+                    "id": "tn0G8IiBw",
+                    "providerId": "icualVz6I"
+                  }
+                },
+                "$control__svcIconImg": {
+                  "type": "reference",
+                  "id": "k9SvcIcon",
+                  "providerId": "icualVz6I"
+                }
+              }
+            ]
+          },
+          {
+            "id": "VFRN02zsthTwoqmgOq",
+            "type": "FrameNode",
+            "$originalId": "hTwoqmgOq",
+            "$replicaId": "VFRN02zst",
+            "gap": "0px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "center",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstAoYXdyO3j",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Button",
+                "$originalId": "AoYXdyO3j",
+                "$replicaId": "VFRN02zst",
+                "paginationVariants": null,
+                "component": "zQFLIJJh9",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "auto",
+                "$control__variant": "h9wYzz5lo",
+                "$control__bNkEyTSCI": "Ver Todos os Serviços",
+                "$control__mLChxkvv0": "/services"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

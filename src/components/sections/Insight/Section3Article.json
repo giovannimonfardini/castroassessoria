@@ -1,0 +1,227 @@
+[
+  {
+    "id": "RZCf5mn9d",
+    "type": "FrameNode",
+    "name": "Article",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "120px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "xQ4gvzKw6",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "48px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "760px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "AoY_YnBhI",
+            "type": "RichTextNode",
+            "name": "Content",
+            "height": "auto",
+            "linkStylePreset": "R3FInZlZZ",
+            "paragraphSpacing": 24,
+            "position": "relative",
+            "stylePresetHeading1": "y2iu9L80B",
+            "stylePresetHeading2": "q9rzvvkNQ",
+            "stylePresetHeading3": "dTRnZivmW",
+            "stylePresetParagraph": "P9mGYxmzR",
+            "text": {
+              "type": "reference",
+              "id": "BFe_ab07n",
+              "providerId": "zEIFm2hI2"
+            },
+            "width": "1fr"
+          },
+          {
+            "id": "xQ4gvzKw6-source",
+            "type": "RichTextNode",
+            "name": "Fonte",
+            "text": {
+              "type": "reference",
+              "id": "sourceLabel"
+            },
+            "link": {
+              "type": "reference",
+              "id": "source"
+            },
+            "textStylePreset": "P9mGYxmzR",
+            "width": "auto",
+            "height": "auto"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lHPRKCxyqRZCf5mn9d",
+    "type": "FrameNode",
+    "name": "Article",
+    "$originalId": "RZCf5mn9d",
+    "$replicaId": "lHPRKCxyq",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "88px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "lHPRKCxyqxQ4gvzKw6",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "xQ4gvzKw6",
+        "$replicaId": "lHPRKCxyq",
+        "gap": "48px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "760px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "lHPRKCxyqAoY_YnBhI",
+            "type": "RichTextNode",
+            "name": "Content",
+            "$originalId": "AoY_YnBhI",
+            "$replicaId": "lHPRKCxyq",
+            "height": "auto",
+            "linkStylePreset": "R3FInZlZZ",
+            "paragraphSpacing": 24,
+            "position": "relative",
+            "stylePresetHeading1": "y2iu9L80B",
+            "stylePresetHeading2": "q9rzvvkNQ",
+            "stylePresetHeading3": "dTRnZivmW",
+            "stylePresetParagraph": "P9mGYxmzR",
+            "text": {
+              "type": "reference",
+              "id": "BFe_ab07n",
+              "providerId": "zEIFm2hI2"
+            },
+            "width": "1fr"
+          },
+          {
+            "id": "lHPRKCxyqxQ4gvzKw6-source",
+            "type": "RichTextNode",
+            "name": "Fonte",
+            "text": {
+              "type": "reference",
+              "id": "sourceLabel"
+            },
+            "link": {
+              "type": "reference",
+              "id": "source"
+            },
+            "textStylePreset": "P9mGYxmzR",
+            "width": "auto",
+            "height": "auto"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "JL8699IcSRZCf5mn9d",
+    "type": "FrameNode",
+    "name": "Article",
+    "$originalId": "RZCf5mn9d",
+    "$replicaId": "JL8699IcS",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "64px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "JL8699IcSxQ4gvzKw6",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "xQ4gvzKw6",
+        "$replicaId": "JL8699IcS",
+        "gap": "32px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "760px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "JL8699IcSAoY_YnBhI",
+            "type": "RichTextNode",
+            "name": "Content",
+            "$originalId": "AoY_YnBhI",
+            "$replicaId": "JL8699IcS",
+            "height": "auto",
+            "linkStylePreset": "R3FInZlZZ",
+            "paragraphSpacing": 24,
+            "position": "relative",
+            "stylePresetHeading1": "y2iu9L80B",
+            "stylePresetHeading2": "q9rzvvkNQ",
+            "stylePresetHeading3": "dTRnZivmW",
+            "stylePresetParagraph": "P9mGYxmzR",
+            "text": {
+              "type": "reference",
+              "id": "BFe_ab07n",
+              "providerId": "zEIFm2hI2"
+            },
+            "width": "1fr"
+          },
+          {
+            "id": "JL8699IcSxQ4gvzKw6-source",
+            "type": "RichTextNode",
+            "name": "Fonte",
+            "text": {
+              "type": "reference",
+              "id": "sourceLabel"
+            },
+            "link": {
+              "type": "reference",
+              "id": "source"
+            },
+            "textStylePreset": "P9mGYxmzR",
+            "width": "auto",
+            "height": "auto"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1878 @@
+[
+  {
+    "id": "QLwqbJuIK",
+    "type": "FrameNode",
+    "name": "Trusted By",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "QlF87Lq_i",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "24px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "E3fQRTgmn",
+            "type": "FrameNode",
+            "gap": "48px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "uq1F7PXYT",
+                "type": "RichTextNode",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "g8vrV8_v2",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "A confiança de equipes que constroem o futuro.",
+                "width": "200px",
+                "children": [
+                  {
+                    "id": "v:uq1F7PXYT:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "children": [
+                      {
+                        "id": "v:uq1F7PXYT:0:0",
+                        "type": "TextRun",
+                        "text": "A confiança de equipes que constroem o futuro.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "zAdgIZME8",
+                "type": "FrameNode",
+                "name": "Logo Ticker",
+                "gap": "72px",
+                "height": "40px",
+                "layout": "stack",
+                "masks": [
+                  {
+                    "mask": "linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 12%, rgba(0,0,0,1) 88%, rgba(0,0,0,0) 100%)",
+                    "maskComposite": "add",
+                    "maskMode": "luminance",
+                    "maskResize": "cover",
+                    "maskRepeat": "no-repeat",
+                    "maskPosition": "center"
+                  }
+                ],
+                "overflow": "clip",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "tickerEffect": {
+                  "velocity": 45,
+                  "hoverModifier": "50%",
+                  "directionModifier": "default",
+                  "draggable": false
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "e5JjdzOPG",
+                    "type": "FrameNode",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "TnV3ZlLiR",
+                        "type": "IconNode",
+                        "icon": "Star Four",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "vUEMOYQ2d",
+                        "type": "RichTextNode",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "NOVA",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:vUEMOYQ2d:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:vUEMOYQ2d:0:0",
+                                "type": "TextRun",
+                                "text": "NOVA",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "tnoMFrKkA",
+                    "type": "FrameNode",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "Enc62d6HI",
+                        "type": "IconNode",
+                        "icon": "Triangle",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "E16BCbJOc",
+                        "type": "RichTextNode",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "VERTEX",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:E16BCbJOc:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:E16BCbJOc:0:0",
+                                "type": "TextRun",
+                                "text": "VERTEX",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "XCWgDGHVL",
+                    "type": "FrameNode",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "uMJB7u56a",
+                        "type": "IconNode",
+                        "icon": "Circle",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "YlSh6yjsM",
+                        "type": "RichTextNode",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "AUREL",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:YlSh6yjsM:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:YlSh6yjsM:0:0",
+                                "type": "TextRun",
+                                "text": "AUREL",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rq2NQuGXD",
+                    "type": "FrameNode",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "vQPE95Ddu",
+                        "type": "IconNode",
+                        "icon": "Compass",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "KU0t5QNoP",
+                        "type": "RichTextNode",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "NORTH",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:KU0t5QNoP:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:KU0t5QNoP:0:0",
+                                "type": "TextRun",
+                                "text": "NORTH",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "oAR3xiAdf",
+                    "type": "FrameNode",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "kbhBwhcDy",
+                        "type": "IconNode",
+                        "icon": "Hexagon",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "ulABnudPK",
+                        "type": "RichTextNode",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "MONO",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:ulABnudPK:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:ulABnudPK:0:0",
+                                "type": "TextRun",
+                                "text": "MONO",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "tfca8neDD",
+                    "type": "FrameNode",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "FP7QYzuTG",
+                        "type": "IconNode",
+                        "icon": "Diamond",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "BxkAQvk4a",
+                        "type": "RichTextNode",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "VANTA",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:BxkAQvk4a:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:BxkAQvk4a:0:0",
+                                "type": "TextRun",
+                                "text": "VANTA",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "visible": false
+  },
+  {
+    "id": "aUJduosaLQLwqbJuIK",
+    "type": "FrameNode",
+    "name": "Trusted By",
+    "$originalId": "QLwqbJuIK",
+    "$replicaId": "aUJduosaL",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "44px 32px 44px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLQlF87Lq_i",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "QlF87Lq_i",
+        "$replicaId": "aUJduosaL",
+        "gap": "24px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLE3fQRTgmn",
+            "type": "FrameNode",
+            "$originalId": "E3fQRTgmn",
+            "$replicaId": "aUJduosaL",
+            "gap": "48px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLuq1F7PXYT",
+                "type": "RichTextNode",
+                "$originalId": "uq1F7PXYT",
+                "$replicaId": "aUJduosaL",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "g8vrV8_v2",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "A confiança de equipes que constroem o futuro.",
+                "width": "200px",
+                "children": [
+                  {
+                    "id": "v:aUJduosaLuq1F7PXYT:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLuq1F7PXYT:0:0",
+                        "type": "TextRun",
+                        "text": "A confiança de equipes que constroem o futuro.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLzAdgIZME8",
+                "type": "FrameNode",
+                "name": "Logo Ticker",
+                "$originalId": "zAdgIZME8",
+                "$replicaId": "aUJduosaL",
+                "gap": "72px",
+                "height": "40px",
+                "layout": "stack",
+                "masks": [
+                  {
+                    "mask": "linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 12%, rgba(0,0,0,1) 88%, rgba(0,0,0,0) 100%)",
+                    "maskComposite": "add",
+                    "maskMode": "luminance",
+                    "maskResize": "cover",
+                    "maskRepeat": "no-repeat",
+                    "maskPosition": "center"
+                  }
+                ],
+                "overflow": "clip",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "tickerEffect": {
+                  "velocity": 45,
+                  "hoverModifier": "50%",
+                  "directionModifier": "default",
+                  "draggable": false
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLe5JjdzOPG",
+                    "type": "FrameNode",
+                    "$originalId": "e5JjdzOPG",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLTnV3ZlLiR",
+                        "type": "IconNode",
+                        "icon": "Star Four",
+                        "$originalId": "TnV3ZlLiR",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "aUJduosaLvUEMOYQ2d",
+                        "type": "RichTextNode",
+                        "$originalId": "vUEMOYQ2d",
+                        "$replicaId": "aUJduosaL",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "NOVA",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLvUEMOYQ2d:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLvUEMOYQ2d:0:0",
+                                "type": "TextRun",
+                                "text": "NOVA",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLtnoMFrKkA",
+                    "type": "FrameNode",
+                    "$originalId": "tnoMFrKkA",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLEnc62d6HI",
+                        "type": "IconNode",
+                        "icon": "Triangle",
+                        "$originalId": "Enc62d6HI",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "aUJduosaLE16BCbJOc",
+                        "type": "RichTextNode",
+                        "$originalId": "E16BCbJOc",
+                        "$replicaId": "aUJduosaL",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "VERTEX",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLE16BCbJOc:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLE16BCbJOc:0:0",
+                                "type": "TextRun",
+                                "text": "VERTEX",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLXCWgDGHVL",
+                    "type": "FrameNode",
+                    "$originalId": "XCWgDGHVL",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLuMJB7u56a",
+                        "type": "IconNode",
+                        "icon": "Circle",
+                        "$originalId": "uMJB7u56a",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "aUJduosaLYlSh6yjsM",
+                        "type": "RichTextNode",
+                        "$originalId": "YlSh6yjsM",
+                        "$replicaId": "aUJduosaL",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "AUREL",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLYlSh6yjsM:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLYlSh6yjsM:0:0",
+                                "type": "TextRun",
+                                "text": "AUREL",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLrq2NQuGXD",
+                    "type": "FrameNode",
+                    "$originalId": "rq2NQuGXD",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLvQPE95Ddu",
+                        "type": "IconNode",
+                        "icon": "Compass",
+                        "$originalId": "vQPE95Ddu",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "aUJduosaLKU0t5QNoP",
+                        "type": "RichTextNode",
+                        "$originalId": "KU0t5QNoP",
+                        "$replicaId": "aUJduosaL",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "NORTH",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLKU0t5QNoP:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLKU0t5QNoP:0:0",
+                                "type": "TextRun",
+                                "text": "NORTH",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLoAR3xiAdf",
+                    "type": "FrameNode",
+                    "$originalId": "oAR3xiAdf",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLkbhBwhcDy",
+                        "type": "IconNode",
+                        "icon": "Hexagon",
+                        "$originalId": "kbhBwhcDy",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "aUJduosaLulABnudPK",
+                        "type": "RichTextNode",
+                        "$originalId": "ulABnudPK",
+                        "$replicaId": "aUJduosaL",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "MONO",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLulABnudPK:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLulABnudPK:0:0",
+                                "type": "TextRun",
+                                "text": "MONO",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLtfca8neDD",
+                    "type": "FrameNode",
+                    "$originalId": "tfca8neDD",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLFP7QYzuTG",
+                        "type": "IconNode",
+                        "icon": "Diamond",
+                        "$originalId": "FP7QYzuTG",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "aUJduosaLBxkAQvk4a",
+                        "type": "RichTextNode",
+                        "$originalId": "BxkAQvk4a",
+                        "$replicaId": "aUJduosaL",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "VANTA",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLBxkAQvk4a:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLBxkAQvk4a:0:0",
+                                "type": "TextRun",
+                                "text": "VANTA",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "visible": false
+  },
+  {
+    "id": "VFRN02zstQLwqbJuIK",
+    "type": "FrameNode",
+    "name": "Trusted By",
+    "$originalId": "QLwqbJuIK",
+    "$replicaId": "VFRN02zst",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "36px 20px 36px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zstQlF87Lq_i",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "QlF87Lq_i",
+        "$replicaId": "VFRN02zst",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zstE3fQRTgmn",
+            "type": "FrameNode",
+            "$originalId": "E3fQRTgmn",
+            "$replicaId": "VFRN02zst",
+            "gap": "24px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstuq1F7PXYT",
+                "type": "RichTextNode",
+                "$originalId": "uq1F7PXYT",
+                "$replicaId": "VFRN02zst",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "g8vrV8_v2",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "A confiança de equipes que constroem o futuro.",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:VFRN02zstuq1F7PXYT:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstuq1F7PXYT:0:0",
+                        "type": "TextRun",
+                        "text": "A confiança de equipes que constroem o futuro.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstzAdgIZME8",
+                "type": "FrameNode",
+                "name": "Logo Ticker",
+                "$originalId": "zAdgIZME8",
+                "$replicaId": "VFRN02zst",
+                "gap": "72px",
+                "height": "40px",
+                "layout": "stack",
+                "masks": [
+                  {
+                    "mask": "linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 12%, rgba(0,0,0,1) 88%, rgba(0,0,0,0) 100%)",
+                    "maskComposite": "add",
+                    "maskMode": "luminance",
+                    "maskResize": "cover",
+                    "maskRepeat": "no-repeat",
+                    "maskPosition": "center"
+                  }
+                ],
+                "overflow": "clip",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "tickerEffect": {
+                  "velocity": 45,
+                  "hoverModifier": "50%",
+                  "directionModifier": "default",
+                  "draggable": false
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zste5JjdzOPG",
+                    "type": "FrameNode",
+                    "$originalId": "e5JjdzOPG",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstTnV3ZlLiR",
+                        "type": "IconNode",
+                        "icon": "Star Four",
+                        "$originalId": "TnV3ZlLiR",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "VFRN02zstvUEMOYQ2d",
+                        "type": "RichTextNode",
+                        "$originalId": "vUEMOYQ2d",
+                        "$replicaId": "VFRN02zst",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "NOVA",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstvUEMOYQ2d:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstvUEMOYQ2d:0:0",
+                                "type": "TextRun",
+                                "text": "NOVA",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zsttnoMFrKkA",
+                    "type": "FrameNode",
+                    "$originalId": "tnoMFrKkA",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstEnc62d6HI",
+                        "type": "IconNode",
+                        "icon": "Triangle",
+                        "$originalId": "Enc62d6HI",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "VFRN02zstE16BCbJOc",
+                        "type": "RichTextNode",
+                        "$originalId": "E16BCbJOc",
+                        "$replicaId": "VFRN02zst",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "VERTEX",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstE16BCbJOc:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstE16BCbJOc:0:0",
+                                "type": "TextRun",
+                                "text": "VERTEX",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstXCWgDGHVL",
+                    "type": "FrameNode",
+                    "$originalId": "XCWgDGHVL",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstuMJB7u56a",
+                        "type": "IconNode",
+                        "icon": "Circle",
+                        "$originalId": "uMJB7u56a",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "VFRN02zstYlSh6yjsM",
+                        "type": "RichTextNode",
+                        "$originalId": "YlSh6yjsM",
+                        "$replicaId": "VFRN02zst",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "AUREL",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstYlSh6yjsM:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstYlSh6yjsM:0:0",
+                                "type": "TextRun",
+                                "text": "AUREL",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstrq2NQuGXD",
+                    "type": "FrameNode",
+                    "$originalId": "rq2NQuGXD",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstvQPE95Ddu",
+                        "type": "IconNode",
+                        "icon": "Compass",
+                        "$originalId": "vQPE95Ddu",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "VFRN02zstKU0t5QNoP",
+                        "type": "RichTextNode",
+                        "$originalId": "KU0t5QNoP",
+                        "$replicaId": "VFRN02zst",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "NORTH",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstKU0t5QNoP:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstKU0t5QNoP:0:0",
+                                "type": "TextRun",
+                                "text": "NORTH",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstoAR3xiAdf",
+                    "type": "FrameNode",
+                    "$originalId": "oAR3xiAdf",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstkbhBwhcDy",
+                        "type": "IconNode",
+                        "icon": "Hexagon",
+                        "$originalId": "kbhBwhcDy",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "VFRN02zstulABnudPK",
+                        "type": "RichTextNode",
+                        "$originalId": "ulABnudPK",
+                        "$replicaId": "VFRN02zst",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "MONO",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstulABnudPK:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstulABnudPK:0:0",
+                                "type": "TextRun",
+                                "text": "MONO",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zsttfca8neDD",
+                    "type": "FrameNode",
+                    "$originalId": "tfca8neDD",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "9px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "opacity": 0.55,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstFP7QYzuTG",
+                        "type": "IconNode",
+                        "icon": "Diamond",
+                        "$originalId": "FP7QYzuTG",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "set": "omX0gWFPqDwhaiWwf6ab",
+                        "width": "22px",
+                        "$control__ezTt3ayMo": "rgb(14,14,16)",
+                        "$control__lschgej4H": 2,
+                        "$control__qxTvv_EBh": 0
+                      },
+                      {
+                        "id": "VFRN02zstBxkAQvk4a",
+                        "type": "RichTextNode",
+                        "$originalId": "BxkAQvk4a",
+                        "$replicaId": "VFRN02zst",
+                        "fontName": "Inter Display",
+                        "fontSize": "20px",
+                        "fontStyle": "normal",
+                        "fontWeight": 600,
+                        "letterSpacing": "0.02em",
+                        "lineHeight": "1em",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "VANTA",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstBxkAQvk4a:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "fontName": "Inter Display",
+                            "fontSize": "20px",
+                            "fontStyle": "normal",
+                            "fontWeight": 600,
+                            "letterSpacing": "0.02em",
+                            "lineHeight": "1em",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstBxkAQvk4a:0:0",
+                                "type": "TextRun",
+                                "text": "VANTA",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "fontName": "Inter Display",
+                                "fontSize": "20px",
+                                "fontStyle": "normal",
+                                "fontWeight": 600,
+                                "letterSpacing": "0.02em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "visible": false
+  }
+]

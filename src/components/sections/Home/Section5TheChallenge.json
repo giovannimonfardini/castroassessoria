@@ -1,0 +1,1564 @@
+[
+  {
+    "id": "swLkBL3Y6",
+    "type": "FrameNode",
+    "name": "The Challenge",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "s5ihy69Jw",
+        "type": "FrameNode",
+        "name": "Stage",
+        "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "overflow": "clip",
+        "padding": "48px",
+        "position": "relative",
+        "radius": "24px",
+        "stackAlignment": "center",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "zEByQHpRb",
+            "type": "FrameNode",
+            "name": "Image",
+            "fill": "url(/images/erp-edificios.webp) center / cover no-repeat",
+            "height": "100%",
+            "position": "absolute",
+            "styleTransformEffect": {
+              "trigger": "onInView",
+              "viewport": "start",
+              "sections": [
+                {
+                  "opacity": 0,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1.1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                },
+                {
+                  "opacity": 1,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                }
+              ]
+            },
+            "width": "100%"
+          },
+          {
+            "id": "CQ3Fr98md",
+            "type": "FrameNode",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "maxWidth": "1280px",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "ToplIUzpB",
+                "type": "FrameNode",
+                "name": "Photo Card",
+                "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+                "gap": "0px",
+                "height": "680px",
+                "layout": "stack",
+                "overflow": "clip",
+                "padding": "32px",
+                "position": "relative",
+                "radius": "20px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "JLWuVGZNF",
+                    "type": "FrameNode",
+                    "name": "Image",
+                    "fill": "url(/images/erp-implantacao-tech.webp) center / cover no-repeat",
+                    "height": "100%",
+                    "position": "absolute",
+                    "styleTransformEffect": {
+                      "trigger": "onInView",
+                      "viewport": "start",
+                      "sections": [
+                        {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1.1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        },
+                        {
+                          "opacity": 1,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        }
+                      ]
+                    },
+                    "width": "100%"
+                  },
+                  {
+                    "id": "kQzQOfapG",
+                    "type": "FrameNode",
+                    "fill": "linear-gradient(180deg, rgba(14,14,16,0) 45%, rgba(14,14,16,0.7) 100%)",
+                    "height": "100%",
+                    "name": null,
+                    "position": "absolute",
+                    "width": "100%"
+                  },
+                  {
+                    "id": "wHGeoPRue",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "maxWidth": "320px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h3",
+                    "text": "Do pedido à nota fiscal, tudo no mesmo ERP.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "zIndex": 1,
+                    "children": [
+                      {
+                        "id": "v:wHGeoPRue:0",
+                        "type": "TextBlock",
+                        "tag": "h3",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:wHGeoPRue:0:0",
+                            "type": "TextRun",
+                            "text": "Do pedido à nota fiscal, tudo no mesmo ERP.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "rcXTYTy1P",
+                "type": "FrameNode",
+                "name": "Panel",
+                "backgroundBlur": "24px",
+                "fill": "rgba(255,255,255,0.82)",
+                "height": "680px",
+                "layout": "stack",
+                "padding": "40px",
+                "position": "relative",
+                "radius": "20px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "space-between",
+                "stackWrapEnabled": false,
+                "width": "1.5fr",
+                "children": [
+                  {
+                    "id": "aC0_IGdfp",
+                    "type": "FrameNode",
+                    "gap": "18px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "c4A31zkSv",
+                        "type": "FrameNode",
+                        "name": "Eyebrow",
+                        "gap": "8px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "rAQdecCnA",
+                            "type": "FrameNode",
+                            "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "height": "6px",
+                            "name": null,
+                            "position": "relative",
+                            "radius": "3px",
+                            "width": "6px"
+                          },
+                          {
+                            "id": "t9sQbGHDR",
+                            "type": "RichTextNode",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "tag": "p",
+                            "text": "Reforma tributária no Brasil",
+                            "width": "auto",
+                            "children": [
+                              {
+                                "id": "v:t9sQbGHDR:0",
+                                "type": "TextBlock",
+                                "tag": "p",
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "textStylePreset": "MilSWiIqT",
+                                "children": [
+                                  {
+                                    "id": "v:t9sQbGHDR:0:0",
+                                    "type": "TextRun",
+                                    "text": "Reforma tributária no Brasil",
+                                    "bold": false,
+                                    "italic": false,
+                                    "inlineCode": false,
+                                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "XIuWWDllI",
+                        "type": "RichTextNode",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "height": "auto",
+                        "maxWidth": "560px",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "h2",
+                        "text": "Implantação de ERP para a reforma tributária",
+                        "textEffect": {
+                          "threshold": 0.2,
+                          "trigger": "onInView",
+                          "tokenization": "word",
+                          "delay": "0.04s",
+                          "style": {
+                            "opacity": 0,
+                            "x": "0px",
+                            "y": "18px",
+                            "scale": 1,
+                            "rotate": "0deg",
+                            "skewX": "0deg",
+                            "skewY": "0deg",
+                            "blur": "6px",
+                            "transition": {
+                              "type": "tween",
+                              "ease": [
+                                0.2,
+                                0.8,
+                                0.2,
+                                1
+                              ],
+                              "duration": "0.7s",
+                              "delay": "0.05s"
+                            }
+                          }
+                        },
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:XIuWWDllI:0",
+                            "type": "TextBlock",
+                            "tag": "h2",
+                            "textAlignment": "start",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "textStylePreset": "pH2qTmRkI",
+                            "children": [
+                              {
+                                "id": "v:XIuWWDllI:0:0",
+                                "type": "TextRun",
+                                "text": "Implantação de ERP para a reforma tributária",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "Y0TBorgIA",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "height": "auto",
+                        "maxWidth": "520px",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Integramos compras, vendas e financeiro no ERP. Com sua equipe fiscal, configuramos as regras do IBS e da CBS e testamos a emissão de notas antes de colocar o sistema em operação.",
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:Y0TBorgIA:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                            "textStylePreset": "g8vrV8_v2",
+                            "children": [
+                              {
+                                "id": "v:Y0TBorgIA:0:0",
+                                "type": "TextRun",
+                                "text": "Integramos compras, vendas e financeiro no ERP. Com sua equipe fiscal, configuramos as regras do IBS e da CBS e testamos a emissão de notas antes de colocar o sistema em operação.",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "fjfPkmDY2",
+                    "type": "FrameNode",
+                    "gap": "0px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "whS_w99__",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "01",
+                        "$control__V7rQzlTxa": "Mapeamento das operações fiscais",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "x6D97ROf1",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "02",
+                        "$control__V7rQzlTxa": "Revisão de cadastros de produtos e serviços",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "Z2YotGi2M",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "03",
+                        "$control__V7rQzlTxa": "Configuração do IBS e da CBS",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "ALPEzNNlC",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "04",
+                        "$control__V7rQzlTxa": "Testes de emissão de notas fiscais",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "hjaQpIizI",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "05",
+                        "$control__V7rQzlTxa": "Treinamento e suporte na implantação",
+                        "$control__Piurs2f3X": "/contact"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aUJduosaLswLkBL3Y6",
+    "type": "FrameNode",
+    "name": "The Challenge",
+    "$originalId": "swLkBL3Y6",
+    "$replicaId": "aUJduosaL",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLs5ihy69Jw",
+        "type": "FrameNode",
+        "name": "Stage",
+        "$originalId": "s5ihy69Jw",
+        "$replicaId": "aUJduosaL",
+        "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "overflow": "clip",
+        "padding": "24px",
+        "position": "relative",
+        "radius": "24px",
+        "stackAlignment": "center",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLzEByQHpRb",
+            "type": "FrameNode",
+            "name": "Image",
+            "$originalId": "zEByQHpRb",
+            "$replicaId": "aUJduosaL",
+            "fill": "url(/images/erp-edificios.webp) center / cover no-repeat",
+            "height": "100%",
+            "position": "absolute",
+            "styleTransformEffect": {
+              "trigger": "onInView",
+              "viewport": "start",
+              "sections": [
+                {
+                  "opacity": 0,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1.1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                },
+                {
+                  "opacity": 1,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                }
+              ]
+            },
+            "width": "100%"
+          },
+          {
+            "id": "aUJduosaLCQ3Fr98md",
+            "type": "FrameNode",
+            "$originalId": "CQ3Fr98md",
+            "$replicaId": "aUJduosaL",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "maxWidth": "1280px",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLToplIUzpB",
+                "type": "FrameNode",
+                "name": "Photo Card",
+                "$originalId": "ToplIUzpB",
+                "$replicaId": "aUJduosaL",
+                "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+                "gap": "0px",
+                "height": "420px",
+                "layout": "stack",
+                "overflow": "clip",
+                "padding": "32px",
+                "position": "relative",
+                "radius": "20px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLJLWuVGZNF",
+                    "type": "FrameNode",
+                    "name": "Image",
+                    "$originalId": "JLWuVGZNF",
+                    "$replicaId": "aUJduosaL",
+                    "fill": "url(/images/erp-implantacao-tech.webp) center / cover no-repeat",
+                    "height": "100%",
+                    "position": "absolute",
+                    "styleTransformEffect": {
+                      "trigger": "onInView",
+                      "viewport": "start",
+                      "sections": [
+                        {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1.1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        },
+                        {
+                          "opacity": 1,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        }
+                      ]
+                    },
+                    "width": "100%"
+                  },
+                  {
+                    "id": "aUJduosaLkQzQOfapG",
+                    "type": "FrameNode",
+                    "$originalId": "kQzQOfapG",
+                    "$replicaId": "aUJduosaL",
+                    "fill": "linear-gradient(180deg, rgba(14,14,16,0) 45%, rgba(14,14,16,0.7) 100%)",
+                    "height": "100%",
+                    "name": null,
+                    "position": "absolute",
+                    "width": "100%"
+                  },
+                  {
+                    "id": "aUJduosaLwHGeoPRue",
+                    "type": "RichTextNode",
+                    "$originalId": "wHGeoPRue",
+                    "$replicaId": "aUJduosaL",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "maxWidth": "320px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h3",
+                    "text": "Do pedido à nota fiscal, tudo no mesmo ERP.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "zIndex": 1,
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLwHGeoPRue:0",
+                        "type": "TextBlock",
+                        "tag": "h3",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLwHGeoPRue:0:0",
+                            "type": "TextRun",
+                            "text": "Do pedido à nota fiscal, tudo no mesmo ERP.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLrcXTYTy1P",
+                "type": "FrameNode",
+                "name": "Panel",
+                "$originalId": "rcXTYTy1P",
+                "$replicaId": "aUJduosaL",
+                "backgroundBlur": "24px",
+                "fill": "rgba(255,255,255,0.82)",
+                "gap": "32px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "40px",
+                "position": "relative",
+                "radius": "20px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLaC0_IGdfp",
+                    "type": "FrameNode",
+                    "$originalId": "aC0_IGdfp",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "18px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "aUJduosaLc4A31zkSv",
+                        "type": "FrameNode",
+                        "name": "Eyebrow",
+                        "$originalId": "c4A31zkSv",
+                        "$replicaId": "aUJduosaL",
+                        "gap": "8px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "aUJduosaLrAQdecCnA",
+                            "type": "FrameNode",
+                            "$originalId": "rAQdecCnA",
+                            "$replicaId": "aUJduosaL",
+                            "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "height": "6px",
+                            "name": null,
+                            "position": "relative",
+                            "radius": "3px",
+                            "width": "6px"
+                          },
+                          {
+                            "id": "aUJduosaLt9sQbGHDR",
+                            "type": "RichTextNode",
+                            "$originalId": "t9sQbGHDR",
+                            "$replicaId": "aUJduosaL",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "tag": "p",
+                            "text": "Reforma tributária no Brasil",
+                            "width": "auto",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLt9sQbGHDR:0",
+                                "type": "TextBlock",
+                                "tag": "p",
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "textStylePreset": "MilSWiIqT",
+                                "children": [
+                                  {
+                                    "id": "v:aUJduosaLt9sQbGHDR:0:0",
+                                    "type": "TextRun",
+                                    "text": "Reforma tributária no Brasil",
+                                    "bold": false,
+                                    "italic": false,
+                                    "inlineCode": false,
+                                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "aUJduosaLXIuWWDllI",
+                        "type": "RichTextNode",
+                        "$originalId": "XIuWWDllI",
+                        "$replicaId": "aUJduosaL",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "height": "auto",
+                        "maxWidth": "560px",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "h2",
+                        "text": "Implantação de ERP para a reforma tributária",
+                        "textEffect": {
+                          "threshold": 0.2,
+                          "trigger": "onInView",
+                          "tokenization": "word",
+                          "delay": "0.04s",
+                          "style": {
+                            "opacity": 0,
+                            "x": "0px",
+                            "y": "18px",
+                            "scale": 1,
+                            "rotate": "0deg",
+                            "skewX": "0deg",
+                            "skewY": "0deg",
+                            "blur": "6px",
+                            "transition": {
+                              "type": "tween",
+                              "ease": [
+                                0.2,
+                                0.8,
+                                0.2,
+                                1
+                              ],
+                              "duration": "0.7s",
+                              "delay": "0.05s"
+                            }
+                          }
+                        },
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLXIuWWDllI:0",
+                            "type": "TextBlock",
+                            "tag": "h2",
+                            "textAlignment": "start",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "textStylePreset": "pH2qTmRkI",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLXIuWWDllI:0:0",
+                                "type": "TextRun",
+                                "text": "Implantação de ERP para a reforma tributária",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "aUJduosaLY0TBorgIA",
+                        "type": "RichTextNode",
+                        "$originalId": "Y0TBorgIA",
+                        "$replicaId": "aUJduosaL",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "height": "auto",
+                        "maxWidth": "520px",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Integramos compras, vendas e financeiro no ERP. Com sua equipe fiscal, configuramos as regras do IBS e da CBS e testamos a emissão de notas antes de colocar o sistema em operação.",
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLY0TBorgIA:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                            "textStylePreset": "g8vrV8_v2",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLY0TBorgIA:0:0",
+                                "type": "TextRun",
+                                "text": "Integramos compras, vendas e financeiro no ERP. Com sua equipe fiscal, configuramos as regras do IBS e da CBS e testamos a emissão de notas antes de colocar o sistema em operação.",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLfjfPkmDY2",
+                    "type": "FrameNode",
+                    "$originalId": "fjfPkmDY2",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "0px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "aUJduosaLwhS_w99__",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "whS_w99__",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "01",
+                        "$control__V7rQzlTxa": "Mapeamento das operações fiscais",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "aUJduosaLx6D97ROf1",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "x6D97ROf1",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "02",
+                        "$control__V7rQzlTxa": "Revisão de cadastros de produtos e serviços",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "aUJduosaLZ2YotGi2M",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "Z2YotGi2M",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "03",
+                        "$control__V7rQzlTxa": "Configuração do IBS e da CBS",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "aUJduosaLALPEzNNlC",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "ALPEzNNlC",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "04",
+                        "$control__V7rQzlTxa": "Testes de emissão de notas fiscais",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "aUJduosaLhjaQpIizI",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "hjaQpIizI",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "05",
+                        "$control__V7rQzlTxa": "Treinamento e suporte na implantação",
+                        "$control__Piurs2f3X": "/contact"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VFRN02zstswLkBL3Y6",
+    "type": "FrameNode",
+    "name": "The Challenge",
+    "$originalId": "swLkBL3Y6",
+    "$replicaId": "VFRN02zst",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zsts5ihy69Jw",
+        "type": "FrameNode",
+        "name": "Stage",
+        "$originalId": "s5ihy69Jw",
+        "$replicaId": "VFRN02zst",
+        "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "overflow": "clip",
+        "padding": "12px",
+        "position": "relative",
+        "radius": "18px",
+        "stackAlignment": "center",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zstzEByQHpRb",
+            "type": "FrameNode",
+            "name": "Image",
+            "$originalId": "zEByQHpRb",
+            "$replicaId": "VFRN02zst",
+            "fill": "url(/images/erp-edificios.webp) center / cover no-repeat",
+            "height": "100%",
+            "position": "absolute",
+            "styleTransformEffect": {
+              "trigger": "onInView",
+              "viewport": "start",
+              "sections": [
+                {
+                  "opacity": 0,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1.1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                },
+                {
+                  "opacity": 1,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                }
+              ]
+            },
+            "width": "100%"
+          },
+          {
+            "id": "VFRN02zstCQ3Fr98md",
+            "type": "FrameNode",
+            "$originalId": "CQ3Fr98md",
+            "$replicaId": "VFRN02zst",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "maxWidth": "1280px",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstToplIUzpB",
+                "type": "FrameNode",
+                "name": "Photo Card",
+                "$originalId": "ToplIUzpB",
+                "$replicaId": "VFRN02zst",
+                "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+                "gap": "0px",
+                "height": "420px",
+                "layout": "stack",
+                "overflow": "clip",
+                "padding": "32px",
+                "position": "relative",
+                "radius": "20px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstJLWuVGZNF",
+                    "type": "FrameNode",
+                    "name": "Image",
+                    "$originalId": "JLWuVGZNF",
+                    "$replicaId": "VFRN02zst",
+                    "fill": "url(/images/erp-implantacao-tech.webp) center / cover no-repeat",
+                    "height": "100%",
+                    "position": "absolute",
+                    "styleTransformEffect": {
+                      "trigger": "onInView",
+                      "viewport": "start",
+                      "sections": [
+                        {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1.1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        },
+                        {
+                          "opacity": 1,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        }
+                      ]
+                    },
+                    "width": "100%"
+                  },
+                  {
+                    "id": "VFRN02zstkQzQOfapG",
+                    "type": "FrameNode",
+                    "$originalId": "kQzQOfapG",
+                    "$replicaId": "VFRN02zst",
+                    "fill": "linear-gradient(180deg, rgba(14,14,16,0) 45%, rgba(14,14,16,0.7) 100%)",
+                    "height": "100%",
+                    "name": null,
+                    "position": "absolute",
+                    "width": "100%"
+                  },
+                  {
+                    "id": "VFRN02zstwHGeoPRue",
+                    "type": "RichTextNode",
+                    "$originalId": "wHGeoPRue",
+                    "$replicaId": "VFRN02zst",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "maxWidth": "320px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h3",
+                    "text": "Do pedido à nota fiscal, tudo no mesmo ERP.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "zIndex": 1,
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstwHGeoPRue:0",
+                        "type": "TextBlock",
+                        "tag": "h3",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstwHGeoPRue:0:0",
+                            "type": "TextRun",
+                            "text": "Do pedido à nota fiscal, tudo no mesmo ERP.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstrcXTYTy1P",
+                "type": "FrameNode",
+                "name": "Panel",
+                "$originalId": "rcXTYTy1P",
+                "$replicaId": "VFRN02zst",
+                "backgroundBlur": "24px",
+                "fill": "rgba(255,255,255,0.82)",
+                "gap": "32px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "28px 20px 28px 20px",
+                "position": "relative",
+                "radius": "20px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstaC0_IGdfp",
+                    "type": "FrameNode",
+                    "$originalId": "aC0_IGdfp",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "18px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "VFRN02zstc4A31zkSv",
+                        "type": "FrameNode",
+                        "name": "Eyebrow",
+                        "$originalId": "c4A31zkSv",
+                        "$replicaId": "VFRN02zst",
+                        "gap": "8px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "VFRN02zstrAQdecCnA",
+                            "type": "FrameNode",
+                            "$originalId": "rAQdecCnA",
+                            "$replicaId": "VFRN02zst",
+                            "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "height": "6px",
+                            "name": null,
+                            "position": "relative",
+                            "radius": "3px",
+                            "width": "6px"
+                          },
+                          {
+                            "id": "VFRN02zstt9sQbGHDR",
+                            "type": "RichTextNode",
+                            "$originalId": "t9sQbGHDR",
+                            "$replicaId": "VFRN02zst",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "tag": "p",
+                            "text": "Reforma tributária no Brasil",
+                            "width": "auto",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstt9sQbGHDR:0",
+                                "type": "TextBlock",
+                                "tag": "p",
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "textStylePreset": "MilSWiIqT",
+                                "children": [
+                                  {
+                                    "id": "v:VFRN02zstt9sQbGHDR:0:0",
+                                    "type": "TextRun",
+                                    "text": "Reforma tributária no Brasil",
+                                    "bold": false,
+                                    "italic": false,
+                                    "inlineCode": false,
+                                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "VFRN02zstXIuWWDllI",
+                        "type": "RichTextNode",
+                        "$originalId": "XIuWWDllI",
+                        "$replicaId": "VFRN02zst",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "height": "auto",
+                        "maxWidth": "560px",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "h2",
+                        "text": "Implantação de ERP para a reforma tributária",
+                        "textEffect": {
+                          "threshold": 0.2,
+                          "trigger": "onInView",
+                          "tokenization": "word",
+                          "delay": "0.04s",
+                          "style": {
+                            "opacity": 0,
+                            "x": "0px",
+                            "y": "18px",
+                            "scale": 1,
+                            "rotate": "0deg",
+                            "skewX": "0deg",
+                            "skewY": "0deg",
+                            "blur": "6px",
+                            "transition": {
+                              "type": "tween",
+                              "ease": [
+                                0.2,
+                                0.8,
+                                0.2,
+                                1
+                              ],
+                              "duration": "0.7s",
+                              "delay": "0.05s"
+                            }
+                          }
+                        },
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstXIuWWDllI:0",
+                            "type": "TextBlock",
+                            "tag": "h2",
+                            "textAlignment": "start",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "textStylePreset": "pH2qTmRkI",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstXIuWWDllI:0:0",
+                                "type": "TextRun",
+                                "text": "Implantação de ERP para a reforma tributária",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "VFRN02zstY0TBorgIA",
+                        "type": "RichTextNode",
+                        "$originalId": "Y0TBorgIA",
+                        "$replicaId": "VFRN02zst",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "height": "auto",
+                        "maxWidth": "520px",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Integramos compras, vendas e financeiro no ERP. Com sua equipe fiscal, configuramos as regras do IBS e da CBS e testamos a emissão de notas antes de colocar o sistema em operação.",
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstY0TBorgIA:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                            "textStylePreset": "g8vrV8_v2",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstY0TBorgIA:0:0",
+                                "type": "TextRun",
+                                "text": "Integramos compras, vendas e financeiro no ERP. Com sua equipe fiscal, configuramos as regras do IBS e da CBS e testamos a emissão de notas antes de colocar o sistema em operação.",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstfjfPkmDY2",
+                    "type": "FrameNode",
+                    "$originalId": "fjfPkmDY2",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "0px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "VFRN02zstwhS_w99__",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "whS_w99__",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "01",
+                        "$control__V7rQzlTxa": "Mapeamento das operações fiscais",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "VFRN02zstx6D97ROf1",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "x6D97ROf1",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "02",
+                        "$control__V7rQzlTxa": "Revisão de cadastros de produtos e serviços",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "VFRN02zstZ2YotGi2M",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "Z2YotGi2M",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "03",
+                        "$control__V7rQzlTxa": "Configuração do IBS e da CBS",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "VFRN02zstALPEzNNlC",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "ALPEzNNlC",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "04",
+                        "$control__V7rQzlTxa": "Testes de emissão de notas fiscais",
+                        "$control__Piurs2f3X": "/contact"
+                      },
+                      {
+                        "id": "VFRN02zsthjaQpIizI",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Challenge Row",
+                        "$originalId": "hjaQpIizI",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "component": "FCRtPrIfZ",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__sE7DAd3lV": "05",
+                        "$control__V7rQzlTxa": "Treinamento e suporte na implantação",
+                        "$control__Piurs2f3X": "/contact"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

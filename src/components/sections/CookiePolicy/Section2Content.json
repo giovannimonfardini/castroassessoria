@@ -1,0 +1,3364 @@
+[
+  {
+    "id": "lJCc9YLiG",
+    "type": "FrameNode",
+    "name": "Content",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "120px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "AEsUyjmCt",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "760px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "AzFXmJtBH",
+            "type": "FrameNode",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "WYbRavMad",
+                "type": "FrameNode",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "tqA7sOnEA",
+                    "type": "RichTextNode",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "01",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:tqA7sOnEA:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:tqA7sOnEA:0:0",
+                            "type": "TextRun",
+                            "text": "01",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "KFfYcIZTl",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "O que são cookies",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:KFfYcIZTl:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:KFfYcIZTl:0:0",
+                            "type": "TextRun",
+                            "text": "O que são cookies",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "GOn6UKvRZ",
+                "type": "RichTextNode",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Cookies são pequenos arquivos de texto armazenados no seu dispositivo que ajudam os sites a funcionar e a entender como são utilizados.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:GOn6UKvRZ:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:GOn6UKvRZ:0:0",
+                        "type": "TextRun",
+                        "text": "Cookies são pequenos arquivos de texto armazenados no seu dispositivo que ajudam os sites a funcionar e a entender como são utilizados.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ow58nCwJF",
+            "type": "FrameNode",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "kizOGNwei",
+                "type": "FrameNode",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "eCkXrfyCK",
+                    "type": "RichTextNode",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "02",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:eCkXrfyCK:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:eCkXrfyCK:0:0",
+                            "type": "TextRun",
+                            "text": "02",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "C_j1bJaXE",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Cookies que utilizamos",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:C_j1bJaXE:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:C_j1bJaXE:0:0",
+                            "type": "TextRun",
+                            "text": "Cookies que utilizamos",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mXntdn8Cz",
+                "type": "RichTextNode",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Utilizamos cookies essenciais para o funcionamento do site e cookies analíticos que nos informam quais páginas são visitadas para que possamos aprimorá-las.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:mXntdn8Cz:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:mXntdn8Cz:0:0",
+                        "type": "TextRun",
+                        "text": "Utilizamos cookies essenciais para o funcionamento do site e cookies analíticos que nos informam quais páginas são visitadas para que possamos aprimorá-las.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "uluc0MShc",
+            "type": "FrameNode",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "RqwB56kAj",
+                "type": "FrameNode",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "unMLoYVOt",
+                    "type": "RichTextNode",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "03",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:unMLoYVOt:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:unMLoYVOt:0:0",
+                            "type": "TextRun",
+                            "text": "03",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ZKQca4nw_",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Gerenciamento de cookies",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:ZKQca4nw_:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:ZKQca4nw_:0:0",
+                            "type": "TextRun",
+                            "text": "Gerenciamento de cookies",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "EYCgbZEvG",
+                "type": "RichTextNode",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Você pode aceitar ou recusar cookies não essenciais, bem como limpar ou bloquear cookies a qualquer momento nas configurações do seu navegador.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:EYCgbZEvG:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:EYCgbZEvG:0:0",
+                        "type": "TextRun",
+                        "text": "Você pode aceitar ou recusar cookies não essenciais, bem como limpar ou bloquear cookies a qualquer momento nas configurações do seu navegador.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w_AV9rlZm",
+            "type": "FrameNode",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "CYhZmSuWl",
+                "type": "FrameNode",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "NBIXZHFZ_",
+                    "type": "RichTextNode",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "04",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:NBIXZHFZ_:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:NBIXZHFZ_:0:0",
+                            "type": "TextRun",
+                            "text": "04",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "D0GmgeuOJ",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Terceiros",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:D0GmgeuOJ:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:D0GmgeuOJ:0:0",
+                            "type": "TextRun",
+                            "text": "Terceiros",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "eL83nW7_S",
+                "type": "RichTextNode",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Alguns cookies são definidos por serviços que utilizamos, como provedores de análise. Eles são regidos pelas políticas dos próprios provedores.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:eL83nW7_S:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:eL83nW7_S:0:0",
+                        "type": "TextRun",
+                        "text": "Alguns cookies são definidos por serviços que utilizamos, como provedores de análise. Eles são regidos pelas políticas dos próprios provedores.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Pwnr0OSSF",
+            "type": "FrameNode",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Xkpm5y16s",
+                "type": "FrameNode",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "YKZtxZZYT",
+                    "type": "RichTextNode",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "05",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:YKZtxZZYT:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:YKZtxZZYT:0:0",
+                            "type": "TextRun",
+                            "text": "05",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "eGBo2hiCi",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Contato",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:eGBo2hiCi:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:eGBo2hiCi:0:0",
+                            "type": "TextRun",
+                            "text": "Contato",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "ziSKWcFkS",
+                "type": "RichTextNode",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Dúvidas sobre esta política podem ser enviadas para contato@castroassessoria.com.br.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:ziSKWcFkS:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:ziSKWcFkS:0:0",
+                        "type": "TextRun",
+                        "text": "Dúvidas sobre esta política podem ser enviadas para contato@castroassessoria.com.br.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "owUykJ7Ob",
+            "type": "FrameNode",
+            "gap": "0px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "40px 0px 0px 0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "pUtV1dEn4",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Button",
+                "paginationVariants": null,
+                "component": "zQFLIJJh9",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "auto",
+                "$control__variant": "aRC0NCEu6",
+                "$control__bNkEyTSCI": "Voltar para o Início",
+                "$control__mLChxkvv0": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Zs6dWMZjylJCc9YLiG",
+    "type": "FrameNode",
+    "name": "Content",
+    "$originalId": "lJCc9YLiG",
+    "$replicaId": "Zs6dWMZjy",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "88px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "Zs6dWMZjyAEsUyjmCt",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "AEsUyjmCt",
+        "$replicaId": "Zs6dWMZjy",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "760px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "Zs6dWMZjyAzFXmJtBH",
+            "type": "FrameNode",
+            "$originalId": "AzFXmJtBH",
+            "$replicaId": "Zs6dWMZjy",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Zs6dWMZjyWYbRavMad",
+                "type": "FrameNode",
+                "$originalId": "WYbRavMad",
+                "$replicaId": "Zs6dWMZjy",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "Zs6dWMZjytqA7sOnEA",
+                    "type": "RichTextNode",
+                    "$originalId": "tqA7sOnEA",
+                    "$replicaId": "Zs6dWMZjy",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "01",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjytqA7sOnEA:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjytqA7sOnEA:0:0",
+                            "type": "TextRun",
+                            "text": "01",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "Zs6dWMZjyKFfYcIZTl",
+                    "type": "RichTextNode",
+                    "$originalId": "KFfYcIZTl",
+                    "$replicaId": "Zs6dWMZjy",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "O que são cookies",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyKFfYcIZTl:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjyKFfYcIZTl:0:0",
+                            "type": "TextRun",
+                            "text": "O que são cookies",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Zs6dWMZjyGOn6UKvRZ",
+                "type": "RichTextNode",
+                "$originalId": "GOn6UKvRZ",
+                "$replicaId": "Zs6dWMZjy",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Cookies são pequenos arquivos de texto armazenados no seu dispositivo que ajudam os sites a funcionar e a entender como são utilizados.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:Zs6dWMZjyGOn6UKvRZ:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyGOn6UKvRZ:0:0",
+                        "type": "TextRun",
+                        "text": "Cookies são pequenos arquivos de texto armazenados no seu dispositivo que ajudam os sites a funcionar e a entender como são utilizados.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Zs6dWMZjyow58nCwJF",
+            "type": "FrameNode",
+            "$originalId": "ow58nCwJF",
+            "$replicaId": "Zs6dWMZjy",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Zs6dWMZjykizOGNwei",
+                "type": "FrameNode",
+                "$originalId": "kizOGNwei",
+                "$replicaId": "Zs6dWMZjy",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "Zs6dWMZjyeCkXrfyCK",
+                    "type": "RichTextNode",
+                    "$originalId": "eCkXrfyCK",
+                    "$replicaId": "Zs6dWMZjy",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "02",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyeCkXrfyCK:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjyeCkXrfyCK:0:0",
+                            "type": "TextRun",
+                            "text": "02",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "Zs6dWMZjyC_j1bJaXE",
+                    "type": "RichTextNode",
+                    "$originalId": "C_j1bJaXE",
+                    "$replicaId": "Zs6dWMZjy",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Cookies que utilizamos",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyC_j1bJaXE:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjyC_j1bJaXE:0:0",
+                            "type": "TextRun",
+                            "text": "Cookies que utilizamos",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Zs6dWMZjymXntdn8Cz",
+                "type": "RichTextNode",
+                "$originalId": "mXntdn8Cz",
+                "$replicaId": "Zs6dWMZjy",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Utilizamos cookies essenciais para o funcionamento do site e cookies analíticos que nos informam quais páginas são visitadas para que possamos aprimorá-las.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:Zs6dWMZjymXntdn8Cz:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjymXntdn8Cz:0:0",
+                        "type": "TextRun",
+                        "text": "Utilizamos cookies essenciais para o funcionamento do site e cookies analíticos que nos informam quais páginas são visitadas para que possamos aprimorá-las.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Zs6dWMZjyuluc0MShc",
+            "type": "FrameNode",
+            "$originalId": "uluc0MShc",
+            "$replicaId": "Zs6dWMZjy",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Zs6dWMZjyRqwB56kAj",
+                "type": "FrameNode",
+                "$originalId": "RqwB56kAj",
+                "$replicaId": "Zs6dWMZjy",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "Zs6dWMZjyunMLoYVOt",
+                    "type": "RichTextNode",
+                    "$originalId": "unMLoYVOt",
+                    "$replicaId": "Zs6dWMZjy",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "03",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyunMLoYVOt:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjyunMLoYVOt:0:0",
+                            "type": "TextRun",
+                            "text": "03",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "Zs6dWMZjyZKQca4nw_",
+                    "type": "RichTextNode",
+                    "$originalId": "ZKQca4nw_",
+                    "$replicaId": "Zs6dWMZjy",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Gerenciamento de cookies",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyZKQca4nw_:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjyZKQca4nw_:0:0",
+                            "type": "TextRun",
+                            "text": "Gerenciamento de cookies",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Zs6dWMZjyEYCgbZEvG",
+                "type": "RichTextNode",
+                "$originalId": "EYCgbZEvG",
+                "$replicaId": "Zs6dWMZjy",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Você pode aceitar ou recusar cookies não essenciais, bem como limpar ou bloquear cookies a qualquer momento nas configurações do seu navegador.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:Zs6dWMZjyEYCgbZEvG:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyEYCgbZEvG:0:0",
+                        "type": "TextRun",
+                        "text": "Você pode aceitar ou recusar cookies não essenciais, bem como limpar ou bloquear cookies a qualquer momento nas configurações do seu navegador.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Zs6dWMZjyw_AV9rlZm",
+            "type": "FrameNode",
+            "$originalId": "w_AV9rlZm",
+            "$replicaId": "Zs6dWMZjy",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Zs6dWMZjyCYhZmSuWl",
+                "type": "FrameNode",
+                "$originalId": "CYhZmSuWl",
+                "$replicaId": "Zs6dWMZjy",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "Zs6dWMZjyNBIXZHFZ_",
+                    "type": "RichTextNode",
+                    "$originalId": "NBIXZHFZ_",
+                    "$replicaId": "Zs6dWMZjy",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "04",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyNBIXZHFZ_:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjyNBIXZHFZ_:0:0",
+                            "type": "TextRun",
+                            "text": "04",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "Zs6dWMZjyD0GmgeuOJ",
+                    "type": "RichTextNode",
+                    "$originalId": "D0GmgeuOJ",
+                    "$replicaId": "Zs6dWMZjy",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Terceiros",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyD0GmgeuOJ:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjyD0GmgeuOJ:0:0",
+                            "type": "TextRun",
+                            "text": "Terceiros",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Zs6dWMZjyeL83nW7_S",
+                "type": "RichTextNode",
+                "$originalId": "eL83nW7_S",
+                "$replicaId": "Zs6dWMZjy",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Alguns cookies são definidos por serviços que utilizamos, como provedores de análise. Eles são regidos pelas políticas dos próprios provedores.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:Zs6dWMZjyeL83nW7_S:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyeL83nW7_S:0:0",
+                        "type": "TextRun",
+                        "text": "Alguns cookies são definidos por serviços que utilizamos, como provedores de análise. Eles são regidos pelas políticas dos próprios provedores.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Zs6dWMZjyPwnr0OSSF",
+            "type": "FrameNode",
+            "$originalId": "Pwnr0OSSF",
+            "$replicaId": "Zs6dWMZjy",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Zs6dWMZjyXkpm5y16s",
+                "type": "FrameNode",
+                "$originalId": "Xkpm5y16s",
+                "$replicaId": "Zs6dWMZjy",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "Zs6dWMZjyYKZtxZZYT",
+                    "type": "RichTextNode",
+                    "$originalId": "YKZtxZZYT",
+                    "$replicaId": "Zs6dWMZjy",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "05",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyYKZtxZZYT:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjyYKZtxZZYT:0:0",
+                            "type": "TextRun",
+                            "text": "05",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "Zs6dWMZjyeGBo2hiCi",
+                    "type": "RichTextNode",
+                    "$originalId": "eGBo2hiCi",
+                    "$replicaId": "Zs6dWMZjy",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Contato",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyeGBo2hiCi:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:Zs6dWMZjyeGBo2hiCi:0:0",
+                            "type": "TextRun",
+                            "text": "Contato",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Zs6dWMZjyziSKWcFkS",
+                "type": "RichTextNode",
+                "$originalId": "ziSKWcFkS",
+                "$replicaId": "Zs6dWMZjy",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Dúvidas sobre esta política podem ser enviadas para contato@castroassessoria.com.br.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:Zs6dWMZjyziSKWcFkS:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:Zs6dWMZjyziSKWcFkS:0:0",
+                        "type": "TextRun",
+                        "text": "Dúvidas sobre esta política podem ser enviadas para contato@castroassessoria.com.br.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Zs6dWMZjyowUykJ7Ob",
+            "type": "FrameNode",
+            "$originalId": "owUykJ7Ob",
+            "$replicaId": "Zs6dWMZjy",
+            "gap": "0px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "40px 0px 0px 0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Zs6dWMZjypUtV1dEn4",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Button",
+                "$originalId": "pUtV1dEn4",
+                "$replicaId": "Zs6dWMZjy",
+                "paginationVariants": null,
+                "component": "zQFLIJJh9",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "auto",
+                "$control__variant": "aRC0NCEu6",
+                "$control__bNkEyTSCI": "Voltar para o Início",
+                "$control__mLChxkvv0": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "w9jzDXFQ5lJCc9YLiG",
+    "type": "FrameNode",
+    "name": "Content",
+    "$originalId": "lJCc9YLiG",
+    "$replicaId": "w9jzDXFQ5",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "64px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "w9jzDXFQ5AEsUyjmCt",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "AEsUyjmCt",
+        "$replicaId": "w9jzDXFQ5",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "760px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "w9jzDXFQ5AzFXmJtBH",
+            "type": "FrameNode",
+            "$originalId": "AzFXmJtBH",
+            "$replicaId": "w9jzDXFQ5",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "w9jzDXFQ5WYbRavMad",
+                "type": "FrameNode",
+                "$originalId": "WYbRavMad",
+                "$replicaId": "w9jzDXFQ5",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "w9jzDXFQ5tqA7sOnEA",
+                    "type": "RichTextNode",
+                    "$originalId": "tqA7sOnEA",
+                    "$replicaId": "w9jzDXFQ5",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "01",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5tqA7sOnEA:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5tqA7sOnEA:0:0",
+                            "type": "TextRun",
+                            "text": "01",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "w9jzDXFQ5KFfYcIZTl",
+                    "type": "RichTextNode",
+                    "$originalId": "KFfYcIZTl",
+                    "$replicaId": "w9jzDXFQ5",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "O que são cookies",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5KFfYcIZTl:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5KFfYcIZTl:0:0",
+                            "type": "TextRun",
+                            "text": "O que são cookies",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "w9jzDXFQ5GOn6UKvRZ",
+                "type": "RichTextNode",
+                "$originalId": "GOn6UKvRZ",
+                "$replicaId": "w9jzDXFQ5",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Cookies são pequenos arquivos de texto armazenados no seu dispositivo que ajudam os sites a funcionar e a entender como são utilizados.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:w9jzDXFQ5GOn6UKvRZ:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5GOn6UKvRZ:0:0",
+                        "type": "TextRun",
+                        "text": "Cookies são pequenos arquivos de texto armazenados no seu dispositivo que ajudam os sites a funcionar e a entender como são utilizados.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w9jzDXFQ5ow58nCwJF",
+            "type": "FrameNode",
+            "$originalId": "ow58nCwJF",
+            "$replicaId": "w9jzDXFQ5",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "w9jzDXFQ5kizOGNwei",
+                "type": "FrameNode",
+                "$originalId": "kizOGNwei",
+                "$replicaId": "w9jzDXFQ5",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "w9jzDXFQ5eCkXrfyCK",
+                    "type": "RichTextNode",
+                    "$originalId": "eCkXrfyCK",
+                    "$replicaId": "w9jzDXFQ5",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "02",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5eCkXrfyCK:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5eCkXrfyCK:0:0",
+                            "type": "TextRun",
+                            "text": "02",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "w9jzDXFQ5C_j1bJaXE",
+                    "type": "RichTextNode",
+                    "$originalId": "C_j1bJaXE",
+                    "$replicaId": "w9jzDXFQ5",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Cookies que utilizamos",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5C_j1bJaXE:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5C_j1bJaXE:0:0",
+                            "type": "TextRun",
+                            "text": "Cookies que utilizamos",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "w9jzDXFQ5mXntdn8Cz",
+                "type": "RichTextNode",
+                "$originalId": "mXntdn8Cz",
+                "$replicaId": "w9jzDXFQ5",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Utilizamos cookies essenciais para o funcionamento do site e cookies analíticos que nos informam quais páginas são visitadas para que possamos aprimorá-las.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:w9jzDXFQ5mXntdn8Cz:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5mXntdn8Cz:0:0",
+                        "type": "TextRun",
+                        "text": "Utilizamos cookies essenciais para o funcionamento do site e cookies analíticos que nos informam quais páginas são visitadas para que possamos aprimorá-las.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w9jzDXFQ5uluc0MShc",
+            "type": "FrameNode",
+            "$originalId": "uluc0MShc",
+            "$replicaId": "w9jzDXFQ5",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "w9jzDXFQ5RqwB56kAj",
+                "type": "FrameNode",
+                "$originalId": "RqwB56kAj",
+                "$replicaId": "w9jzDXFQ5",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "w9jzDXFQ5unMLoYVOt",
+                    "type": "RichTextNode",
+                    "$originalId": "unMLoYVOt",
+                    "$replicaId": "w9jzDXFQ5",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "03",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5unMLoYVOt:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5unMLoYVOt:0:0",
+                            "type": "TextRun",
+                            "text": "03",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "w9jzDXFQ5ZKQca4nw_",
+                    "type": "RichTextNode",
+                    "$originalId": "ZKQca4nw_",
+                    "$replicaId": "w9jzDXFQ5",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Gerenciamento de cookies",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5ZKQca4nw_:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5ZKQca4nw_:0:0",
+                            "type": "TextRun",
+                            "text": "Gerenciamento de cookies",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "w9jzDXFQ5EYCgbZEvG",
+                "type": "RichTextNode",
+                "$originalId": "EYCgbZEvG",
+                "$replicaId": "w9jzDXFQ5",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Você pode aceitar ou recusar cookies não essenciais, bem como limpar ou bloquear cookies a qualquer momento nas configurações do seu navegador.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:w9jzDXFQ5EYCgbZEvG:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5EYCgbZEvG:0:0",
+                        "type": "TextRun",
+                        "text": "Você pode aceitar ou recusar cookies não essenciais, bem como limpar ou bloquear cookies a qualquer momento nas configurações do seu navegador.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w9jzDXFQ5w_AV9rlZm",
+            "type": "FrameNode",
+            "$originalId": "w_AV9rlZm",
+            "$replicaId": "w9jzDXFQ5",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "w9jzDXFQ5CYhZmSuWl",
+                "type": "FrameNode",
+                "$originalId": "CYhZmSuWl",
+                "$replicaId": "w9jzDXFQ5",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "w9jzDXFQ5NBIXZHFZ_",
+                    "type": "RichTextNode",
+                    "$originalId": "NBIXZHFZ_",
+                    "$replicaId": "w9jzDXFQ5",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "04",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5NBIXZHFZ_:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5NBIXZHFZ_:0:0",
+                            "type": "TextRun",
+                            "text": "04",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "w9jzDXFQ5D0GmgeuOJ",
+                    "type": "RichTextNode",
+                    "$originalId": "D0GmgeuOJ",
+                    "$replicaId": "w9jzDXFQ5",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Terceiros",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5D0GmgeuOJ:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5D0GmgeuOJ:0:0",
+                            "type": "TextRun",
+                            "text": "Terceiros",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "w9jzDXFQ5eL83nW7_S",
+                "type": "RichTextNode",
+                "$originalId": "eL83nW7_S",
+                "$replicaId": "w9jzDXFQ5",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Alguns cookies são definidos por serviços que utilizamos, como provedores de análise. Eles são regidos pelas políticas dos próprios provedores.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:w9jzDXFQ5eL83nW7_S:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5eL83nW7_S:0:0",
+                        "type": "TextRun",
+                        "text": "Alguns cookies são definidos por serviços que utilizamos, como provedores de análise. Eles são regidos pelas políticas dos próprios provedores.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w9jzDXFQ5Pwnr0OSSF",
+            "type": "FrameNode",
+            "$originalId": "Pwnr0OSSF",
+            "$replicaId": "w9jzDXFQ5",
+            "borderBottom": "1px",
+            "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+            "borderLeft": "0px",
+            "borderRight": "0px",
+            "borderStyle": "solid",
+            "borderTop": "0px",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "32px 0px 32px 0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "w9jzDXFQ5Xkpm5y16s",
+                "type": "FrameNode",
+                "$originalId": "Xkpm5y16s",
+                "$replicaId": "w9jzDXFQ5",
+                "gap": "14px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "w9jzDXFQ5YKZtxZZYT",
+                    "type": "RichTextNode",
+                    "$originalId": "YKZtxZZYT",
+                    "$replicaId": "w9jzDXFQ5",
+                    "fontName": "LED Dot",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "lineHeight": "2em",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "05",
+                    "width": "32px",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5YKZtxZZYT:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "fontName": "LED Dot",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "lineHeight": "2em",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5YKZtxZZYT:0:0",
+                            "type": "TextRun",
+                            "text": "05",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "fontName": "LED Dot",
+                            "fontStyle": "normal",
+                            "fontWeight": 400,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "w9jzDXFQ5eGBo2hiCi",
+                    "type": "RichTextNode",
+                    "$originalId": "eGBo2hiCi",
+                    "$replicaId": "w9jzDXFQ5",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "VYFYakUGg",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Contato",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5eGBo2hiCi:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "VYFYakUGg",
+                        "children": [
+                          {
+                            "id": "v:w9jzDXFQ5eGBo2hiCi:0:0",
+                            "type": "TextRun",
+                            "text": "Contato",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "w9jzDXFQ5ziSKWcFkS",
+                "type": "RichTextNode",
+                "$originalId": "ziSKWcFkS",
+                "$replicaId": "w9jzDXFQ5",
+                "textAlignment": "start",
+                "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Dúvidas sobre esta política podem ser enviadas para contato@castroassessoria.com.br.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:w9jzDXFQ5ziSKWcFkS:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:w9jzDXFQ5ziSKWcFkS:0:0",
+                        "type": "TextRun",
+                        "text": "Dúvidas sobre esta política podem ser enviadas para contato@castroassessoria.com.br.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w9jzDXFQ5owUykJ7Ob",
+            "type": "FrameNode",
+            "$originalId": "owUykJ7Ob",
+            "$replicaId": "w9jzDXFQ5",
+            "gap": "0px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "40px 0px 0px 0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "w9jzDXFQ5pUtV1dEn4",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Button",
+                "$originalId": "pUtV1dEn4",
+                "$replicaId": "w9jzDXFQ5",
+                "paginationVariants": null,
+                "component": "zQFLIJJh9",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "auto",
+                "$control__variant": "aRC0NCEu6",
+                "$control__bNkEyTSCI": "Voltar para o Início",
+                "$control__mLChxkvv0": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

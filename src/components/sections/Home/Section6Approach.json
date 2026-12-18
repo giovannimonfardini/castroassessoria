@@ -1,0 +1,1089 @@
+[
+  {
+    "id": "E4XijLy6w",
+    "type": "FrameNode",
+    "name": "Approach",
+    "elementId": "approach",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "120px 56px 120px 56px",
+    "position": "relative",
+    "scrollMarginTop": "40px",
+    "scrollTargetEnabled": true,
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "qn9Y9F6bI",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "TZWKSvSAh",
+            "type": "FrameNode",
+            "gap": "80px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "zufveZO88",
+                "type": "FrameNode",
+                "gap": "24px",
+                "height": "auto",
+                "layout": "stack",
+                "left": "-50px",
+                "name": null,
+                "padding": "0px",
+                "position": "sticky",
+                "positionStickyTop": "120px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "top": "-50px",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "emzXxWefA",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "Ls37QRQnG",
+                        "type": "FrameNode",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "f6ofBSFTa",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Nossa abordagem",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:f6ofBSFTa:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:f6ofBSFTa:0:0",
+                                "type": "TextRun",
+                                "text": "Nossa abordagem",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "U4RPXvnd3",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "460px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Segurança contábil em cada etapa da sua empresa.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:U4RPXvnd3:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:U4RPXvnd3:0:0",
+                            "type": "TextRun",
+                            "text": "Segurança contábil em cada ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:U4RPXvnd3:0:1",
+                            "type": "TextRun",
+                            "text": "etapa da sua empresa.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "AeDLhg5IV",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "400px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Cinco etapas que trazem regularidade fiscal, organização patrimonial e tranquilidade para a tomada de decisões.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:AeDLhg5IV:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:AeDLhg5IV:0:0",
+                            "type": "TextRun",
+                            "text": "Cinco etapas que trazem regularidade fiscal, organização patrimonial e tranquilidade para a tomada de decisões.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "SgMmQSM8A",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Agendar Consultoria",
+                    "$control__mLChxkvv0": "/book-a-consultation"
+                  }
+                ]
+              },
+              {
+                "id": "VQBxLX_50",
+                "type": "FrameNode",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.2fr",
+                "children": [
+                  {
+                    "id": "qhafqIcg8",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "01",
+                    "$control__OLgCE_pHU": "Diagnóstico Inicial",
+                    "$control__qKtwMpPxt": "Analisamos o histórico contábil, o regime tributário e as obrigações atuais da sua empresa."
+                  },
+                  {
+                    "id": "AUqCygvCu",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "02",
+                    "$control__OLgCE_pHU": "Planejamento Tributário",
+                    "$control__qKtwMpPxt": "Definimos a estrutura fiscal, trabalhista e societária mais adequada e segura dentro da legislação."
+                  },
+                  {
+                    "id": "BRdYdAeMG",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "03",
+                    "$control__OLgCE_pHU": "Organização e Implantação",
+                    "$control__qKtwMpPxt": "Estruturamos os processos de envio de documentos, folha de pagamento e rotinas fiscais sem atritos."
+                  },
+                  {
+                    "id": "GtBPJH9KE",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "04",
+                    "$control__OLgCE_pHU": "Execução e Conformidade",
+                    "$control__qKtwMpPxt": "Cuidamos das apurações, declarações, guias e obrigações acessórias com rigor técnico e pontualidade."
+                  },
+                  {
+                    "id": "mP2dVIPYJ",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "05",
+                    "$control__OLgCE_pHU": "Acompanhamento Consultivo",
+                    "$control__qKtwMpPxt": "Entregamos balancetes, demonstrativos e orientação contínua para apoiar decisões seguras e o crescimento do negócio."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aUJduosaLE4XijLy6w",
+    "type": "FrameNode",
+    "name": "Approach",
+    "$originalId": "E4XijLy6w",
+    "$replicaId": "aUJduosaL",
+    "elementId": "approach",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "88px 32px 88px 32px",
+    "position": "relative",
+    "scrollMarginTop": "40px",
+    "scrollTargetEnabled": true,
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLqn9Y9F6bI",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "qn9Y9F6bI",
+        "$replicaId": "aUJduosaL",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLTZWKSvSAh",
+            "type": "FrameNode",
+            "$originalId": "TZWKSvSAh",
+            "$replicaId": "aUJduosaL",
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLzufveZO88",
+                "type": "FrameNode",
+                "$originalId": "zufveZO88",
+                "$replicaId": "aUJduosaL",
+                "gap": "24px",
+                "height": "auto",
+                "layout": "stack",
+                "left": "-50px",
+                "name": null,
+                "padding": "0px",
+                "position": "sticky",
+                "positionStickyTop": "120px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "top": "-50px",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLemzXxWefA",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "emzXxWefA",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLLs37QRQnG",
+                        "type": "FrameNode",
+                        "$originalId": "Ls37QRQnG",
+                        "$replicaId": "aUJduosaL",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "aUJduosaLf6ofBSFTa",
+                        "type": "RichTextNode",
+                        "$originalId": "f6ofBSFTa",
+                        "$replicaId": "aUJduosaL",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Nossa abordagem",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLf6ofBSFTa:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLf6ofBSFTa:0:0",
+                                "type": "TextRun",
+                                "text": "Nossa abordagem",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLU4RPXvnd3",
+                    "type": "RichTextNode",
+                    "$originalId": "U4RPXvnd3",
+                    "$replicaId": "aUJduosaL",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "460px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Segurança contábil em cada etapa da sua empresa.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLU4RPXvnd3:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLU4RPXvnd3:0:0",
+                            "type": "TextRun",
+                            "text": "Segurança contábil em cada ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:aUJduosaLU4RPXvnd3:0:1",
+                            "type": "TextRun",
+                            "text": "etapa da sua empresa.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLAeDLhg5IV",
+                    "type": "RichTextNode",
+                    "$originalId": "AeDLhg5IV",
+                    "$replicaId": "aUJduosaL",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "400px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Cinco etapas que trazem regularidade fiscal, organização patrimonial e tranquilidade para a tomada de decisões.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLAeDLhg5IV:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLAeDLhg5IV:0:0",
+                            "type": "TextRun",
+                            "text": "Cinco etapas que trazem regularidade fiscal, organização patrimonial e tranquilidade para a tomada de decisões.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLSgMmQSM8A",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "SgMmQSM8A",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Agendar Consultoria",
+                    "$control__mLChxkvv0": "/book-a-consultation"
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLVQBxLX_50",
+                "type": "FrameNode",
+                "$originalId": "VQBxLX_50",
+                "$replicaId": "aUJduosaL",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.2fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLqhafqIcg8",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "qhafqIcg8",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "01",
+                    "$control__OLgCE_pHU": "Diagnóstico Inicial",
+                    "$control__qKtwMpPxt": "Analisamos o histórico contábil, o regime tributário e as obrigações atuais da sua empresa."
+                  },
+                  {
+                    "id": "aUJduosaLAUqCygvCu",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "AUqCygvCu",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "02",
+                    "$control__OLgCE_pHU": "Planejamento Tributário",
+                    "$control__qKtwMpPxt": "Definimos a estrutura fiscal, trabalhista e societária mais adequada e segura dentro da legislação."
+                  },
+                  {
+                    "id": "aUJduosaLBRdYdAeMG",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "BRdYdAeMG",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "03",
+                    "$control__OLgCE_pHU": "Organização e Implantação",
+                    "$control__qKtwMpPxt": "Estruturamos os processos de envio de documentos, folha de pagamento e rotinas fiscais sem atritos."
+                  },
+                  {
+                    "id": "aUJduosaLGtBPJH9KE",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "GtBPJH9KE",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "04",
+                    "$control__OLgCE_pHU": "Execução e Conformidade",
+                    "$control__qKtwMpPxt": "Cuidamos das apurações, declarações, guias e obrigações acessórias com rigor técnico e pontualidade."
+                  },
+                  {
+                    "id": "aUJduosaLmP2dVIPYJ",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "mP2dVIPYJ",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "05",
+                    "$control__OLgCE_pHU": "Acompanhamento Consultivo",
+                    "$control__qKtwMpPxt": "Entregamos balancetes, demonstrativos e orientação contínua para apoiar decisões seguras e o crescimento do negócio."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VFRN02zstE4XijLy6w",
+    "type": "FrameNode",
+    "name": "Approach",
+    "$originalId": "E4XijLy6w",
+    "$replicaId": "VFRN02zst",
+    "elementId": "approach",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "64px 20px 64px 20px",
+    "position": "relative",
+    "scrollMarginTop": "40px",
+    "scrollTargetEnabled": true,
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zstqn9Y9F6bI",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "qn9Y9F6bI",
+        "$replicaId": "VFRN02zst",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zstTZWKSvSAh",
+            "type": "FrameNode",
+            "$originalId": "TZWKSvSAh",
+            "$replicaId": "VFRN02zst",
+            "gap": "36px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstzufveZO88",
+                "type": "FrameNode",
+                "$originalId": "zufveZO88",
+                "$replicaId": "VFRN02zst",
+                "gap": "24px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstemzXxWefA",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "emzXxWefA",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstLs37QRQnG",
+                        "type": "FrameNode",
+                        "$originalId": "Ls37QRQnG",
+                        "$replicaId": "VFRN02zst",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "VFRN02zstf6ofBSFTa",
+                        "type": "RichTextNode",
+                        "$originalId": "f6ofBSFTa",
+                        "$replicaId": "VFRN02zst",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Nossa abordagem",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstf6ofBSFTa:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstf6ofBSFTa:0:0",
+                                "type": "TextRun",
+                                "text": "Nossa abordagem",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstU4RPXvnd3",
+                    "type": "RichTextNode",
+                    "$originalId": "U4RPXvnd3",
+                    "$replicaId": "VFRN02zst",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "460px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Segurança contábil em cada etapa da sua empresa.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstU4RPXvnd3:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstU4RPXvnd3:0:0",
+                            "type": "TextRun",
+                            "text": "Segurança contábil em cada ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:VFRN02zstU4RPXvnd3:0:1",
+                            "type": "TextRun",
+                            "text": "etapa da sua empresa.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstAeDLhg5IV",
+                    "type": "RichTextNode",
+                    "$originalId": "AeDLhg5IV",
+                    "$replicaId": "VFRN02zst",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "400px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Cinco etapas que trazem regularidade fiscal, organização patrimonial e tranquilidade para a tomada de decisões.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstAeDLhg5IV:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstAeDLhg5IV:0:0",
+                            "type": "TextRun",
+                            "text": "Cinco etapas que trazem regularidade fiscal, organização patrimonial e tranquilidade para a tomada de decisões.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstSgMmQSM8A",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "SgMmQSM8A",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Agendar Consultoria",
+                    "$control__mLChxkvv0": "/book-a-consultation"
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstVQBxLX_50",
+                "type": "FrameNode",
+                "$originalId": "VQBxLX_50",
+                "$replicaId": "VFRN02zst",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstqhafqIcg8",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "qhafqIcg8",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "01",
+                    "$control__OLgCE_pHU": "Diagnóstico Inicial",
+                    "$control__qKtwMpPxt": "Analisamos o histórico contábil, o regime tributário e as obrigações atuais da sua empresa."
+                  },
+                  {
+                    "id": "VFRN02zstAUqCygvCu",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "AUqCygvCu",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "02",
+                    "$control__OLgCE_pHU": "Planejamento Tributário",
+                    "$control__qKtwMpPxt": "Definimos a estrutura fiscal, trabalhista e societária mais adequada e segura dentro da legislação."
+                  },
+                  {
+                    "id": "VFRN02zstBRdYdAeMG",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "BRdYdAeMG",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "03",
+                    "$control__OLgCE_pHU": "Organização e Implantação",
+                    "$control__qKtwMpPxt": "Estruturamos os processos de envio de documentos, folha de pagamento e rotinas fiscais sem atritos."
+                  },
+                  {
+                    "id": "VFRN02zstGtBPJH9KE",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "GtBPJH9KE",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "04",
+                    "$control__OLgCE_pHU": "Execução e Conformidade",
+                    "$control__qKtwMpPxt": "Cuidamos das apurações, declarações, guias e obrigações acessórias com rigor técnico e pontualidade."
+                  },
+                  {
+                    "id": "VFRN02zstmP2dVIPYJ",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Step Row",
+                    "$originalId": "mP2dVIPYJ",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "tS58QB1DM",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "1fr",
+                    "$control__iGDFPmYIO": "05",
+                    "$control__OLgCE_pHU": "Acompanhamento Consultivo",
+                    "$control__qKtwMpPxt": "Entregamos balancetes, demonstrativos e orientação contínua para apoiar decisões seguras e o crescimento do negócio."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

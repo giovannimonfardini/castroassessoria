@@ -1,0 +1,2286 @@
+{
+  "id": "HY8Jx2YSX",
+  "type": "WebPageNode",
+  "name": "Team",
+  "$breakpoints": [
+    {
+      "id": "fYbcdIMHH",
+      "name": "Desktop",
+      "mediaQueryRange": "(min-width: 1200px)"
+    },
+    {
+      "id": "DRzsicKnl",
+      "name": "Tablet",
+      "mediaQueryRange": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "id": "AxBFTFUmU",
+      "name": "Phone",
+      "mediaQueryRange": "(max-width: 809.98px)"
+    }
+  ],
+  "$layoutTemplateDisplayName": "Main Layout",
+  "$layoutTemplateId": "yyXYJL1tJ",
+  "layoutTemplate": "yyXYJL1tJ",
+  "path": "/team",
+  "variables": [
+    {
+      "optional": true,
+      "expectedType": "enum",
+      "type": "controlReference",
+      "name": "Category",
+      "id": "RzfxQPv5F",
+      "source": "SJuRaGBDM",
+      "control": "SEkTvvkg1"
+    }
+  ],
+  "children": [
+    {
+      "id": "fYbcdIMHH",
+      "type": "FrameNode",
+      "name": "Desktop",
+      "$isPrimary": true,
+      "$layoutTemplateDisplayName": "Main Layout",
+      "$layoutTemplateId": "yyXYJL1tJ",
+      "fill": "#ffffff",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "1200px",
+      "children": [
+        {
+          "id": "BFlJw0D05",
+          "type": "FrameNode",
+          "name": "Hero",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "8px 8px 0px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "bBIj8JerB",
+              "type": "FrameNode",
+              "name": "Stage",
+              "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1424px",
+              "overflow": "clip",
+              "padding": "200px 48px 72px 48px",
+              "position": "relative",
+              "radius": "24px",
+              "stackAlignment": "center",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "xWLDLaDb3",
+                  "type": "RichTextNode",
+                  "name": "Texture",
+                  "fontName": "LED Dot",
+                  "fontSize": "11px",
+                  "fontStyle": "normal",
+                  "fontWeight": 400,
+                  "letterSpacing": "0.25em",
+                  "lineHeight": "1.7em",
+                  "textColor": "rgba(255, 255, 255, 0.1)",
+                  "height": "auto",
+                  "masks": [
+                    {
+                      "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 70%)",
+                      "maskComposite": "add",
+                      "maskMode": "luminance",
+                      "maskResize": "cover",
+                      "maskRepeat": "no-repeat",
+                      "maskPosition": "center"
+                    }
+                  ],
+                  "pointerEvents": "none",
+                  "position": "absolute",
+                  "tag": "p",
+                  "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                  "userSelect": "none",
+                  "width": "100%",
+                  "children": [
+                    {
+                      "id": "v:xWLDLaDb3:0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "LED Dot",
+                      "fontSize": "11px",
+                      "fontStyle": "normal",
+                      "fontWeight": 400,
+                      "letterSpacing": "0.25em",
+                      "lineHeight": "1.7em",
+                      "textColor": "rgba(255, 255, 255, 0.1)",
+                      "children": [
+                        {
+                          "id": "v:xWLDLaDb3:0:0",
+                          "type": "TextRun",
+                          "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "LED Dot",
+                          "fontSize": "11px",
+                          "fontStyle": "normal",
+                          "fontWeight": 400,
+                          "letterSpacing": "0.25em",
+                          "textColor": "rgba(255, 255, 255, 0.1)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "wzD50H5P2",
+                  "type": "FrameNode",
+                  "name": "Hero Content",
+                  "gap": "28px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "maxWidth": "1280px",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "zIndex": 1,
+                  "children": [
+                    {
+                      "id": "moAQP7Csy",
+                      "type": "FrameNode",
+                      "name": "Eyebrow",
+                      "gap": "8px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "sF_VzTpSc",
+                          "type": "FrameNode",
+                          "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                          "height": "6px",
+                          "name": null,
+                          "position": "relative",
+                          "radius": "3px",
+                          "width": "6px",
+                          "$rect": {
+                            "x": -3,
+                            "y": -3,
+                            "width": 6,
+                            "height": 6
+                          }
+                        },
+                        {
+                          "id": "sl6XQSSyj",
+                          "type": "RichTextNode",
+                          "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                          "textStylePreset": "MilSWiIqT",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Equipe",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:sl6XQSSyj:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                              "textStylePreset": "MilSWiIqT",
+                              "children": [
+                                {
+                                  "id": "v:sl6XQSSyj:0:0",
+                                  "type": "TextRun",
+                                  "text": "Equipe",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "a0eFnhj7Y",
+                      "type": "RichTextNode",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                      "textStylePreset": "VSnQ4jmQa",
+                      "height": "auto",
+                      "maxWidth": "900px",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h1",
+                      "text": "As pessoas por trás da visão.",
+                      "textEffect": {
+                        "threshold": 0.2,
+                        "trigger": "onInView",
+                        "tokenization": "word",
+                        "delay": "0.04s",
+                        "style": {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "18px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg",
+                          "blur": "6px",
+                          "transition": {
+                            "type": "tween",
+                            "ease": [
+                              0.2,
+                              0.8,
+                              0.2,
+                              1
+                            ],
+                            "duration": "0.7s",
+                            "delay": "0.05s"
+                          }
+                        }
+                      },
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:a0eFnhj7Y:0",
+                          "type": "TextBlock",
+                          "tag": "h1",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                          "textStylePreset": "VSnQ4jmQa",
+                          "children": [
+                            {
+                              "id": "v:a0eFnhj7Y:0:0",
+                              "type": "TextRun",
+                              "text": "As pessoas por trás da visão.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "MEiOrZp_3",
+                      "type": "FrameNode",
+                      "height": "auto",
+                      "layout": "stack",
+                      "name": null,
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "end",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "space-between",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "i7dC2jeRT",
+                          "type": "RichTextNode",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                          "textStylePreset": "mHpl3Y__X",
+                          "height": "auto",
+                          "maxWidth": "520px",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Estrategistas, operadores, analistas e especialistas setoriais que atuam em nível sênior em todos os projetos.",
+                          "textEffect": {
+                            "threshold": 0.2,
+                            "trigger": "onInView",
+                            "tokenization": "line",
+                            "delay": "0.08s",
+                            "style": {
+                              "opacity": 0,
+                              "x": "0px",
+                              "y": "18px",
+                              "scale": 1,
+                              "rotate": "0deg",
+                              "skewX": "0deg",
+                              "skewY": "0deg",
+                              "blur": "6px",
+                              "transition": {
+                                "type": "tween",
+                                "ease": [
+                                  0.2,
+                                  0.8,
+                                  0.2,
+                                  1
+                                ],
+                                "duration": "0.7s",
+                                "delay": "0.05s"
+                              }
+                            }
+                          },
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:i7dC2jeRT:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textAlignment": "start",
+                              "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                              "textStylePreset": "mHpl3Y__X",
+                              "children": [
+                                {
+                                  "id": "v:i7dC2jeRT:0:0",
+                                  "type": "TextRun",
+                                  "text": "Estrategistas, operadores, analistas e especialistas setoriais que atuam em nível sênior em todos os projetos.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "RHH_BjSyg",
+                          "type": "ComponentInstanceNode",
+                          "$componentDisplayName": "Button",
+                          "paginationVariants": null,
+                          "component": "zQFLIJJh9",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "width": "auto",
+                          "$control__variant": "dBua6WgpV",
+                          "$control__bNkEyTSCI": "Agendar Consultoria",
+                          "$control__mLChxkvv0": "/book-a-consultation",
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "JSgIlFwoY",
+          "type": "FrameNode",
+          "name": "People",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "120px 56px 120px 56px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "wCg4ra5v3",
+              "type": "FrameNode",
+              "name": "Container",
+              "gap": "40px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1280px",
+              "padding": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "otF6d0Nrl",
+                  "type": "FrameNode",
+                  "name": "Filters",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": true,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "oC1w5G_g2",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "CategoryTabs",
+                      "paginationVariants": null,
+                      "component": "codeFile/gPafqma:default",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__tabs": "Todos, Liderança, Estratégia, Crescimento, Operações",
+                      "$control__activeFill": "#000000",
+                      "$control__activeText": "#FFFFFF",
+                      "$control__fill": "#F3F3F5",
+                      "$control__text": "#0E0E10",
+                      "$control__radius": 9,
+                      "$control__gap": 8,
+                      "$control__font": {
+                        "variant": "Medium",
+                        "fontSize": "15px",
+                        "letterSpacing": "-0.03em",
+                        "lineHeight": "1em"
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "r9zwdpDkc",
+                  "type": "FrameNode",
+                  "name": "Team List",
+                  "collectionList": {
+                    "collection": "SJuRaGBDM",
+                    "repeatedDescendantId": "eHubn3O0X",
+                    "sorting": [
+                      {
+                        "variable": {
+                          "type": "reference",
+                          "id": "a2ahUrLCz",
+                          "providerId": "r9zwdpDkc"
+                        },
+                        "direction": "asc"
+                      }
+                    ]
+                  },
+                  "gap": "48px 12px",
+                  "gridAlignment": "start",
+                  "gridColumnCount": 3,
+                  "gridColumnMinWidth": "50px",
+                  "height": "auto",
+                  "layout": "grid",
+                  "padding": "0px",
+                  "position": "relative",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "eHubn3O0X",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Team Card",
+                      "paginationVariants": null,
+                      "component": "e7EHN186b",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__variant": "gTNhG7Mn4",
+                      "$control__iidSC2nim": {
+                        "type": "reference",
+                        "id": "dFeI5a2RG",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__eocrFktPI": {
+                        "type": "reference",
+                        "id": "e2Byswk7P",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__GAtwKqJFK": {
+                        "type": "reference",
+                        "id": "uaQoNYu_6",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__FKkx6zEhZ": {
+                        "type": "reference",
+                        "id": "JE5K6o3mh",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__LOCxmF1Mz": {
+                        "type": "reference",
+                        "id": "g9DGRfSmp",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__k1GlyXo4e": {
+                        "from": {
+                          "type": "reference",
+                          "id": "SEkTvvkg1",
+                          "providerId": "r9zwdpDkc"
+                        },
+                        "transforms": [
+                          {
+                            "name": "optionToDisplayName"
+                          }
+                        ]
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "eJdGSxH0W",
+          "type": "FrameNode",
+          "name": "CTA",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "0px 8px 8px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "yLsy9Yji1",
+              "type": "ComponentInstanceNode",
+              "$componentDisplayName": "CTA Banner",
+              "appearEffect": {
+                "trigger": "onInView",
+                "threshold": 0.15,
+                "replay": true,
+                "enter": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                },
+                "exit": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                }
+              },
+              "paginationVariants": null,
+              "component": "ftm0rGKrm",
+              "height": "auto",
+              "maxWidth": "1424px",
+              "name": null,
+              "position": "relative",
+              "width": "1fr",
+              "$control__variant": "yeEBKdwqi",
+              "$control__a_tMwJpoE": "Trabalhe com nossa equipe",
+              "$control__RJb5LgG_x": "Vamos construir o próximo capítulo.",
+              "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+              "$control__BzIxSGzoQ": "Agendar Consultoria",
+              "$control__nTfNSLe5H": "/book-a-consultation",
+              "$control__DmE1fNn1I": "data:framer/asset-reference,dCeOZUTabOw3g8UkAwyfySTJu4M.jpg?originalFilename=photo-1518005076933-9ef6bec005cb%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1800",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 200
+      }
+    },
+    {
+      "id": "DRzsicKnl",
+      "type": "FrameNode",
+      "name": "Tablet",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Main Layout",
+      "$layoutTemplateId": "yyXYJL1tJ",
+      "$originalId": "fYbcdIMHH",
+      "fill": "#ffffff",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "1400px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "810px",
+      "children": [
+        {
+          "id": "DRzsicKnlBFlJw0D05",
+          "type": "FrameNode",
+          "name": "Hero",
+          "$originalId": "BFlJw0D05",
+          "$replicaId": "DRzsicKnl",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "8px 8px 0px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "DRzsicKnlbBIj8JerB",
+              "type": "FrameNode",
+              "name": "Stage",
+              "$originalId": "bBIj8JerB",
+              "$replicaId": "DRzsicKnl",
+              "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1424px",
+              "overflow": "clip",
+              "padding": "170px 24px 56px 24px",
+              "position": "relative",
+              "radius": "24px",
+              "stackAlignment": "center",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "DRzsicKnlxWLDLaDb3",
+                  "type": "RichTextNode",
+                  "name": "Texture",
+                  "$originalId": "xWLDLaDb3",
+                  "$replicaId": "DRzsicKnl",
+                  "fontName": "LED Dot",
+                  "fontSize": "11px",
+                  "fontStyle": "normal",
+                  "fontWeight": 400,
+                  "letterSpacing": "0.25em",
+                  "lineHeight": "1.7em",
+                  "textColor": "rgba(255, 255, 255, 0.1)",
+                  "height": "auto",
+                  "masks": [
+                    {
+                      "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 70%)",
+                      "maskComposite": "add",
+                      "maskMode": "luminance",
+                      "maskResize": "cover",
+                      "maskRepeat": "no-repeat",
+                      "maskPosition": "center"
+                    }
+                  ],
+                  "pointerEvents": "none",
+                  "position": "absolute",
+                  "tag": "p",
+                  "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                  "userSelect": "none",
+                  "width": "100%",
+                  "children": [
+                    {
+                      "id": "v:DRzsicKnlxWLDLaDb3:0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "LED Dot",
+                      "fontSize": "11px",
+                      "fontStyle": "normal",
+                      "fontWeight": 400,
+                      "letterSpacing": "0.25em",
+                      "lineHeight": "1.7em",
+                      "textColor": "rgba(255, 255, 255, 0.1)",
+                      "children": [
+                        {
+                          "id": "v:DRzsicKnlxWLDLaDb3:0:0",
+                          "type": "TextRun",
+                          "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "LED Dot",
+                          "fontSize": "11px",
+                          "fontStyle": "normal",
+                          "fontWeight": 400,
+                          "letterSpacing": "0.25em",
+                          "textColor": "rgba(255, 255, 255, 0.1)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "DRzsicKnlwzD50H5P2",
+                  "type": "FrameNode",
+                  "name": "Hero Content",
+                  "$originalId": "wzD50H5P2",
+                  "$replicaId": "DRzsicKnl",
+                  "gap": "28px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "maxWidth": "1280px",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "zIndex": 1,
+                  "children": [
+                    {
+                      "id": "DRzsicKnlmoAQP7Csy",
+                      "type": "FrameNode",
+                      "name": "Eyebrow",
+                      "$originalId": "moAQP7Csy",
+                      "$replicaId": "DRzsicKnl",
+                      "gap": "8px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "DRzsicKnlsF_VzTpSc",
+                          "type": "FrameNode",
+                          "$originalId": "sF_VzTpSc",
+                          "$replicaId": "DRzsicKnl",
+                          "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                          "height": "6px",
+                          "name": null,
+                          "position": "relative",
+                          "radius": "3px",
+                          "width": "6px",
+                          "$rect": {
+                            "x": -3,
+                            "y": -3,
+                            "width": 6,
+                            "height": 6
+                          }
+                        },
+                        {
+                          "id": "DRzsicKnlsl6XQSSyj",
+                          "type": "RichTextNode",
+                          "$originalId": "sl6XQSSyj",
+                          "$replicaId": "DRzsicKnl",
+                          "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                          "textStylePreset": "MilSWiIqT",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Equipe",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:DRzsicKnlsl6XQSSyj:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                              "textStylePreset": "MilSWiIqT",
+                              "children": [
+                                {
+                                  "id": "v:DRzsicKnlsl6XQSSyj:0:0",
+                                  "type": "TextRun",
+                                  "text": "Equipe",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "DRzsicKnla0eFnhj7Y",
+                      "type": "RichTextNode",
+                      "$originalId": "a0eFnhj7Y",
+                      "$replicaId": "DRzsicKnl",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                      "textStylePreset": "VSnQ4jmQa",
+                      "height": "auto",
+                      "maxWidth": "900px",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h1",
+                      "text": "As pessoas por trás da visão.",
+                      "textEffect": {
+                        "threshold": 0.2,
+                        "trigger": "onInView",
+                        "tokenization": "word",
+                        "delay": "0.04s",
+                        "style": {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "18px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg",
+                          "blur": "6px",
+                          "transition": {
+                            "type": "tween",
+                            "ease": [
+                              0.2,
+                              0.8,
+                              0.2,
+                              1
+                            ],
+                            "duration": "0.7s",
+                            "delay": "0.05s"
+                          }
+                        }
+                      },
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:DRzsicKnla0eFnhj7Y:0",
+                          "type": "TextBlock",
+                          "tag": "h1",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                          "textStylePreset": "VSnQ4jmQa",
+                          "children": [
+                            {
+                              "id": "v:DRzsicKnla0eFnhj7Y:0:0",
+                              "type": "TextRun",
+                              "text": "As pessoas por trás da visão.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "DRzsicKnlMEiOrZp_3",
+                      "type": "FrameNode",
+                      "$originalId": "MEiOrZp_3",
+                      "$replicaId": "DRzsicKnl",
+                      "height": "auto",
+                      "layout": "stack",
+                      "name": null,
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "end",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "space-between",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "DRzsicKnli7dC2jeRT",
+                          "type": "RichTextNode",
+                          "$originalId": "i7dC2jeRT",
+                          "$replicaId": "DRzsicKnl",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                          "textStylePreset": "mHpl3Y__X",
+                          "height": "auto",
+                          "maxWidth": "520px",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Estrategistas, operadores, analistas e especialistas setoriais que atuam em nível sênior em todos os projetos.",
+                          "textEffect": {
+                            "threshold": 0.2,
+                            "trigger": "onInView",
+                            "tokenization": "line",
+                            "delay": "0.08s",
+                            "style": {
+                              "opacity": 0,
+                              "x": "0px",
+                              "y": "18px",
+                              "scale": 1,
+                              "rotate": "0deg",
+                              "skewX": "0deg",
+                              "skewY": "0deg",
+                              "blur": "6px",
+                              "transition": {
+                                "type": "tween",
+                                "ease": [
+                                  0.2,
+                                  0.8,
+                                  0.2,
+                                  1
+                                ],
+                                "duration": "0.7s",
+                                "delay": "0.05s"
+                              }
+                            }
+                          },
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:DRzsicKnli7dC2jeRT:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textAlignment": "start",
+                              "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                              "textStylePreset": "mHpl3Y__X",
+                              "children": [
+                                {
+                                  "id": "v:DRzsicKnli7dC2jeRT:0:0",
+                                  "type": "TextRun",
+                                  "text": "Estrategistas, operadores, analistas e especialistas setoriais que atuam em nível sênior em todos os projetos.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "DRzsicKnlRHH_BjSyg",
+                          "type": "ComponentInstanceNode",
+                          "$componentDisplayName": "Button",
+                          "$originalId": "RHH_BjSyg",
+                          "$replicaId": "DRzsicKnl",
+                          "paginationVariants": null,
+                          "component": "zQFLIJJh9",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "width": "auto",
+                          "$control__variant": "dBua6WgpV",
+                          "$control__bNkEyTSCI": "Agendar Consultoria",
+                          "$control__mLChxkvv0": "/book-a-consultation",
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "DRzsicKnlJSgIlFwoY",
+          "type": "FrameNode",
+          "name": "People",
+          "$originalId": "JSgIlFwoY",
+          "$replicaId": "DRzsicKnl",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "88px 32px 88px 32px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "DRzsicKnlwCg4ra5v3",
+              "type": "FrameNode",
+              "name": "Container",
+              "$originalId": "wCg4ra5v3",
+              "$replicaId": "DRzsicKnl",
+              "gap": "40px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1280px",
+              "padding": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "DRzsicKnlotF6d0Nrl",
+                  "type": "FrameNode",
+                  "name": "Filters",
+                  "$originalId": "otF6d0Nrl",
+                  "$replicaId": "DRzsicKnl",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": true,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "DRzsicKnloC1w5G_g2",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "CategoryTabs",
+                      "$originalId": "oC1w5G_g2",
+                      "$replicaId": "DRzsicKnl",
+                      "paginationVariants": null,
+                      "component": "codeFile/gPafqma:default",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__tabs": "Todos, Liderança, Estratégia, Crescimento, Operações",
+                      "$control__activeFill": "#000000",
+                      "$control__activeText": "#FFFFFF",
+                      "$control__fill": "#F3F3F5",
+                      "$control__text": "#0E0E10",
+                      "$control__radius": 9,
+                      "$control__gap": 8,
+                      "$control__font": {
+                        "variant": "Medium",
+                        "fontSize": "15px",
+                        "letterSpacing": "-0.03em",
+                        "lineHeight": "1em"
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "DRzsicKnlr9zwdpDkc",
+                  "type": "FrameNode",
+                  "name": "Team List",
+                  "$originalId": "r9zwdpDkc",
+                  "$replicaId": "DRzsicKnl",
+                  "collectionList": {
+                    "collection": "SJuRaGBDM",
+                    "repeatedDescendantId": "eHubn3O0X",
+                    "sorting": [
+                      {
+                        "variable": {
+                          "type": "reference",
+                          "id": "a2ahUrLCz",
+                          "providerId": "DRzsicKnlr9zwdpDkc"
+                        },
+                        "direction": "asc"
+                      }
+                    ]
+                  },
+                  "gap": "48px 12px",
+                  "gridAlignment": "start",
+                  "gridColumnCount": 2,
+                  "gridColumnMinWidth": "50px",
+                  "height": "auto",
+                  "layout": "grid",
+                  "padding": "0px",
+                  "position": "relative",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "DRzsicKnleHubn3O0X",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Team Card",
+                      "$originalId": "eHubn3O0X",
+                      "$replicaId": "DRzsicKnl",
+                      "paginationVariants": null,
+                      "component": "e7EHN186b",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__variant": "gTNhG7Mn4",
+                      "$control__iidSC2nim": {
+                        "type": "reference",
+                        "id": "dFeI5a2RG",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__eocrFktPI": {
+                        "type": "reference",
+                        "id": "e2Byswk7P",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__GAtwKqJFK": {
+                        "type": "reference",
+                        "id": "uaQoNYu_6",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__FKkx6zEhZ": {
+                        "type": "reference",
+                        "id": "JE5K6o3mh",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__LOCxmF1Mz": {
+                        "type": "reference",
+                        "id": "g9DGRfSmp",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__k1GlyXo4e": {
+                        "from": {
+                          "type": "reference",
+                          "id": "SEkTvvkg1",
+                          "providerId": "r9zwdpDkc"
+                        },
+                        "transforms": [
+                          {
+                            "name": "optionToDisplayName"
+                          }
+                        ]
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "DRzsicKnleJdGSxH0W",
+          "type": "FrameNode",
+          "name": "CTA",
+          "$originalId": "eJdGSxH0W",
+          "$replicaId": "DRzsicKnl",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "0px 8px 8px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "DRzsicKnlyLsy9Yji1",
+              "type": "ComponentInstanceNode",
+              "$componentDisplayName": "CTA Banner",
+              "$originalId": "yLsy9Yji1",
+              "$replicaId": "DRzsicKnl",
+              "appearEffect": {
+                "trigger": "onInView",
+                "threshold": 0.15,
+                "replay": true,
+                "enter": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                },
+                "exit": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                }
+              },
+              "paginationVariants": null,
+              "component": "ftm0rGKrm",
+              "height": "auto",
+              "maxWidth": "1424px",
+              "name": null,
+              "position": "relative",
+              "width": "1fr",
+              "$control__variant": "yeEBKdwqi",
+              "$control__a_tMwJpoE": "Trabalhe com nossa equipe",
+              "$control__RJb5LgG_x": "Vamos construir o próximo capítulo.",
+              "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+              "$control__BzIxSGzoQ": "Agendar Consultoria",
+              "$control__nTfNSLe5H": "/book-a-consultation",
+              "$control__DmE1fNn1I": "data:framer/asset-reference,dCeOZUTabOw3g8UkAwyfySTJu4M.jpg?originalFilename=photo-1518005076933-9ef6bec005cb%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1800",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 1400,
+        "y": 0,
+        "width": 810,
+        "height": 200
+      }
+    },
+    {
+      "id": "AxBFTFUmU",
+      "type": "FrameNode",
+      "name": "Phone",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Main Layout",
+      "$layoutTemplateId": "yyXYJL1tJ",
+      "$originalId": "fYbcdIMHH",
+      "fill": "#ffffff",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "2400px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "390px",
+      "children": [
+        {
+          "id": "AxBFTFUmUBFlJw0D05",
+          "type": "FrameNode",
+          "name": "Hero",
+          "$originalId": "BFlJw0D05",
+          "$replicaId": "AxBFTFUmU",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "8px 8px 0px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "AxBFTFUmUbBIj8JerB",
+              "type": "FrameNode",
+              "name": "Stage",
+              "$originalId": "bBIj8JerB",
+              "$replicaId": "AxBFTFUmU",
+              "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1424px",
+              "overflow": "clip",
+              "padding": "150px 12px 40px 12px",
+              "position": "relative",
+              "radius": "18px",
+              "stackAlignment": "center",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "AxBFTFUmUxWLDLaDb3",
+                  "type": "RichTextNode",
+                  "name": "Texture",
+                  "$originalId": "xWLDLaDb3",
+                  "$replicaId": "AxBFTFUmU",
+                  "fontName": "LED Dot",
+                  "fontSize": "11px",
+                  "fontStyle": "normal",
+                  "fontWeight": 400,
+                  "letterSpacing": "0.25em",
+                  "lineHeight": "1.7em",
+                  "textColor": "rgba(255, 255, 255, 0.1)",
+                  "height": "auto",
+                  "masks": [
+                    {
+                      "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 70%)",
+                      "maskComposite": "add",
+                      "maskMode": "luminance",
+                      "maskResize": "cover",
+                      "maskRepeat": "no-repeat",
+                      "maskPosition": "center"
+                    }
+                  ],
+                  "pointerEvents": "none",
+                  "position": "absolute",
+                  "tag": "p",
+                  "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                  "userSelect": "none",
+                  "width": "100%",
+                  "children": [
+                    {
+                      "id": "v:AxBFTFUmUxWLDLaDb3:0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "LED Dot",
+                      "fontSize": "11px",
+                      "fontStyle": "normal",
+                      "fontWeight": 400,
+                      "letterSpacing": "0.25em",
+                      "lineHeight": "1.7em",
+                      "textColor": "rgba(255, 255, 255, 0.1)",
+                      "children": [
+                        {
+                          "id": "v:AxBFTFUmUxWLDLaDb3:0:0",
+                          "type": "TextRun",
+                          "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "LED Dot",
+                          "fontSize": "11px",
+                          "fontStyle": "normal",
+                          "fontWeight": 400,
+                          "letterSpacing": "0.25em",
+                          "textColor": "rgba(255, 255, 255, 0.1)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "AxBFTFUmUwzD50H5P2",
+                  "type": "FrameNode",
+                  "name": "Hero Content",
+                  "$originalId": "wzD50H5P2",
+                  "$replicaId": "AxBFTFUmU",
+                  "gap": "28px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "maxWidth": "1280px",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "zIndex": 1,
+                  "children": [
+                    {
+                      "id": "AxBFTFUmUmoAQP7Csy",
+                      "type": "FrameNode",
+                      "name": "Eyebrow",
+                      "$originalId": "moAQP7Csy",
+                      "$replicaId": "AxBFTFUmU",
+                      "gap": "8px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "AxBFTFUmUsF_VzTpSc",
+                          "type": "FrameNode",
+                          "$originalId": "sF_VzTpSc",
+                          "$replicaId": "AxBFTFUmU",
+                          "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                          "height": "6px",
+                          "name": null,
+                          "position": "relative",
+                          "radius": "3px",
+                          "width": "6px",
+                          "$rect": {
+                            "x": -3,
+                            "y": -3,
+                            "width": 6,
+                            "height": 6
+                          }
+                        },
+                        {
+                          "id": "AxBFTFUmUsl6XQSSyj",
+                          "type": "RichTextNode",
+                          "$originalId": "sl6XQSSyj",
+                          "$replicaId": "AxBFTFUmU",
+                          "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                          "textStylePreset": "MilSWiIqT",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Equipe",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:AxBFTFUmUsl6XQSSyj:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                              "textStylePreset": "MilSWiIqT",
+                              "children": [
+                                {
+                                  "id": "v:AxBFTFUmUsl6XQSSyj:0:0",
+                                  "type": "TextRun",
+                                  "text": "Equipe",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "AxBFTFUmUa0eFnhj7Y",
+                      "type": "RichTextNode",
+                      "$originalId": "a0eFnhj7Y",
+                      "$replicaId": "AxBFTFUmU",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                      "textStylePreset": "VSnQ4jmQa",
+                      "height": "auto",
+                      "maxWidth": "900px",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h1",
+                      "text": "As pessoas por trás da visão.",
+                      "textEffect": {
+                        "threshold": 0.2,
+                        "trigger": "onInView",
+                        "tokenization": "word",
+                        "delay": "0.04s",
+                        "style": {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "18px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg",
+                          "blur": "6px",
+                          "transition": {
+                            "type": "tween",
+                            "ease": [
+                              0.2,
+                              0.8,
+                              0.2,
+                              1
+                            ],
+                            "duration": "0.7s",
+                            "delay": "0.05s"
+                          }
+                        }
+                      },
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:AxBFTFUmUa0eFnhj7Y:0",
+                          "type": "TextBlock",
+                          "tag": "h1",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                          "textStylePreset": "VSnQ4jmQa",
+                          "children": [
+                            {
+                              "id": "v:AxBFTFUmUa0eFnhj7Y:0:0",
+                              "type": "TextRun",
+                              "text": "As pessoas por trás da visão.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "AxBFTFUmUMEiOrZp_3",
+                      "type": "FrameNode",
+                      "$originalId": "MEiOrZp_3",
+                      "$replicaId": "AxBFTFUmU",
+                      "gap": "24px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "name": null,
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "AxBFTFUmUi7dC2jeRT",
+                          "type": "RichTextNode",
+                          "$originalId": "i7dC2jeRT",
+                          "$replicaId": "AxBFTFUmU",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                          "textStylePreset": "mHpl3Y__X",
+                          "height": "auto",
+                          "maxWidth": "520px",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Estrategistas, operadores, analistas e especialistas setoriais que atuam em nível sênior em todos os projetos.",
+                          "textEffect": {
+                            "threshold": 0.2,
+                            "trigger": "onInView",
+                            "tokenization": "line",
+                            "delay": "0.08s",
+                            "style": {
+                              "opacity": 0,
+                              "x": "0px",
+                              "y": "18px",
+                              "scale": 1,
+                              "rotate": "0deg",
+                              "skewX": "0deg",
+                              "skewY": "0deg",
+                              "blur": "6px",
+                              "transition": {
+                                "type": "tween",
+                                "ease": [
+                                  0.2,
+                                  0.8,
+                                  0.2,
+                                  1
+                                ],
+                                "duration": "0.7s",
+                                "delay": "0.05s"
+                              }
+                            }
+                          },
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:AxBFTFUmUi7dC2jeRT:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textAlignment": "start",
+                              "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                              "textStylePreset": "mHpl3Y__X",
+                              "children": [
+                                {
+                                  "id": "v:AxBFTFUmUi7dC2jeRT:0:0",
+                                  "type": "TextRun",
+                                  "text": "Estrategistas, operadores, analistas e especialistas setoriais que atuam em nível sênior em todos os projetos.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "AxBFTFUmURHH_BjSyg",
+                          "type": "ComponentInstanceNode",
+                          "$componentDisplayName": "Button",
+                          "$originalId": "RHH_BjSyg",
+                          "$replicaId": "AxBFTFUmU",
+                          "paginationVariants": null,
+                          "component": "zQFLIJJh9",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "width": "auto",
+                          "$control__variant": "dBua6WgpV",
+                          "$control__bNkEyTSCI": "Agendar Consultoria",
+                          "$control__mLChxkvv0": "/book-a-consultation",
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "AxBFTFUmUJSgIlFwoY",
+          "type": "FrameNode",
+          "name": "People",
+          "$originalId": "JSgIlFwoY",
+          "$replicaId": "AxBFTFUmU",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "64px 20px 64px 20px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "AxBFTFUmUwCg4ra5v3",
+              "type": "FrameNode",
+              "name": "Container",
+              "$originalId": "wCg4ra5v3",
+              "$replicaId": "AxBFTFUmU",
+              "gap": "36px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1280px",
+              "padding": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "AxBFTFUmUotF6d0Nrl",
+                  "type": "FrameNode",
+                  "name": "Filters",
+                  "$originalId": "otF6d0Nrl",
+                  "$replicaId": "AxBFTFUmU",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": true,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "AxBFTFUmUoC1w5G_g2",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "CategoryTabs",
+                      "$originalId": "oC1w5G_g2",
+                      "$replicaId": "AxBFTFUmU",
+                      "paginationVariants": null,
+                      "component": "codeFile/gPafqma:default",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__tabs": "Todos, Liderança, Estratégia, Crescimento, Operações",
+                      "$control__activeFill": "#000000",
+                      "$control__activeText": "#FFFFFF",
+                      "$control__fill": "#F3F3F5",
+                      "$control__text": "#0E0E10",
+                      "$control__radius": 9,
+                      "$control__gap": 8,
+                      "$control__font": {
+                        "variant": "Medium",
+                        "fontSize": "15px",
+                        "letterSpacing": "-0.03em",
+                        "lineHeight": "1em"
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "AxBFTFUmUr9zwdpDkc",
+                  "type": "FrameNode",
+                  "name": "Team List",
+                  "$originalId": "r9zwdpDkc",
+                  "$replicaId": "AxBFTFUmU",
+                  "collectionList": {
+                    "collection": "SJuRaGBDM",
+                    "repeatedDescendantId": "eHubn3O0X",
+                    "sorting": [
+                      {
+                        "variable": {
+                          "type": "reference",
+                          "id": "a2ahUrLCz",
+                          "providerId": "AxBFTFUmUr9zwdpDkc"
+                        },
+                        "direction": "asc"
+                      }
+                    ]
+                  },
+                  "gap": "36px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "AxBFTFUmUeHubn3O0X",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Team Card",
+                      "$originalId": "eHubn3O0X",
+                      "$replicaId": "AxBFTFUmU",
+                      "paginationVariants": null,
+                      "component": "e7EHN186b",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__variant": "gTNhG7Mn4",
+                      "$control__iidSC2nim": {
+                        "type": "reference",
+                        "id": "dFeI5a2RG",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__eocrFktPI": {
+                        "type": "reference",
+                        "id": "e2Byswk7P",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__GAtwKqJFK": {
+                        "type": "reference",
+                        "id": "uaQoNYu_6",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__FKkx6zEhZ": {
+                        "type": "reference",
+                        "id": "JE5K6o3mh",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__LOCxmF1Mz": {
+                        "type": "reference",
+                        "id": "g9DGRfSmp",
+                        "providerId": "r9zwdpDkc"
+                      },
+                      "$control__k1GlyXo4e": {
+                        "from": {
+                          "type": "reference",
+                          "id": "SEkTvvkg1",
+                          "providerId": "r9zwdpDkc"
+                        },
+                        "transforms": [
+                          {
+                            "name": "optionToDisplayName"
+                          }
+                        ]
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "AxBFTFUmUeJdGSxH0W",
+          "type": "FrameNode",
+          "name": "CTA",
+          "$originalId": "eJdGSxH0W",
+          "$replicaId": "AxBFTFUmU",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "0px 8px 8px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "AxBFTFUmUyLsy9Yji1",
+              "type": "ComponentInstanceNode",
+              "$componentDisplayName": "CTA Banner",
+              "$originalId": "yLsy9Yji1",
+              "$replicaId": "AxBFTFUmU",
+              "appearEffect": {
+                "trigger": "onInView",
+                "threshold": 0.15,
+                "replay": true,
+                "enter": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                },
+                "exit": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                }
+              },
+              "paginationVariants": null,
+              "component": "ftm0rGKrm",
+              "height": "auto",
+              "maxWidth": "1424px",
+              "name": null,
+              "position": "relative",
+              "width": "1fr",
+              "$control__variant": "ASIN1iFqD",
+              "$control__a_tMwJpoE": "Trabalhe com nossa equipe",
+              "$control__RJb5LgG_x": "Vamos construir o próximo capítulo.",
+              "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+              "$control__BzIxSGzoQ": "Agendar Consultoria",
+              "$control__nTfNSLe5H": "/book-a-consultation",
+              "$control__DmE1fNn1I": "data:framer/asset-reference,dCeOZUTabOw3g8UkAwyfySTJu4M.jpg?originalFilename=photo-1518005076933-9ef6bec005cb%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1800",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 2400,
+        "y": 0,
+        "width": 390,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

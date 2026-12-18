@@ -1,0 +1,274 @@
+[
+  {
+    "id": "eJdGSxH0W",
+    "type": "FrameNode",
+    "name": "CTA",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "yLsy9Yji1",
+        "type": "ComponentInstanceNode",
+        "$componentDisplayName": "CTA Banner",
+        "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.15,
+          "replay": true,
+          "enter": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          },
+          "exit": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          }
+        },
+        "paginationVariants": null,
+        "component": "ftm0rGKrm",
+        "height": "auto",
+        "maxWidth": "1424px",
+        "name": null,
+        "position": "relative",
+        "width": "1fr",
+        "$control__variant": "yeEBKdwqi",
+        "$control__a_tMwJpoE": "Trabalhe com nossa equipe",
+        "$control__RJb5LgG_x": "Vamos construir o próximo capítulo.",
+        "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+        "$control__BzIxSGzoQ": "Agendar Consultoria",
+        "$control__nTfNSLe5H": "/book-a-consultation",
+        "$control__DmE1fNn1I": "data:framer/asset-reference,dCeOZUTabOw3g8UkAwyfySTJu4M.jpg?originalFilename=photo-1518005076933-9ef6bec005cb%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1800"
+      }
+    ]
+  },
+  {
+    "id": "DRzsicKnleJdGSxH0W",
+    "type": "FrameNode",
+    "name": "CTA",
+    "$originalId": "eJdGSxH0W",
+    "$replicaId": "DRzsicKnl",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "DRzsicKnlyLsy9Yji1",
+        "type": "ComponentInstanceNode",
+        "$componentDisplayName": "CTA Banner",
+        "$originalId": "yLsy9Yji1",
+        "$replicaId": "DRzsicKnl",
+        "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.15,
+          "replay": true,
+          "enter": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          },
+          "exit": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          }
+        },
+        "paginationVariants": null,
+        "component": "ftm0rGKrm",
+        "height": "auto",
+        "maxWidth": "1424px",
+        "name": null,
+        "position": "relative",
+        "width": "1fr",
+        "$control__variant": "yeEBKdwqi",
+        "$control__a_tMwJpoE": "Trabalhe com nossa equipe",
+        "$control__RJb5LgG_x": "Vamos construir o próximo capítulo.",
+        "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+        "$control__BzIxSGzoQ": "Agendar Consultoria",
+        "$control__nTfNSLe5H": "/book-a-consultation",
+        "$control__DmE1fNn1I": "data:framer/asset-reference,dCeOZUTabOw3g8UkAwyfySTJu4M.jpg?originalFilename=photo-1518005076933-9ef6bec005cb%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1800"
+      }
+    ]
+  },
+  {
+    "id": "AxBFTFUmUeJdGSxH0W",
+    "type": "FrameNode",
+    "name": "CTA",
+    "$originalId": "eJdGSxH0W",
+    "$replicaId": "AxBFTFUmU",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "AxBFTFUmUyLsy9Yji1",
+        "type": "ComponentInstanceNode",
+        "$componentDisplayName": "CTA Banner",
+        "$originalId": "yLsy9Yji1",
+        "$replicaId": "AxBFTFUmU",
+        "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.15,
+          "replay": true,
+          "enter": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          },
+          "exit": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          }
+        },
+        "paginationVariants": null,
+        "component": "ftm0rGKrm",
+        "height": "auto",
+        "maxWidth": "1424px",
+        "name": null,
+        "position": "relative",
+        "width": "1fr",
+        "$control__variant": "ASIN1iFqD",
+        "$control__a_tMwJpoE": "Trabalhe com nossa equipe",
+        "$control__RJb5LgG_x": "Vamos construir o próximo capítulo.",
+        "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+        "$control__BzIxSGzoQ": "Agendar Consultoria",
+        "$control__nTfNSLe5H": "/book-a-consultation",
+        "$control__DmE1fNn1I": "data:framer/asset-reference,dCeOZUTabOw3g8UkAwyfySTJu4M.jpg?originalFilename=photo-1518005076933-9ef6bec005cb%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1800"
+      }
+    ]
+  }
+]

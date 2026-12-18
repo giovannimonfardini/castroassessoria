@@ -1,0 +1,51 @@
+[
+  {
+    "id": "bVECYk8Hh",
+    "type": "FrameNode",
+    "gap": "0px",
+    "height": "8px",
+    "layout": "stack",
+    "name": null,
+    "padding": "0px",
+    "position": "relative",
+    "stackAlignment": "start",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr"
+  },
+  {
+    "id": "lHPRKCxyqbVECYk8Hh",
+    "type": "FrameNode",
+    "$originalId": "bVECYk8Hh",
+    "$replicaId": "lHPRKCxyq",
+    "gap": "0px",
+    "height": "8px",
+    "layout": "stack",
+    "name": null,
+    "padding": "0px",
+    "position": "relative",
+    "stackAlignment": "start",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr"
+  },
+  {
+    "id": "JL8699IcSbVECYk8Hh",
+    "type": "FrameNode",
+    "$originalId": "bVECYk8Hh",
+    "$replicaId": "JL8699IcS",
+    "gap": "0px",
+    "height": "8px",
+    "layout": "stack",
+    "name": null,
+    "padding": "0px",
+    "position": "relative",
+    "stackAlignment": "start",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr"
+  }
+]

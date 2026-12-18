@@ -1,0 +1,3620 @@
+[
+  {
+    "id": "G2vHUvmcI",
+    "type": "FrameNode",
+    "name": "Booking",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "120px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "jaLgJ7uOt",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "sF8oOT5n2",
+            "type": "FrameNode",
+            "gap": "64px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "IUpVPCEfv",
+                "type": "FrameNode",
+                "gap": "36px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "b24jBM4MB",
+                    "type": "FrameNode",
+                    "gap": "14px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "hh7598eDw",
+                        "type": "FrameNode",
+                        "name": "Eyebrow",
+                        "gap": "8px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "NIkFAYT9q",
+                            "type": "FrameNode",
+                            "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "height": "6px",
+                            "name": null,
+                            "position": "relative",
+                            "radius": "3px",
+                            "width": "6px"
+                          },
+                          {
+                            "id": "LdjATtJjZ",
+                            "type": "RichTextNode",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "tag": "p",
+                            "text": "O que esperar",
+                            "width": "auto",
+                            "children": [
+                              {
+                                "id": "v:LdjATtJjZ:0",
+                                "type": "TextBlock",
+                                "tag": "p",
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "textStylePreset": "MilSWiIqT",
+                                "children": [
+                                  {
+                                    "id": "v:LdjATtJjZ:0:0",
+                                    "type": "TextRun",
+                                    "text": "O que esperar",
+                                    "bold": false,
+                                    "italic": false,
+                                    "inlineCode": false,
+                                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "JNsYXrbRi",
+                        "type": "RichTextNode",
+                        "textAlignment": "start",
+                        "textStylePreset": "pH2qTmRkI",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "h2",
+                        "text": "Uma conversa, não um discurso de vendas.",
+                        "textEffect": {
+                          "threshold": 0.2,
+                          "trigger": "onInView",
+                          "tokenization": "word",
+                          "delay": "0.04s",
+                          "style": {
+                            "opacity": 0,
+                            "x": "0px",
+                            "y": "18px",
+                            "scale": 1,
+                            "rotate": "0deg",
+                            "skewX": "0deg",
+                            "skewY": "0deg",
+                            "blur": "6px",
+                            "transition": {
+                              "type": "tween",
+                              "ease": [
+                                0.2,
+                                0.8,
+                                0.2,
+                                1
+                              ],
+                              "duration": "0.7s",
+                              "delay": "0.05s"
+                            }
+                          }
+                        },
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:JNsYXrbRi:0",
+                            "type": "TextBlock",
+                            "tag": "h2",
+                            "textAlignment": "start",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "textStylePreset": "pH2qTmRkI",
+                            "children": [
+                              {
+                                "id": "v:JNsYXrbRi:0:0",
+                                "type": "TextRun",
+                                "text": "Uma conversa, ",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              },
+                              {
+                                "id": "v:JNsYXrbRi:0:1",
+                                "type": "TextRun",
+                                "text": "não um discurso de vendas.",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                                "textBackgroundRadius": "6px",
+                                "textBackgroundPadding": "0px 5px 0px 5px"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "oY86sV1Py",
+                    "type": "FrameNode",
+                    "gap": "0px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "ugXLcUHD0",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Step Row",
+                        "paginationVariants": null,
+                        "component": "tS58QB1DM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__iGDFPmYIO": "01",
+                        "$control__OLgCE_pHU": "Uma conversa inicial de 30 minutos",
+                        "$control__qKtwMpPxt": "Um sócio sênior ouve onde sua empresa está hoje e quais desafios você está enfrentando."
+                      },
+                      {
+                        "id": "Fe6jTfq6n",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Step Row",
+                        "paginationVariants": null,
+                        "component": "tS58QB1DM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__iGDFPmYIO": "02",
+                        "$control__OLgCE_pHU": "Um ponto de vista claro",
+                        "$control__qKtwMpPxt": "Compartilhamos uma perspectiva inicial sobre o desafio e como o abordaríamos."
+                      },
+                      {
+                        "id": "sXntQN7Oq",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Step Row",
+                        "paginationVariants": null,
+                        "component": "tS58QB1DM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__iGDFPmYIO": "03",
+                        "$control__OLgCE_pHU": "Uma proposta de próximo passo",
+                        "$control__qKtwMpPxt": "Havendo alinhamento, definimos escopo, equipe e cronograma em até uma semana."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "ocW05mplm",
+                "type": "FrameNode",
+                "name": "Booking Card",
+                "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "40px",
+                "position": "relative",
+                "radius": "24px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.3fr",
+                "children": [
+                  {
+                    "id": "j_io7qhb2",
+                    "type": "FrameNode",
+                    "name": "Booking Form",
+                    "formSubmitButtonId": "wNl3VKSAQ",
+                    "gap": "20px",
+                    "height": "auto",
+                    "htmlTag": "form",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "vDU5rtRjQ",
+                        "type": "FrameNode",
+                        "gap": "12px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "GQxwEv6wG",
+                            "type": "FrameNode",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "a8V3xqj2H",
+                                "type": "RichTextNode",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Nome",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:a8V3xqj2H:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:a8V3xqj2H:0:0",
+                                        "type": "TextRun",
+                                        "text": "Nome",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "sr3g481qR",
+                                "type": "FormPlainTextInputNode",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Name",
+                                "formInputPlaceholder": "Ana Silva",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formInputRequired": true,
+                                "formTextInputType": "text",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "kY16k9e_E",
+                            "type": "FrameNode",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "i4C8p_48w",
+                                "type": "RichTextNode",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "E-mail Corporativo",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:i4C8p_48w:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:i4C8p_48w:0:0",
+                                        "type": "TextRun",
+                                        "text": "E-mail Corporativo",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "EM78j337H",
+                                "type": "FormPlainTextInputNode",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Work Email",
+                                "formInputPlaceholder": "ana@empresa.com.br",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formInputRequired": true,
+                                "formTextInputType": "email",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "DJaID7uxB",
+                        "type": "FrameNode",
+                        "gap": "12px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "WXI431dTz",
+                            "type": "FrameNode",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "EjaMgWV41",
+                                "type": "RichTextNode",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Empresa",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:EjaMgWV41:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:EjaMgWV41:0:0",
+                                        "type": "TextRun",
+                                        "text": "Empresa",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "ubv1gdZjR",
+                                "type": "FormPlainTextInputNode",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Company",
+                                "formInputPlaceholder": "Nome da empresa",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formInputRequired": true,
+                                "formTextInputType": "text",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "ArLBwoSCH",
+                            "type": "FrameNode",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "P2TfYqk6N",
+                                "type": "RichTextNode",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Cargo",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:P2TfYqk6N:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:P2TfYqk6N:0:0",
+                                        "type": "TextRun",
+                                        "text": "Cargo",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "cVQ61KjG2",
+                                "type": "FormPlainTextInputNode",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Role",
+                                "formInputPlaceholder": "Seu cargo",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formTextInputType": "text",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "O49Z6IixM",
+                        "type": "FrameNode",
+                        "gap": "12px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "e9tTVBTmC",
+                            "type": "FrameNode",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "DZJIrJuyR",
+                                "type": "RichTextNode",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Porte da Empresa",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:DZJIrJuyR:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:DZJIrJuyR:0:0",
+                                        "type": "TextRun",
+                                        "text": "Porte da Empresa",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "pEY2pIePn",
+                                "type": "FormSelectNode",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputIconColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                                "formInputName": "Company Size",
+                                "formSelectOptions": [
+                                  {
+                                    "type": "option",
+                                    "value": "",
+                                    "title": "Selecione o porte"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "1–50",
+                                    "title": "1–50"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "51–200",
+                                    "title": "51–200"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "201–1,000",
+                                    "title": "201–1.000"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "1,000+",
+                                    "title": "1.000+"
+                                  }
+                                ],
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "qgcuP9qwd",
+                            "type": "FrameNode",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "hWGtyYGDI",
+                                "type": "RichTextNode",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Desafio Principal",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:hWGtyYGDI:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:hWGtyYGDI:0:0",
+                                        "type": "TextRun",
+                                        "text": "Desafio Principal",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "DmQ27bHTp",
+                                "type": "FormSelectNode",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputIconColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                                "formInputName": "Primary Challenge",
+                                "formSelectOptions": [
+                                  {
+                                    "type": "option",
+                                    "value": "",
+                                    "title": "Selecione um desafio"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Unclear strategic direction",
+                                    "title": "Direção estratégica indefinida"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Changing market conditions",
+                                    "title": "Mudanças nas condições de mercado"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Operational inefficiencies",
+                                    "title": "Ineficiências operacionais"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Stagnant growth",
+                                    "title": "Crescimento estagnado"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Complex business decisions",
+                                    "title": "Decisões empresariais complexas"
+                                  }
+                                ],
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "jQxhPtfoJ",
+                        "type": "FrameNode",
+                        "gap": "12px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "dh_DUrbB7",
+                            "type": "FrameNode",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "RPMn6nPYR",
+                                "type": "RichTextNode",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Data Preferencial",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:RPMn6nPYR:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:RPMn6nPYR:0:0",
+                                        "type": "TextRun",
+                                        "text": "Data Preferencial",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "KN9xX9BWX",
+                                "type": "FormPlainTextInputNode",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Preferred Date",
+                                "formInputPlaceholder": "",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formTextInputType": "date",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "wRcUrBdPL",
+                            "type": "FrameNode",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "mEeMxdXDL",
+                                "type": "RichTextNode",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Horário Preferencial",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:mEeMxdXDL:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:mEeMxdXDL:0:0",
+                                        "type": "TextRun",
+                                        "text": "Horário Preferencial",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "jlkJGRGa7",
+                                "type": "FormPlainTextInputNode",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Preferred Time",
+                                "formInputPlaceholder": "",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formTextInputType": "time",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "fuiwnbBiQ",
+                        "type": "FrameNode",
+                        "gap": "0px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "8px 0px 0px 0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "wNl3VKSAQ",
+                            "type": "ComponentInstanceNode",
+                            "$componentDisplayName": "Submit Button",
+                            "paginationVariants": null,
+                            "component": "bbwJTj5ne",
+                            "formButtonErrorVariant": "tRD7OyTyG",
+                            "formButtonPendingVariant": "FzHXMTnF0",
+                            "formButtonSuccessVariant": "AJIpTPpiE",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "width": "auto",
+                            "$control__variant": "xYRCJgrx1",
+                            "$control__aPybEihLG": "Solicitar Consultoria"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MT7N5SWanG2vHUvmcI",
+    "type": "FrameNode",
+    "name": "Booking",
+    "$originalId": "G2vHUvmcI",
+    "$replicaId": "MT7N5SWan",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "88px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "MT7N5SWanjaLgJ7uOt",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "jaLgJ7uOt",
+        "$replicaId": "MT7N5SWan",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "MT7N5SWansF8oOT5n2",
+            "type": "FrameNode",
+            "$originalId": "sF8oOT5n2",
+            "$replicaId": "MT7N5SWan",
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "MT7N5SWanIUpVPCEfv",
+                "type": "FrameNode",
+                "$originalId": "IUpVPCEfv",
+                "$replicaId": "MT7N5SWan",
+                "gap": "36px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "MT7N5SWanb24jBM4MB",
+                    "type": "FrameNode",
+                    "$originalId": "b24jBM4MB",
+                    "$replicaId": "MT7N5SWan",
+                    "gap": "14px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "MT7N5SWanhh7598eDw",
+                        "type": "FrameNode",
+                        "name": "Eyebrow",
+                        "$originalId": "hh7598eDw",
+                        "$replicaId": "MT7N5SWan",
+                        "gap": "8px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "MT7N5SWanNIkFAYT9q",
+                            "type": "FrameNode",
+                            "$originalId": "NIkFAYT9q",
+                            "$replicaId": "MT7N5SWan",
+                            "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "height": "6px",
+                            "name": null,
+                            "position": "relative",
+                            "radius": "3px",
+                            "width": "6px"
+                          },
+                          {
+                            "id": "MT7N5SWanLdjATtJjZ",
+                            "type": "RichTextNode",
+                            "$originalId": "LdjATtJjZ",
+                            "$replicaId": "MT7N5SWan",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "tag": "p",
+                            "text": "O que esperar",
+                            "width": "auto",
+                            "children": [
+                              {
+                                "id": "v:MT7N5SWanLdjATtJjZ:0",
+                                "type": "TextBlock",
+                                "tag": "p",
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "textStylePreset": "MilSWiIqT",
+                                "children": [
+                                  {
+                                    "id": "v:MT7N5SWanLdjATtJjZ:0:0",
+                                    "type": "TextRun",
+                                    "text": "O que esperar",
+                                    "bold": false,
+                                    "italic": false,
+                                    "inlineCode": false,
+                                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "MT7N5SWanJNsYXrbRi",
+                        "type": "RichTextNode",
+                        "$originalId": "JNsYXrbRi",
+                        "$replicaId": "MT7N5SWan",
+                        "textAlignment": "start",
+                        "textStylePreset": "pH2qTmRkI",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "h2",
+                        "text": "Uma conversa, não um discurso de vendas.",
+                        "textEffect": {
+                          "threshold": 0.2,
+                          "trigger": "onInView",
+                          "tokenization": "word",
+                          "delay": "0.04s",
+                          "style": {
+                            "opacity": 0,
+                            "x": "0px",
+                            "y": "18px",
+                            "scale": 1,
+                            "rotate": "0deg",
+                            "skewX": "0deg",
+                            "skewY": "0deg",
+                            "blur": "6px",
+                            "transition": {
+                              "type": "tween",
+                              "ease": [
+                                0.2,
+                                0.8,
+                                0.2,
+                                1
+                              ],
+                              "duration": "0.7s",
+                              "delay": "0.05s"
+                            }
+                          }
+                        },
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:MT7N5SWanJNsYXrbRi:0",
+                            "type": "TextBlock",
+                            "tag": "h2",
+                            "textAlignment": "start",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "textStylePreset": "pH2qTmRkI",
+                            "children": [
+                              {
+                                "id": "v:MT7N5SWanJNsYXrbRi:0:0",
+                                "type": "TextRun",
+                                "text": "Uma conversa, ",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              },
+                              {
+                                "id": "v:MT7N5SWanJNsYXrbRi:0:1",
+                                "type": "TextRun",
+                                "text": "não um discurso de vendas.",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                                "textBackgroundRadius": "6px",
+                                "textBackgroundPadding": "0px 5px 0px 5px"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "MT7N5SWanoY86sV1Py",
+                    "type": "FrameNode",
+                    "$originalId": "oY86sV1Py",
+                    "$replicaId": "MT7N5SWan",
+                    "gap": "0px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "MT7N5SWanugXLcUHD0",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Step Row",
+                        "$originalId": "ugXLcUHD0",
+                        "$replicaId": "MT7N5SWan",
+                        "paginationVariants": null,
+                        "component": "tS58QB1DM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__iGDFPmYIO": "01",
+                        "$control__OLgCE_pHU": "Uma conversa inicial de 30 minutos",
+                        "$control__qKtwMpPxt": "Um sócio sênior ouve onde sua empresa está hoje e quais desafios você está enfrentando."
+                      },
+                      {
+                        "id": "MT7N5SWanFe6jTfq6n",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Step Row",
+                        "$originalId": "Fe6jTfq6n",
+                        "$replicaId": "MT7N5SWan",
+                        "paginationVariants": null,
+                        "component": "tS58QB1DM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__iGDFPmYIO": "02",
+                        "$control__OLgCE_pHU": "Um ponto de vista claro",
+                        "$control__qKtwMpPxt": "Compartilhamos uma perspectiva inicial sobre o desafio e como o abordaríamos."
+                      },
+                      {
+                        "id": "MT7N5SWansXntQN7Oq",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Step Row",
+                        "$originalId": "sXntQN7Oq",
+                        "$replicaId": "MT7N5SWan",
+                        "paginationVariants": null,
+                        "component": "tS58QB1DM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__iGDFPmYIO": "03",
+                        "$control__OLgCE_pHU": "Uma proposta de próximo passo",
+                        "$control__qKtwMpPxt": "Havendo alinhamento, definimos escopo, equipe e cronograma em até uma semana."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "MT7N5SWanocW05mplm",
+                "type": "FrameNode",
+                "name": "Booking Card",
+                "$originalId": "ocW05mplm",
+                "$replicaId": "MT7N5SWan",
+                "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "40px",
+                "position": "relative",
+                "radius": "24px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "MT7N5SWanj_io7qhb2",
+                    "type": "FrameNode",
+                    "name": "Booking Form",
+                    "$originalId": "j_io7qhb2",
+                    "$replicaId": "MT7N5SWan",
+                    "formSubmitButtonId": "wNl3VKSAQ",
+                    "gap": "20px",
+                    "height": "auto",
+                    "htmlTag": "form",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "MT7N5SWanvDU5rtRjQ",
+                        "type": "FrameNode",
+                        "$originalId": "vDU5rtRjQ",
+                        "$replicaId": "MT7N5SWan",
+                        "gap": "12px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "MT7N5SWanGQxwEv6wG",
+                            "type": "FrameNode",
+                            "$originalId": "GQxwEv6wG",
+                            "$replicaId": "MT7N5SWan",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "MT7N5SWana8V3xqj2H",
+                                "type": "RichTextNode",
+                                "$originalId": "a8V3xqj2H",
+                                "$replicaId": "MT7N5SWan",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Nome",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:MT7N5SWana8V3xqj2H:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:MT7N5SWana8V3xqj2H:0:0",
+                                        "type": "TextRun",
+                                        "text": "Nome",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "MT7N5SWansr3g481qR",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "sr3g481qR",
+                                "$replicaId": "MT7N5SWan",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Name",
+                                "formInputPlaceholder": "Ana Silva",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formInputRequired": true,
+                                "formTextInputType": "text",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "MT7N5SWankY16k9e_E",
+                            "type": "FrameNode",
+                            "$originalId": "kY16k9e_E",
+                            "$replicaId": "MT7N5SWan",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "MT7N5SWani4C8p_48w",
+                                "type": "RichTextNode",
+                                "$originalId": "i4C8p_48w",
+                                "$replicaId": "MT7N5SWan",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "E-mail Corporativo",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:MT7N5SWani4C8p_48w:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:MT7N5SWani4C8p_48w:0:0",
+                                        "type": "TextRun",
+                                        "text": "E-mail Corporativo",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "MT7N5SWanEM78j337H",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "EM78j337H",
+                                "$replicaId": "MT7N5SWan",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Work Email",
+                                "formInputPlaceholder": "ana@empresa.com.br",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formInputRequired": true,
+                                "formTextInputType": "email",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "MT7N5SWanDJaID7uxB",
+                        "type": "FrameNode",
+                        "$originalId": "DJaID7uxB",
+                        "$replicaId": "MT7N5SWan",
+                        "gap": "12px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "MT7N5SWanWXI431dTz",
+                            "type": "FrameNode",
+                            "$originalId": "WXI431dTz",
+                            "$replicaId": "MT7N5SWan",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "MT7N5SWanEjaMgWV41",
+                                "type": "RichTextNode",
+                                "$originalId": "EjaMgWV41",
+                                "$replicaId": "MT7N5SWan",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Empresa",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:MT7N5SWanEjaMgWV41:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:MT7N5SWanEjaMgWV41:0:0",
+                                        "type": "TextRun",
+                                        "text": "Empresa",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "MT7N5SWanubv1gdZjR",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "ubv1gdZjR",
+                                "$replicaId": "MT7N5SWan",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Company",
+                                "formInputPlaceholder": "Nome da empresa",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formInputRequired": true,
+                                "formTextInputType": "text",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "MT7N5SWanArLBwoSCH",
+                            "type": "FrameNode",
+                            "$originalId": "ArLBwoSCH",
+                            "$replicaId": "MT7N5SWan",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "MT7N5SWanP2TfYqk6N",
+                                "type": "RichTextNode",
+                                "$originalId": "P2TfYqk6N",
+                                "$replicaId": "MT7N5SWan",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Cargo",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:MT7N5SWanP2TfYqk6N:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:MT7N5SWanP2TfYqk6N:0:0",
+                                        "type": "TextRun",
+                                        "text": "Cargo",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "MT7N5SWancVQ61KjG2",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "cVQ61KjG2",
+                                "$replicaId": "MT7N5SWan",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Role",
+                                "formInputPlaceholder": "Seu cargo",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formTextInputType": "text",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "MT7N5SWanO49Z6IixM",
+                        "type": "FrameNode",
+                        "$originalId": "O49Z6IixM",
+                        "$replicaId": "MT7N5SWan",
+                        "gap": "12px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "MT7N5SWane9tTVBTmC",
+                            "type": "FrameNode",
+                            "$originalId": "e9tTVBTmC",
+                            "$replicaId": "MT7N5SWan",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "MT7N5SWanDZJIrJuyR",
+                                "type": "RichTextNode",
+                                "$originalId": "DZJIrJuyR",
+                                "$replicaId": "MT7N5SWan",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Porte da Empresa",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:MT7N5SWanDZJIrJuyR:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:MT7N5SWanDZJIrJuyR:0:0",
+                                        "type": "TextRun",
+                                        "text": "Porte da Empresa",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "MT7N5SWanpEY2pIePn",
+                                "type": "FormSelectNode",
+                                "$originalId": "pEY2pIePn",
+                                "$replicaId": "MT7N5SWan",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputIconColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                                "formInputName": "Company Size",
+                                "formSelectOptions": [
+                                  {
+                                    "type": "option",
+                                    "value": "",
+                                    "title": "Selecione o porte"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "1–50",
+                                    "title": "1–50"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "51–200",
+                                    "title": "51–200"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "201–1,000",
+                                    "title": "201–1.000"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "1,000+",
+                                    "title": "1.000+"
+                                  }
+                                ],
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "MT7N5SWanqgcuP9qwd",
+                            "type": "FrameNode",
+                            "$originalId": "qgcuP9qwd",
+                            "$replicaId": "MT7N5SWan",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "MT7N5SWanhWGtyYGDI",
+                                "type": "RichTextNode",
+                                "$originalId": "hWGtyYGDI",
+                                "$replicaId": "MT7N5SWan",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Desafio Principal",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:MT7N5SWanhWGtyYGDI:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:MT7N5SWanhWGtyYGDI:0:0",
+                                        "type": "TextRun",
+                                        "text": "Desafio Principal",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "MT7N5SWanDmQ27bHTp",
+                                "type": "FormSelectNode",
+                                "$originalId": "DmQ27bHTp",
+                                "$replicaId": "MT7N5SWan",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputIconColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                                "formInputName": "Primary Challenge",
+                                "formSelectOptions": [
+                                  {
+                                    "type": "option",
+                                    "value": "",
+                                    "title": "Selecione um desafio"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Unclear strategic direction",
+                                    "title": "Direção estratégica indefinida"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Changing market conditions",
+                                    "title": "Mudanças nas condições de mercado"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Operational inefficiencies",
+                                    "title": "Ineficiências operacionais"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Stagnant growth",
+                                    "title": "Crescimento estagnado"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Complex business decisions",
+                                    "title": "Decisões empresariais complexas"
+                                  }
+                                ],
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "MT7N5SWanjQxhPtfoJ",
+                        "type": "FrameNode",
+                        "$originalId": "jQxhPtfoJ",
+                        "$replicaId": "MT7N5SWan",
+                        "gap": "12px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "MT7N5SWandh_DUrbB7",
+                            "type": "FrameNode",
+                            "$originalId": "dh_DUrbB7",
+                            "$replicaId": "MT7N5SWan",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "MT7N5SWanRPMn6nPYR",
+                                "type": "RichTextNode",
+                                "$originalId": "RPMn6nPYR",
+                                "$replicaId": "MT7N5SWan",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Data Preferencial",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:MT7N5SWanRPMn6nPYR:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:MT7N5SWanRPMn6nPYR:0:0",
+                                        "type": "TextRun",
+                                        "text": "Data Preferencial",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "MT7N5SWanKN9xX9BWX",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "KN9xX9BWX",
+                                "$replicaId": "MT7N5SWan",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Preferred Date",
+                                "formInputPlaceholder": "",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formTextInputType": "date",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "MT7N5SWanwRcUrBdPL",
+                            "type": "FrameNode",
+                            "$originalId": "wRcUrBdPL",
+                            "$replicaId": "MT7N5SWan",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "MT7N5SWanmEeMxdXDL",
+                                "type": "RichTextNode",
+                                "$originalId": "mEeMxdXDL",
+                                "$replicaId": "MT7N5SWan",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Horário Preferencial",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:MT7N5SWanmEeMxdXDL:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:MT7N5SWanmEeMxdXDL:0:0",
+                                        "type": "TextRun",
+                                        "text": "Horário Preferencial",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "MT7N5SWanjlkJGRGa7",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "jlkJGRGa7",
+                                "$replicaId": "MT7N5SWan",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Preferred Time",
+                                "formInputPlaceholder": "",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formTextInputType": "time",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "MT7N5SWanfuiwnbBiQ",
+                        "type": "FrameNode",
+                        "$originalId": "fuiwnbBiQ",
+                        "$replicaId": "MT7N5SWan",
+                        "gap": "0px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "8px 0px 0px 0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "MT7N5SWanwNl3VKSAQ",
+                            "type": "ComponentInstanceNode",
+                            "$componentDisplayName": "Submit Button",
+                            "$originalId": "wNl3VKSAQ",
+                            "$replicaId": "MT7N5SWan",
+                            "paginationVariants": null,
+                            "component": "bbwJTj5ne",
+                            "formButtonErrorVariant": "tRD7OyTyG",
+                            "formButtonPendingVariant": "FzHXMTnF0",
+                            "formButtonSuccessVariant": "AJIpTPpiE",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "width": "auto",
+                            "$control__variant": "xYRCJgrx1",
+                            "$control__aPybEihLG": "Solicitar Consultoria"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gHStXB4AmG2vHUvmcI",
+    "type": "FrameNode",
+    "name": "Booking",
+    "$originalId": "G2vHUvmcI",
+    "$replicaId": "gHStXB4Am",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "64px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "gHStXB4AmjaLgJ7uOt",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "jaLgJ7uOt",
+        "$replicaId": "gHStXB4Am",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "gHStXB4AmsF8oOT5n2",
+            "type": "FrameNode",
+            "$originalId": "sF8oOT5n2",
+            "$replicaId": "gHStXB4Am",
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "gHStXB4AmIUpVPCEfv",
+                "type": "FrameNode",
+                "$originalId": "IUpVPCEfv",
+                "$replicaId": "gHStXB4Am",
+                "gap": "36px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "gHStXB4Amb24jBM4MB",
+                    "type": "FrameNode",
+                    "$originalId": "b24jBM4MB",
+                    "$replicaId": "gHStXB4Am",
+                    "gap": "14px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "gHStXB4Amhh7598eDw",
+                        "type": "FrameNode",
+                        "name": "Eyebrow",
+                        "$originalId": "hh7598eDw",
+                        "$replicaId": "gHStXB4Am",
+                        "gap": "8px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "gHStXB4AmNIkFAYT9q",
+                            "type": "FrameNode",
+                            "$originalId": "NIkFAYT9q",
+                            "$replicaId": "gHStXB4Am",
+                            "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "height": "6px",
+                            "name": null,
+                            "position": "relative",
+                            "radius": "3px",
+                            "width": "6px"
+                          },
+                          {
+                            "id": "gHStXB4AmLdjATtJjZ",
+                            "type": "RichTextNode",
+                            "$originalId": "LdjATtJjZ",
+                            "$replicaId": "gHStXB4Am",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "tag": "p",
+                            "text": "O que esperar",
+                            "width": "auto",
+                            "children": [
+                              {
+                                "id": "v:gHStXB4AmLdjATtJjZ:0",
+                                "type": "TextBlock",
+                                "tag": "p",
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "textStylePreset": "MilSWiIqT",
+                                "children": [
+                                  {
+                                    "id": "v:gHStXB4AmLdjATtJjZ:0:0",
+                                    "type": "TextRun",
+                                    "text": "O que esperar",
+                                    "bold": false,
+                                    "italic": false,
+                                    "inlineCode": false,
+                                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "gHStXB4AmJNsYXrbRi",
+                        "type": "RichTextNode",
+                        "$originalId": "JNsYXrbRi",
+                        "$replicaId": "gHStXB4Am",
+                        "textAlignment": "start",
+                        "textStylePreset": "pH2qTmRkI",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "h2",
+                        "text": "Uma conversa, não um discurso de vendas.",
+                        "textEffect": {
+                          "threshold": 0.2,
+                          "trigger": "onInView",
+                          "tokenization": "word",
+                          "delay": "0.04s",
+                          "style": {
+                            "opacity": 0,
+                            "x": "0px",
+                            "y": "18px",
+                            "scale": 1,
+                            "rotate": "0deg",
+                            "skewX": "0deg",
+                            "skewY": "0deg",
+                            "blur": "6px",
+                            "transition": {
+                              "type": "tween",
+                              "ease": [
+                                0.2,
+                                0.8,
+                                0.2,
+                                1
+                              ],
+                              "duration": "0.7s",
+                              "delay": "0.05s"
+                            }
+                          }
+                        },
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:gHStXB4AmJNsYXrbRi:0",
+                            "type": "TextBlock",
+                            "tag": "h2",
+                            "textAlignment": "start",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                            "textStylePreset": "pH2qTmRkI",
+                            "children": [
+                              {
+                                "id": "v:gHStXB4AmJNsYXrbRi:0:0",
+                                "type": "TextRun",
+                                "text": "Uma conversa, ",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                              },
+                              {
+                                "id": "v:gHStXB4AmJNsYXrbRi:0:1",
+                                "type": "TextRun",
+                                "text": "não um discurso de vendas.",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                                "textBackgroundRadius": "6px",
+                                "textBackgroundPadding": "0px 5px 0px 5px"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gHStXB4AmoY86sV1Py",
+                    "type": "FrameNode",
+                    "$originalId": "oY86sV1Py",
+                    "$replicaId": "gHStXB4Am",
+                    "gap": "0px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "gHStXB4AmugXLcUHD0",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Step Row",
+                        "$originalId": "ugXLcUHD0",
+                        "$replicaId": "gHStXB4Am",
+                        "paginationVariants": null,
+                        "component": "tS58QB1DM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__iGDFPmYIO": "01",
+                        "$control__OLgCE_pHU": "Uma conversa inicial de 30 minutos",
+                        "$control__qKtwMpPxt": "Um sócio sênior ouve onde sua empresa está hoje e quais desafios você está enfrentando."
+                      },
+                      {
+                        "id": "gHStXB4AmFe6jTfq6n",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Step Row",
+                        "$originalId": "Fe6jTfq6n",
+                        "$replicaId": "gHStXB4Am",
+                        "paginationVariants": null,
+                        "component": "tS58QB1DM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__iGDFPmYIO": "02",
+                        "$control__OLgCE_pHU": "Um ponto de vista claro",
+                        "$control__qKtwMpPxt": "Compartilhamos uma perspectiva inicial sobre o desafio e como o abordaríamos."
+                      },
+                      {
+                        "id": "gHStXB4AmsXntQN7Oq",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Step Row",
+                        "$originalId": "sXntQN7Oq",
+                        "$replicaId": "gHStXB4Am",
+                        "paginationVariants": null,
+                        "component": "tS58QB1DM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__iGDFPmYIO": "03",
+                        "$control__OLgCE_pHU": "Uma proposta de próximo passo",
+                        "$control__qKtwMpPxt": "Havendo alinhamento, definimos escopo, equipe e cronograma em até uma semana."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "gHStXB4AmocW05mplm",
+                "type": "FrameNode",
+                "name": "Booking Card",
+                "$originalId": "ocW05mplm",
+                "$replicaId": "gHStXB4Am",
+                "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "24px 20px 24px 20px",
+                "position": "relative",
+                "radius": "18px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "gHStXB4Amj_io7qhb2",
+                    "type": "FrameNode",
+                    "name": "Booking Form",
+                    "$originalId": "j_io7qhb2",
+                    "$replicaId": "gHStXB4Am",
+                    "formSubmitButtonId": "wNl3VKSAQ",
+                    "gap": "20px",
+                    "height": "auto",
+                    "htmlTag": "form",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "gHStXB4AmvDU5rtRjQ",
+                        "type": "FrameNode",
+                        "$originalId": "vDU5rtRjQ",
+                        "$replicaId": "gHStXB4Am",
+                        "gap": "20px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "vertical",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "gHStXB4AmGQxwEv6wG",
+                            "type": "FrameNode",
+                            "$originalId": "GQxwEv6wG",
+                            "$replicaId": "gHStXB4Am",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "gHStXB4Ama8V3xqj2H",
+                                "type": "RichTextNode",
+                                "$originalId": "a8V3xqj2H",
+                                "$replicaId": "gHStXB4Am",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Nome",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:gHStXB4Ama8V3xqj2H:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:gHStXB4Ama8V3xqj2H:0:0",
+                                        "type": "TextRun",
+                                        "text": "Nome",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "gHStXB4Amsr3g481qR",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "sr3g481qR",
+                                "$replicaId": "gHStXB4Am",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Name",
+                                "formInputPlaceholder": "Ana Silva",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formInputRequired": true,
+                                "formTextInputType": "text",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "gHStXB4AmkY16k9e_E",
+                            "type": "FrameNode",
+                            "$originalId": "kY16k9e_E",
+                            "$replicaId": "gHStXB4Am",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "gHStXB4Ami4C8p_48w",
+                                "type": "RichTextNode",
+                                "$originalId": "i4C8p_48w",
+                                "$replicaId": "gHStXB4Am",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "E-mail Corporativo",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:gHStXB4Ami4C8p_48w:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:gHStXB4Ami4C8p_48w:0:0",
+                                        "type": "TextRun",
+                                        "text": "E-mail Corporativo",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "gHStXB4AmEM78j337H",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "EM78j337H",
+                                "$replicaId": "gHStXB4Am",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Work Email",
+                                "formInputPlaceholder": "ana@empresa.com.br",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formInputRequired": true,
+                                "formTextInputType": "email",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "gHStXB4AmDJaID7uxB",
+                        "type": "FrameNode",
+                        "$originalId": "DJaID7uxB",
+                        "$replicaId": "gHStXB4Am",
+                        "gap": "20px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "vertical",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "gHStXB4AmWXI431dTz",
+                            "type": "FrameNode",
+                            "$originalId": "WXI431dTz",
+                            "$replicaId": "gHStXB4Am",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "gHStXB4AmEjaMgWV41",
+                                "type": "RichTextNode",
+                                "$originalId": "EjaMgWV41",
+                                "$replicaId": "gHStXB4Am",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Empresa",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:gHStXB4AmEjaMgWV41:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:gHStXB4AmEjaMgWV41:0:0",
+                                        "type": "TextRun",
+                                        "text": "Empresa",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "gHStXB4Amubv1gdZjR",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "ubv1gdZjR",
+                                "$replicaId": "gHStXB4Am",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Company",
+                                "formInputPlaceholder": "Nome da empresa",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formInputRequired": true,
+                                "formTextInputType": "text",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "gHStXB4AmArLBwoSCH",
+                            "type": "FrameNode",
+                            "$originalId": "ArLBwoSCH",
+                            "$replicaId": "gHStXB4Am",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "gHStXB4AmP2TfYqk6N",
+                                "type": "RichTextNode",
+                                "$originalId": "P2TfYqk6N",
+                                "$replicaId": "gHStXB4Am",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Cargo",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:gHStXB4AmP2TfYqk6N:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:gHStXB4AmP2TfYqk6N:0:0",
+                                        "type": "TextRun",
+                                        "text": "Cargo",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "gHStXB4AmcVQ61KjG2",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "cVQ61KjG2",
+                                "$replicaId": "gHStXB4Am",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Role",
+                                "formInputPlaceholder": "Seu cargo",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formTextInputType": "text",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "gHStXB4AmO49Z6IixM",
+                        "type": "FrameNode",
+                        "$originalId": "O49Z6IixM",
+                        "$replicaId": "gHStXB4Am",
+                        "gap": "20px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "vertical",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "gHStXB4Ame9tTVBTmC",
+                            "type": "FrameNode",
+                            "$originalId": "e9tTVBTmC",
+                            "$replicaId": "gHStXB4Am",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "gHStXB4AmDZJIrJuyR",
+                                "type": "RichTextNode",
+                                "$originalId": "DZJIrJuyR",
+                                "$replicaId": "gHStXB4Am",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Porte da Empresa",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:gHStXB4AmDZJIrJuyR:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:gHStXB4AmDZJIrJuyR:0:0",
+                                        "type": "TextRun",
+                                        "text": "Porte da Empresa",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "gHStXB4AmpEY2pIePn",
+                                "type": "FormSelectNode",
+                                "$originalId": "pEY2pIePn",
+                                "$replicaId": "gHStXB4Am",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputIconColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                                "formInputName": "Company Size",
+                                "formSelectOptions": [
+                                  {
+                                    "type": "option",
+                                    "value": "",
+                                    "title": "Selecione o porte"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "1–50",
+                                    "title": "1–50"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "51–200",
+                                    "title": "51–200"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "201–1,000",
+                                    "title": "201–1.000"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "1,000+",
+                                    "title": "1.000+"
+                                  }
+                                ],
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "gHStXB4AmqgcuP9qwd",
+                            "type": "FrameNode",
+                            "$originalId": "qgcuP9qwd",
+                            "$replicaId": "gHStXB4Am",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "gHStXB4AmhWGtyYGDI",
+                                "type": "RichTextNode",
+                                "$originalId": "hWGtyYGDI",
+                                "$replicaId": "gHStXB4Am",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Desafio Principal",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:gHStXB4AmhWGtyYGDI:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:gHStXB4AmhWGtyYGDI:0:0",
+                                        "type": "TextRun",
+                                        "text": "Desafio Principal",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "gHStXB4AmDmQ27bHTp",
+                                "type": "FormSelectNode",
+                                "$originalId": "DmQ27bHTp",
+                                "$replicaId": "gHStXB4Am",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputIconColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                                "formInputName": "Primary Challenge",
+                                "formSelectOptions": [
+                                  {
+                                    "type": "option",
+                                    "value": "",
+                                    "title": "Selecione um desafio"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Unclear strategic direction",
+                                    "title": "Direção estratégica indefinida"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Changing market conditions",
+                                    "title": "Mudanças nas condições de mercado"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Operational inefficiencies",
+                                    "title": "Ineficiências operacionais"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Stagnant growth",
+                                    "title": "Crescimento estagnado"
+                                  },
+                                  {
+                                    "type": "option",
+                                    "value": "Complex business decisions",
+                                    "title": "Decisões empresariais complexas"
+                                  }
+                                ],
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "gHStXB4AmjQxhPtfoJ",
+                        "type": "FrameNode",
+                        "$originalId": "jQxhPtfoJ",
+                        "$replicaId": "gHStXB4Am",
+                        "gap": "20px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "start",
+                        "stackDirection": "vertical",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "gHStXB4Amdh_DUrbB7",
+                            "type": "FrameNode",
+                            "$originalId": "dh_DUrbB7",
+                            "$replicaId": "gHStXB4Am",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "gHStXB4AmRPMn6nPYR",
+                                "type": "RichTextNode",
+                                "$originalId": "RPMn6nPYR",
+                                "$replicaId": "gHStXB4Am",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Data Preferencial",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:gHStXB4AmRPMn6nPYR:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:gHStXB4AmRPMn6nPYR:0:0",
+                                        "type": "TextRun",
+                                        "text": "Data Preferencial",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "gHStXB4AmKN9xX9BWX",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "KN9xX9BWX",
+                                "$replicaId": "gHStXB4Am",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Preferred Date",
+                                "formInputPlaceholder": "",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formTextInputType": "date",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "gHStXB4AmwRcUrBdPL",
+                            "type": "FrameNode",
+                            "$originalId": "wRcUrBdPL",
+                            "$replicaId": "gHStXB4Am",
+                            "gap": "8px",
+                            "height": "auto",
+                            "htmlTag": "label",
+                            "layout": "stack",
+                            "name": null,
+                            "padding": "0px",
+                            "position": "relative",
+                            "stackAlignment": "start",
+                            "stackDirection": "vertical",
+                            "stackDistribution": "start",
+                            "stackWrapEnabled": false,
+                            "width": "1fr",
+                            "children": [
+                              {
+                                "id": "gHStXB4AmmEeMxdXDL",
+                                "type": "RichTextNode",
+                                "$originalId": "mEeMxdXDL",
+                                "$replicaId": "gHStXB4Am",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "textStylePreset": "lyQqjbu2a",
+                                "height": "auto",
+                                "name": null,
+                                "position": "relative",
+                                "tag": "p",
+                                "text": "Horário Preferencial",
+                                "userSelect": "none",
+                                "width": "1fr",
+                                "children": [
+                                  {
+                                    "id": "v:gHStXB4AmmEeMxdXDL:0",
+                                    "type": "TextBlock",
+                                    "tag": "p",
+                                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                    "textStylePreset": "lyQqjbu2a",
+                                    "children": [
+                                      {
+                                        "id": "v:gHStXB4AmmEeMxdXDL:0:0",
+                                        "type": "TextRun",
+                                        "text": "Horário Preferencial",
+                                        "bold": false,
+                                        "italic": false,
+                                        "inlineCode": false,
+                                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "id": "gHStXB4AmjlkJGRGa7",
+                                "type": "FormPlainTextInputNode",
+                                "$originalId": "jlkJGRGa7",
+                                "$replicaId": "gHStXB4Am",
+                                "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "borderBottom": "1px",
+                                "borderLeft": "1px",
+                                "borderRight": "1px",
+                                "borderWidth": "1px",
+                                "borderTop": "1px",
+                                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "fontName": "Inter Display",
+                                "fontSize": "16px",
+                                "fontStyle": "normal",
+                                "fontWeight": 400,
+                                "letterSpacing": "-0.02em",
+                                "lineHeight": "1.2em",
+                                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                                "formInputFocusedBorder": "1px solid var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                                "formInputFocusedBorderStyle": "solid",
+                                "formInputFocusedBorderWidth": 1,
+                                "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                                "formInputName": "Preferred Time",
+                                "formInputPlaceholder": "",
+                                "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                                "formTextInputType": "time",
+                                "height": "52px",
+                                "name": null,
+                                "padding": "0px 16px 0px 16px",
+                                "position": "relative",
+                                "radius": "10px",
+                                "width": "1fr"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "gHStXB4AmfuiwnbBiQ",
+                        "type": "FrameNode",
+                        "$originalId": "fuiwnbBiQ",
+                        "$replicaId": "gHStXB4Am",
+                        "gap": "0px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "name": null,
+                        "padding": "8px 0px 0px 0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "gHStXB4AmwNl3VKSAQ",
+                            "type": "ComponentInstanceNode",
+                            "$componentDisplayName": "Submit Button",
+                            "$originalId": "wNl3VKSAQ",
+                            "$replicaId": "gHStXB4Am",
+                            "paginationVariants": null,
+                            "component": "bbwJTj5ne",
+                            "formButtonErrorVariant": "tRD7OyTyG",
+                            "formButtonPendingVariant": "FzHXMTnF0",
+                            "formButtonSuccessVariant": "AJIpTPpiE",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "width": "auto",
+                            "$control__variant": "xYRCJgrx1",
+                            "$control__aPybEihLG": "Solicitar Consultoria"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

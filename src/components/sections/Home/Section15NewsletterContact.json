@@ -1,0 +1,1776 @@
+[
+  {
+    "id": "MK8MYo1m4",
+    "type": "FrameNode",
+    "name": "Newsletter & Contact",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "Hb6YIcmh0",
+        "type": "FrameNode",
+        "gap": "8px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "name": null,
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "horizontal",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "HYQclDUhq",
+            "type": "FrameNode",
+            "name": "Newsletter",
+            "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+            "height": "auto",
+            "layout": "stack",
+            "minHeight": "400px",
+            "padding": "48px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "c3EvpTGzL",
+                "type": "FrameNode",
+                "gap": "16px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "PIl_6lUVl",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "mdh7FwSOs",
+                        "type": "FrameNode",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "fp5NhZRMp",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Newsletter",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:fp5NhZRMp:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:fp5NhZRMp:0:0",
+                                "type": "TextRun",
+                                "text": "Newsletter",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "PBNw_BieW",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Melhores ideias, direto no seu e-mail.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:PBNw_BieW:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:PBNw_BieW:0:0",
+                            "type": "TextRun",
+                            "text": "Melhores ideias, direto no seu e-mail.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "gaV34yq5X",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "400px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Insights práticos sobre estratégia, crescimento, liderança e construção de negócios melhores.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:gaV34yq5X:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:gaV34yq5X:0:0",
+                            "type": "TextRun",
+                            "text": "Insights práticos sobre estratégia, crescimento, liderança e construção de negócios melhores.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "X_HxsNrtb",
+                "type": "FrameNode",
+                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                "formSubmitButtonId": "gV0q7hrj6",
+                "gap": "8px",
+                "height": "auto",
+                "htmlTag": "form",
+                "layout": "stack",
+                "name": null,
+                "padding": "6px",
+                "position": "relative",
+                "radius": "14px",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "Cu6Uz5O6J",
+                    "type": "FormPlainTextInputNode",
+                    "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "borderBottom": "1px",
+                    "borderLeft": "1px",
+                    "borderRight": "1px",
+                    "borderWidth": "1px",
+                    "borderTop": "1px",
+                    "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "fontName": "Inter Display",
+                    "fontSize": "16px",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "1.2em",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "formInputFocusedBorder": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "formInputFocusedBorderColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "formInputFocusedBorderStyle": "solid",
+                    "formInputFocusedBorderWidth": 1,
+                    "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "formInputName": "Email",
+                    "formInputPlaceholder": "Seu endereço de e-mail",
+                    "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                    "formInputRequired": true,
+                    "formTextInputType": "email",
+                    "height": "52px",
+                    "name": null,
+                    "padding": "0px 16px 0px 16px",
+                    "position": "relative",
+                    "radius": "10px",
+                    "width": "1fr"
+                  },
+                  {
+                    "id": "gV0q7hrj6",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Submit Button",
+                    "paginationVariants": null,
+                    "component": "bbwJTj5ne",
+                    "formButtonErrorVariant": "tRD7OyTyG",
+                    "formButtonPendingVariant": "FzHXMTnF0",
+                    "formButtonSuccessVariant": "AJIpTPpiE",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "xYRCJgrx1",
+                    "$control__aPybEihLG": "Inscrever-se"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lSJ7GLpHK",
+            "type": "FrameNode",
+            "name": "Contact Preview",
+            "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+            "height": "auto",
+            "layout": "stack",
+            "minHeight": "400px",
+            "padding": "48px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "laqOFjKih",
+                "type": "FrameNode",
+                "gap": "16px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VDjG7dlM5",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "QhfVgQJ6P",
+                        "type": "FrameNode",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "TrpHKkx7y",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Vamos conversar",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:TrpHKkx7y:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:TrpHKkx7y:0:0",
+                                "type": "TextRun",
+                                "text": "Vamos conversar",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "HgYOMXYTd",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Tem um desafio de negócio que vale a pena resolver?",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:HgYOMXYTd:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:HgYOMXYTd:0:0",
+                            "type": "TextRun",
+                            "text": "Tem um desafio de negócio que vale a pena resolver?",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "SCq60UIyn",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "420px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Inicie uma conversa com nossa equipe e descubra o que a estratégia certa pode destravar para sua empresa.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:SCq60UIyn:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:SCq60UIyn:0:0",
+                            "type": "TextRun",
+                            "text": "Inicie uma conversa com nossa equipe e descubra o que a estratégia certa pode destravar para sua empresa.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VVQKHPJGK",
+                "type": "FrameNode",
+                "gap": "20px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": true,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "sEvowujC4",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Iniciar uma Conversa",
+                    "$control__mLChxkvv0": "/contact"
+                  },
+                  {
+                    "id": "jTjrOYlBe",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "link": {
+                      "href": "mailto:contato@castroassessoria.com.br",
+                      "openInNewTab": false,
+                      "smoothScroll": false,
+                      "rel": ""
+                    },
+                    "linkStylePreset": "R3FInZlZZ",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "contato@castroassessoria.com.br",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:jTjrOYlBe:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:jTjrOYlBe:0:0",
+                            "type": "TextRun",
+                            "text": "contato@castroassessoria.com.br",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "link": {
+                              "href": "mailto:contato@castroassessoria.com.br",
+                              "openInNewTab": false,
+                              "smoothScroll": false,
+                              "rel": ""
+                            },
+                            "linkStylePreset": "R3FInZlZZ",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aUJduosaLMK8MYo1m4",
+    "type": "FrameNode",
+    "name": "Newsletter & Contact",
+    "$originalId": "MK8MYo1m4",
+    "$replicaId": "aUJduosaL",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLHb6YIcmh0",
+        "type": "FrameNode",
+        "$originalId": "Hb6YIcmh0",
+        "$replicaId": "aUJduosaL",
+        "gap": "8px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "name": null,
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "horizontal",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLHYQclDUhq",
+            "type": "FrameNode",
+            "name": "Newsletter",
+            "$originalId": "HYQclDUhq",
+            "$replicaId": "aUJduosaL",
+            "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+            "height": "auto",
+            "layout": "stack",
+            "minHeight": "340px",
+            "padding": "36px 28px 36px 28px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLc3EvpTGzL",
+                "type": "FrameNode",
+                "$originalId": "c3EvpTGzL",
+                "$replicaId": "aUJduosaL",
+                "gap": "16px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLPIl_6lUVl",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "PIl_6lUVl",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLmdh7FwSOs",
+                        "type": "FrameNode",
+                        "$originalId": "mdh7FwSOs",
+                        "$replicaId": "aUJduosaL",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "aUJduosaLfp5NhZRMp",
+                        "type": "RichTextNode",
+                        "$originalId": "fp5NhZRMp",
+                        "$replicaId": "aUJduosaL",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Newsletter",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLfp5NhZRMp:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLfp5NhZRMp:0:0",
+                                "type": "TextRun",
+                                "text": "Newsletter",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLPBNw_BieW",
+                    "type": "RichTextNode",
+                    "$originalId": "PBNw_BieW",
+                    "$replicaId": "aUJduosaL",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Melhores ideias, direto no seu e-mail.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLPBNw_BieW:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLPBNw_BieW:0:0",
+                            "type": "TextRun",
+                            "text": "Melhores ideias, direto no seu e-mail.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLgaV34yq5X",
+                    "type": "RichTextNode",
+                    "$originalId": "gaV34yq5X",
+                    "$replicaId": "aUJduosaL",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "400px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Insights práticos sobre estratégia, crescimento, liderança e construção de negócios melhores.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLgaV34yq5X:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLgaV34yq5X:0:0",
+                            "type": "TextRun",
+                            "text": "Insights práticos sobre estratégia, crescimento, liderança e construção de negócios melhores.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLX_HxsNrtb",
+                "type": "FrameNode",
+                "$originalId": "X_HxsNrtb",
+                "$replicaId": "aUJduosaL",
+                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                "formSubmitButtonId": "gV0q7hrj6",
+                "gap": "8px",
+                "height": "auto",
+                "htmlTag": "form",
+                "layout": "stack",
+                "name": null,
+                "padding": "6px",
+                "position": "relative",
+                "radius": "14px",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLCu6Uz5O6J",
+                    "type": "FormPlainTextInputNode",
+                    "$originalId": "Cu6Uz5O6J",
+                    "$replicaId": "aUJduosaL",
+                    "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "borderBottom": "1px",
+                    "borderLeft": "1px",
+                    "borderRight": "1px",
+                    "borderWidth": "1px",
+                    "borderTop": "1px",
+                    "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "fontName": "Inter Display",
+                    "fontSize": "16px",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "1.2em",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "formInputFocusedBorder": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "formInputFocusedBorderColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "formInputFocusedBorderStyle": "solid",
+                    "formInputFocusedBorderWidth": 1,
+                    "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "formInputName": "Email",
+                    "formInputPlaceholder": "Seu endereço de e-mail",
+                    "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                    "formInputRequired": true,
+                    "formTextInputType": "email",
+                    "height": "52px",
+                    "name": null,
+                    "padding": "0px 16px 0px 16px",
+                    "position": "relative",
+                    "radius": "10px",
+                    "width": "1fr"
+                  },
+                  {
+                    "id": "aUJduosaLgV0q7hrj6",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Submit Button",
+                    "$originalId": "gV0q7hrj6",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "bbwJTj5ne",
+                    "formButtonErrorVariant": "tRD7OyTyG",
+                    "formButtonPendingVariant": "FzHXMTnF0",
+                    "formButtonSuccessVariant": "AJIpTPpiE",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "xYRCJgrx1",
+                    "$control__aPybEihLG": "Inscrever-se"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aUJduosaLlSJ7GLpHK",
+            "type": "FrameNode",
+            "name": "Contact Preview",
+            "$originalId": "lSJ7GLpHK",
+            "$replicaId": "aUJduosaL",
+            "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+            "height": "auto",
+            "layout": "stack",
+            "minHeight": "340px",
+            "padding": "36px 28px 36px 28px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLlaqOFjKih",
+                "type": "FrameNode",
+                "$originalId": "laqOFjKih",
+                "$replicaId": "aUJduosaL",
+                "gap": "16px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLVDjG7dlM5",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "VDjG7dlM5",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLQhfVgQJ6P",
+                        "type": "FrameNode",
+                        "$originalId": "QhfVgQJ6P",
+                        "$replicaId": "aUJduosaL",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "aUJduosaLTrpHKkx7y",
+                        "type": "RichTextNode",
+                        "$originalId": "TrpHKkx7y",
+                        "$replicaId": "aUJduosaL",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Vamos conversar",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLTrpHKkx7y:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLTrpHKkx7y:0:0",
+                                "type": "TextRun",
+                                "text": "Vamos conversar",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLHgYOMXYTd",
+                    "type": "RichTextNode",
+                    "$originalId": "HgYOMXYTd",
+                    "$replicaId": "aUJduosaL",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Tem um desafio de negócio que vale a pena resolver?",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLHgYOMXYTd:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLHgYOMXYTd:0:0",
+                            "type": "TextRun",
+                            "text": "Tem um desafio de negócio que vale a pena resolver?",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLSCq60UIyn",
+                    "type": "RichTextNode",
+                    "$originalId": "SCq60UIyn",
+                    "$replicaId": "aUJduosaL",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "420px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Inicie uma conversa com nossa equipe e descubra o que a estratégia certa pode destravar para sua empresa.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLSCq60UIyn:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLSCq60UIyn:0:0",
+                            "type": "TextRun",
+                            "text": "Inicie uma conversa com nossa equipe e descubra o que a estratégia certa pode destravar para sua empresa.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLVVQKHPJGK",
+                "type": "FrameNode",
+                "$originalId": "VVQKHPJGK",
+                "$replicaId": "aUJduosaL",
+                "gap": "20px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": true,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLsEvowujC4",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "sEvowujC4",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Iniciar uma Conversa",
+                    "$control__mLChxkvv0": "/contact"
+                  },
+                  {
+                    "id": "aUJduosaLjTjrOYlBe",
+                    "type": "RichTextNode",
+                    "$originalId": "jTjrOYlBe",
+                    "$replicaId": "aUJduosaL",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "link": {
+                      "href": "mailto:contato@castroassessoria.com.br",
+                      "openInNewTab": false,
+                      "smoothScroll": false,
+                      "rel": ""
+                    },
+                    "linkStylePreset": "R3FInZlZZ",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "contato@castroassessoria.com.br",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLjTjrOYlBe:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLjTjrOYlBe:0:0",
+                            "type": "TextRun",
+                            "text": "contato@castroassessoria.com.br",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "link": {
+                              "href": "mailto:contato@castroassessoria.com.br",
+                              "openInNewTab": false,
+                              "smoothScroll": false,
+                              "rel": ""
+                            },
+                            "linkStylePreset": "R3FInZlZZ",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VFRN02zstMK8MYo1m4",
+    "type": "FrameNode",
+    "name": "Newsletter & Contact",
+    "$originalId": "MK8MYo1m4",
+    "$replicaId": "VFRN02zst",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zstHb6YIcmh0",
+        "type": "FrameNode",
+        "$originalId": "Hb6YIcmh0",
+        "$replicaId": "VFRN02zst",
+        "gap": "8px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "name": null,
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zstHYQclDUhq",
+            "type": "FrameNode",
+            "name": "Newsletter",
+            "$originalId": "HYQclDUhq",
+            "$replicaId": "VFRN02zst",
+            "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+            "height": "auto",
+            "layout": "stack",
+            "minHeight": "300px",
+            "padding": "32px 20px 32px 20px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstc3EvpTGzL",
+                "type": "FrameNode",
+                "$originalId": "c3EvpTGzL",
+                "$replicaId": "VFRN02zst",
+                "gap": "16px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstPIl_6lUVl",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "PIl_6lUVl",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstmdh7FwSOs",
+                        "type": "FrameNode",
+                        "$originalId": "mdh7FwSOs",
+                        "$replicaId": "VFRN02zst",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "VFRN02zstfp5NhZRMp",
+                        "type": "RichTextNode",
+                        "$originalId": "fp5NhZRMp",
+                        "$replicaId": "VFRN02zst",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Newsletter",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstfp5NhZRMp:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstfp5NhZRMp:0:0",
+                                "type": "TextRun",
+                                "text": "Newsletter",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstPBNw_BieW",
+                    "type": "RichTextNode",
+                    "$originalId": "PBNw_BieW",
+                    "$replicaId": "VFRN02zst",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Melhores ideias, direto no seu e-mail.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstPBNw_BieW:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstPBNw_BieW:0:0",
+                            "type": "TextRun",
+                            "text": "Melhores ideias, direto no seu e-mail.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstgaV34yq5X",
+                    "type": "RichTextNode",
+                    "$originalId": "gaV34yq5X",
+                    "$replicaId": "VFRN02zst",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "400px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Insights práticos sobre estratégia, crescimento, liderança e construção de negócios melhores.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstgaV34yq5X:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstgaV34yq5X:0:0",
+                            "type": "TextRun",
+                            "text": "Insights práticos sobre estratégia, crescimento, liderança e construção de negócios melhores.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstX_HxsNrtb",
+                "type": "FrameNode",
+                "$originalId": "X_HxsNrtb",
+                "$replicaId": "VFRN02zst",
+                "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                "formSubmitButtonId": "gV0q7hrj6",
+                "gap": "8px",
+                "height": "auto",
+                "htmlTag": "form",
+                "layout": "stack",
+                "name": null,
+                "padding": "6px",
+                "position": "relative",
+                "radius": "14px",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstCu6Uz5O6J",
+                    "type": "FormPlainTextInputNode",
+                    "$originalId": "Cu6Uz5O6J",
+                    "$replicaId": "VFRN02zst",
+                    "border": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "borderBottom": "1px",
+                    "borderLeft": "1px",
+                    "borderRight": "1px",
+                    "borderWidth": "1px",
+                    "borderTop": "1px",
+                    "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "fontName": "Inter Display",
+                    "fontSize": "16px",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "1.2em",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "formInputFocusedBorder": "1px solid var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "formInputFocusedBorderColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "formInputFocusedBorderStyle": "solid",
+                    "formInputFocusedBorderWidth": 1,
+                    "formInputFocusedFill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "formInputName": "Email",
+                    "formInputPlaceholder": "Seu endereço de e-mail",
+                    "formInputPlaceholderColor": "var(--token-ddf97097-f12d-4d9d-92a6-971ed44c3150)",
+                    "formInputRequired": true,
+                    "formTextInputType": "email",
+                    "height": "52px",
+                    "name": null,
+                    "padding": "0px 16px 0px 16px",
+                    "position": "relative",
+                    "radius": "10px",
+                    "width": "1fr"
+                  },
+                  {
+                    "id": "VFRN02zstgV0q7hrj6",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Submit Button",
+                    "$originalId": "gV0q7hrj6",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "bbwJTj5ne",
+                    "formButtonErrorVariant": "tRD7OyTyG",
+                    "formButtonPendingVariant": "FzHXMTnF0",
+                    "formButtonSuccessVariant": "AJIpTPpiE",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "xYRCJgrx1",
+                    "$control__aPybEihLG": "Inscrever-se"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "VFRN02zstlSJ7GLpHK",
+            "type": "FrameNode",
+            "name": "Contact Preview",
+            "$originalId": "lSJ7GLpHK",
+            "$replicaId": "VFRN02zst",
+            "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+            "height": "auto",
+            "layout": "stack",
+            "minHeight": "300px",
+            "padding": "32px 20px 32px 20px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstlaqOFjKih",
+                "type": "FrameNode",
+                "$originalId": "laqOFjKih",
+                "$replicaId": "VFRN02zst",
+                "gap": "16px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstVDjG7dlM5",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "VDjG7dlM5",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstQhfVgQJ6P",
+                        "type": "FrameNode",
+                        "$originalId": "QhfVgQJ6P",
+                        "$replicaId": "VFRN02zst",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "VFRN02zstTrpHKkx7y",
+                        "type": "RichTextNode",
+                        "$originalId": "TrpHKkx7y",
+                        "$replicaId": "VFRN02zst",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Vamos conversar",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstTrpHKkx7y:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstTrpHKkx7y:0:0",
+                                "type": "TextRun",
+                                "text": "Vamos conversar",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstHgYOMXYTd",
+                    "type": "RichTextNode",
+                    "$originalId": "HgYOMXYTd",
+                    "$replicaId": "VFRN02zst",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Tem um desafio de negócio que vale a pena resolver?",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstHgYOMXYTd:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstHgYOMXYTd:0:0",
+                            "type": "TextRun",
+                            "text": "Tem um desafio de negócio que vale a pena resolver?",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstSCq60UIyn",
+                    "type": "RichTextNode",
+                    "$originalId": "SCq60UIyn",
+                    "$replicaId": "VFRN02zst",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "420px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Inicie uma conversa com nossa equipe e descubra o que a estratégia certa pode destravar para sua empresa.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstSCq60UIyn:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstSCq60UIyn:0:0",
+                            "type": "TextRun",
+                            "text": "Inicie uma conversa com nossa equipe e descubra o que a estratégia certa pode destravar para sua empresa.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstVVQKHPJGK",
+                "type": "FrameNode",
+                "$originalId": "VVQKHPJGK",
+                "$replicaId": "VFRN02zst",
+                "gap": "20px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": true,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstsEvowujC4",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "sEvowujC4",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Iniciar uma Conversa",
+                    "$control__mLChxkvv0": "/contact"
+                  },
+                  {
+                    "id": "VFRN02zstjTjrOYlBe",
+                    "type": "RichTextNode",
+                    "$originalId": "jTjrOYlBe",
+                    "$replicaId": "VFRN02zst",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "link": {
+                      "href": "mailto:contato@castroassessoria.com.br",
+                      "openInNewTab": false,
+                      "smoothScroll": false,
+                      "rel": ""
+                    },
+                    "linkStylePreset": "R3FInZlZZ",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "contato@castroassessoria.com.br",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstjTjrOYlBe:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstjTjrOYlBe:0:0",
+                            "type": "TextRun",
+                            "text": "contato@castroassessoria.com.br",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "link": {
+                              "href": "mailto:contato@castroassessoria.com.br",
+                              "openInNewTab": false,
+                              "smoothScroll": false,
+                              "rel": ""
+                            },
+                            "linkStylePreset": "R3FInZlZZ",
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

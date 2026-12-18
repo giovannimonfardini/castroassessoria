@@ -1,0 +1,1233 @@
+[
+  {
+    "id": "H5VKqiUNn",
+    "type": "FrameNode",
+    "name": "Case Studies",
+    "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "120px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "efNsCvu89",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "elqzw5GGv",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "end",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "TJ8hlI_cO",
+                "type": "FrameNode",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.5fr",
+                "children": [
+                  {
+                    "id": "U3tIGzhRA",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "rydSvQIU1",
+                        "type": "FrameNode",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "rLkfdai3z",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Projetos selecionados",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:rLkfdai3z:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:rLkfdai3z:0:0",
+                                "type": "TextRun",
+                                "text": "Projetos selecionados",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "tAamUuWU_",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Estratégias criadas para resultados reais.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:tAamUuWU_:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:tAamUuWU_:0:0",
+                            "type": "TextRun",
+                            "text": "Estratégias criadas para ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:tAamUuWU_:0:1",
+                            "type": "TextRun",
+                            "text": "resultados reais.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "fqhJHJI5v",
+                "type": "FrameNode",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "ZyqPN2PXR",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "aRC0NCEu6",
+                    "$control__bNkEyTSCI": "Ver Todos os Estudos de Caso",
+                    "$control__mLChxkvv0": "/case-studies"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tfpatxnrA",
+            "type": "FrameNode",
+            "name": "Case List",
+            "collectionList": {
+              "collection": "paU2CLuFw",
+              "repeatedDescendantId": "U6GkVDN3w",
+              "limit": 3,
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "HumGIbZbg",
+                    "providerId": "tfpatxnrA"
+                  },
+                  "direction": "asc"
+                }
+              ],
+              "filters": [
+                {
+                  "variableId": {
+                    "type": "reference",
+                    "id": "b4EsP6TR_",
+                    "providerId": "tfpatxnrA"
+                  },
+                  "transforms": [
+                    {
+                      "name": "equals",
+                      "value": true
+                    }
+                  ]
+                }
+              ],
+              "filtersOperator": "and"
+            },
+            "gap": "40px 12px",
+            "gridAlignment": "start",
+            "gridColumnCount": 3,
+            "gridColumnMinWidth": "50px",
+            "height": "auto",
+            "layout": "grid",
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "U6GkVDN3w",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Case Card",
+                "paginationVariants": null,
+                "component": "rDJqgcBh4",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__ZxvJcsnkp": {
+                  "type": "reference",
+                  "id": "fDMDq6cz7",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__PpHQ9ubKh": {
+                  "type": "reference",
+                  "id": "QM6ilWNp1",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__kc9mAyOlL": {
+                  "from": {
+                    "type": "reference",
+                    "id": "knfVBHuaD",
+                    "providerId": "tfpatxnrA"
+                  },
+                  "transforms": [
+                    {
+                      "name": "optionToDisplayName"
+                    }
+                  ]
+                },
+                "$control__cOtXPDZBD": {
+                  "type": "reference",
+                  "id": "D3eW15l_Q",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__gEHcn5bZa": {
+                  "type": "reference",
+                  "id": "A4PKYegCH",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__LKPmOVjL6": {
+                  "type": "reference",
+                  "id": "jWgBhrOXN",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__BTrassXTJ": {
+                  "type": "reference",
+                  "id": "GPHAIVx0R",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__vN8BHChxs": {
+                  "href": "/case-studies/:paU2CLuFw",
+                  "collectionItem": {
+                    "type": "reference",
+                    "id": "lro2ZpNhX",
+                    "providerId": "tfpatxnrA"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "visible": false
+  },
+  {
+    "id": "aUJduosaLH5VKqiUNn",
+    "type": "FrameNode",
+    "name": "Case Studies",
+    "$originalId": "H5VKqiUNn",
+    "$replicaId": "aUJduosaL",
+    "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "88px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLefNsCvu89",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "efNsCvu89",
+        "$replicaId": "aUJduosaL",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLelqzw5GGv",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "$originalId": "elqzw5GGv",
+            "$replicaId": "aUJduosaL",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "end",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLTJ8hlI_cO",
+                "type": "FrameNode",
+                "$originalId": "TJ8hlI_cO",
+                "$replicaId": "aUJduosaL",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.5fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLU3tIGzhRA",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "U3tIGzhRA",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLrydSvQIU1",
+                        "type": "FrameNode",
+                        "$originalId": "rydSvQIU1",
+                        "$replicaId": "aUJduosaL",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "aUJduosaLrLkfdai3z",
+                        "type": "RichTextNode",
+                        "$originalId": "rLkfdai3z",
+                        "$replicaId": "aUJduosaL",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Projetos selecionados",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLrLkfdai3z:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLrLkfdai3z:0:0",
+                                "type": "TextRun",
+                                "text": "Projetos selecionados",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLtAamUuWU_",
+                    "type": "RichTextNode",
+                    "$originalId": "tAamUuWU_",
+                    "$replicaId": "aUJduosaL",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Estratégias criadas para resultados reais.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLtAamUuWU_:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLtAamUuWU_:0:0",
+                            "type": "TextRun",
+                            "text": "Estratégias criadas para ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:aUJduosaLtAamUuWU_:0:1",
+                            "type": "TextRun",
+                            "text": "resultados reais.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLfqhJHJI5v",
+                "type": "FrameNode",
+                "$originalId": "fqhJHJI5v",
+                "$replicaId": "aUJduosaL",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLZyqPN2PXR",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "ZyqPN2PXR",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "aRC0NCEu6",
+                    "$control__bNkEyTSCI": "Ver Todos os Estudos de Caso",
+                    "$control__mLChxkvv0": "/case-studies"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aUJduosaLtfpatxnrA",
+            "type": "FrameNode",
+            "name": "Case List",
+            "$originalId": "tfpatxnrA",
+            "$replicaId": "aUJduosaL",
+            "collectionList": {
+              "collection": "paU2CLuFw",
+              "repeatedDescendantId": "U6GkVDN3w",
+              "limit": 3,
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "HumGIbZbg",
+                    "providerId": "aUJduosaLtfpatxnrA"
+                  },
+                  "direction": "asc"
+                }
+              ],
+              "filters": [
+                {
+                  "variableId": {
+                    "type": "reference",
+                    "id": "b4EsP6TR_",
+                    "providerId": "aUJduosaLtfpatxnrA"
+                  },
+                  "transforms": [
+                    {
+                      "name": "equals",
+                      "value": true
+                    }
+                  ]
+                }
+              ],
+              "filtersOperator": "and"
+            },
+            "gap": "40px 12px",
+            "gridAlignment": "start",
+            "gridColumnCount": 2,
+            "gridColumnMinWidth": "50px",
+            "height": "auto",
+            "layout": "grid",
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLU6GkVDN3w",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Case Card",
+                "$originalId": "U6GkVDN3w",
+                "$replicaId": "aUJduosaL",
+                "paginationVariants": null,
+                "component": "rDJqgcBh4",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__ZxvJcsnkp": {
+                  "type": "reference",
+                  "id": "fDMDq6cz7",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__PpHQ9ubKh": {
+                  "type": "reference",
+                  "id": "QM6ilWNp1",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__kc9mAyOlL": {
+                  "from": {
+                    "type": "reference",
+                    "id": "knfVBHuaD",
+                    "providerId": "tfpatxnrA"
+                  },
+                  "transforms": [
+                    {
+                      "name": "optionToDisplayName"
+                    }
+                  ]
+                },
+                "$control__cOtXPDZBD": {
+                  "type": "reference",
+                  "id": "D3eW15l_Q",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__gEHcn5bZa": {
+                  "type": "reference",
+                  "id": "A4PKYegCH",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__LKPmOVjL6": {
+                  "type": "reference",
+                  "id": "jWgBhrOXN",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__BTrassXTJ": {
+                  "type": "reference",
+                  "id": "GPHAIVx0R",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__vN8BHChxs": {
+                  "href": "/case-studies/:paU2CLuFw",
+                  "collectionItem": {
+                    "type": "reference",
+                    "id": "lro2ZpNhX",
+                    "providerId": "tfpatxnrA"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "visible": false
+  },
+  {
+    "id": "VFRN02zstH5VKqiUNn",
+    "type": "FrameNode",
+    "name": "Case Studies",
+    "$originalId": "H5VKqiUNn",
+    "$replicaId": "VFRN02zst",
+    "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "64px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zstefNsCvu89",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "efNsCvu89",
+        "$replicaId": "VFRN02zst",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zstelqzw5GGv",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "$originalId": "elqzw5GGv",
+            "$replicaId": "VFRN02zst",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "20px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstTJ8hlI_cO",
+                "type": "FrameNode",
+                "$originalId": "TJ8hlI_cO",
+                "$replicaId": "VFRN02zst",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstU3tIGzhRA",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "U3tIGzhRA",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstrydSvQIU1",
+                        "type": "FrameNode",
+                        "$originalId": "rydSvQIU1",
+                        "$replicaId": "VFRN02zst",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "VFRN02zstrLkfdai3z",
+                        "type": "RichTextNode",
+                        "$originalId": "rLkfdai3z",
+                        "$replicaId": "VFRN02zst",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Projetos selecionados",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstrLkfdai3z:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstrLkfdai3z:0:0",
+                                "type": "TextRun",
+                                "text": "Projetos selecionados",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zsttAamUuWU_",
+                    "type": "RichTextNode",
+                    "$originalId": "tAamUuWU_",
+                    "$replicaId": "VFRN02zst",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Estratégias criadas para resultados reais.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zsttAamUuWU_:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zsttAamUuWU_:0:0",
+                            "type": "TextRun",
+                            "text": "Estratégias criadas para ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:VFRN02zsttAamUuWU_:0:1",
+                            "type": "TextRun",
+                            "text": "resultados reais.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstfqhJHJI5v",
+                "type": "FrameNode",
+                "$originalId": "fqhJHJI5v",
+                "$replicaId": "VFRN02zst",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstZyqPN2PXR",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "ZyqPN2PXR",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "aRC0NCEu6",
+                    "$control__bNkEyTSCI": "Ver Todos os Estudos de Caso",
+                    "$control__mLChxkvv0": "/case-studies"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "VFRN02zsttfpatxnrA",
+            "type": "FrameNode",
+            "name": "Case List",
+            "$originalId": "tfpatxnrA",
+            "$replicaId": "VFRN02zst",
+            "collectionList": {
+              "collection": "paU2CLuFw",
+              "repeatedDescendantId": "U6GkVDN3w",
+              "limit": 3,
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "HumGIbZbg",
+                    "providerId": "VFRN02zsttfpatxnrA"
+                  },
+                  "direction": "asc"
+                }
+              ],
+              "filters": [
+                {
+                  "variableId": {
+                    "type": "reference",
+                    "id": "b4EsP6TR_",
+                    "providerId": "VFRN02zsttfpatxnrA"
+                  },
+                  "transforms": [
+                    {
+                      "name": "equals",
+                      "value": true
+                    }
+                  ]
+                }
+              ],
+              "filtersOperator": "and"
+            },
+            "gap": "36px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstU6GkVDN3w",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Case Card",
+                "$originalId": "U6GkVDN3w",
+                "$replicaId": "VFRN02zst",
+                "paginationVariants": null,
+                "component": "rDJqgcBh4",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__ZxvJcsnkp": {
+                  "type": "reference",
+                  "id": "fDMDq6cz7",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__PpHQ9ubKh": {
+                  "type": "reference",
+                  "id": "QM6ilWNp1",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__kc9mAyOlL": {
+                  "from": {
+                    "type": "reference",
+                    "id": "knfVBHuaD",
+                    "providerId": "tfpatxnrA"
+                  },
+                  "transforms": [
+                    {
+                      "name": "optionToDisplayName"
+                    }
+                  ]
+                },
+                "$control__cOtXPDZBD": {
+                  "type": "reference",
+                  "id": "D3eW15l_Q",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__gEHcn5bZa": {
+                  "type": "reference",
+                  "id": "A4PKYegCH",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__LKPmOVjL6": {
+                  "type": "reference",
+                  "id": "jWgBhrOXN",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__BTrassXTJ": {
+                  "type": "reference",
+                  "id": "GPHAIVx0R",
+                  "providerId": "tfpatxnrA"
+                },
+                "$control__vN8BHChxs": {
+                  "href": "/case-studies/:paU2CLuFw",
+                  "collectionItem": {
+                    "type": "reference",
+                    "id": "lro2ZpNhX",
+                    "providerId": "tfpatxnrA"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "visible": false
+  }
+]

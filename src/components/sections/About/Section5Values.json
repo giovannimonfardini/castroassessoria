@@ -1,0 +1,1255 @@
+[
+  {
+    "id": "UNyieM2Ck",
+    "type": "FrameNode",
+    "name": "Values",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "120px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "HDe7uHbh2",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "zKizQHXq7",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "end",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "ZF8lgJlMe",
+                "type": "FrameNode",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.5fr",
+                "children": [
+                  {
+                    "id": "xaSjusp87",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "dgKTMvaV9",
+                        "type": "FrameNode",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "BjZYGuxlq",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Valores",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:BjZYGuxlq:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:BjZYGuxlq:0:0",
+                                "type": "TextRun",
+                                "text": "Valores",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ZDeGE1w0n",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "O que defendemos.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:ZDeGE1w0n:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:ZDeGE1w0n:0:0",
+                            "type": "TextRun",
+                            "text": "O que ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:ZDeGE1w0n:0:1",
+                            "type": "TextRun",
+                            "text": "defendemos.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "sUQFX1na1",
+                "type": "FrameNode",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "PLRUzuqHJ",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "380px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Cinco princípios orientam como trabalhamos com nossos clientes e entre nós.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:PLRUzuqHJ:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:PLRUzuqHJ:0:0",
+                            "type": "TextRun",
+                            "text": "Cinco princípios orientam como trabalhamos com nossos clientes e entre nós.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "NbZ6wWTlS",
+            "type": "FrameNode",
+            "gap": "32px 20px",
+            "gridAlignment": "start",
+            "gridColumnCount": 5,
+            "gridColumnMinWidth": "50px",
+            "gridRowCount": 1,
+            "gridRowHeight": "200px",
+            "gridRowHeightType": "auto",
+            "height": "auto",
+            "layout": "grid",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "pc79ZhBWS",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "01",
+                "$control__tZJiFIw9m": "Clareza",
+                "$control__t5ivuJCg8": "Dizemos o que pensamos em linguagem direta e tornamos a escolha evidente."
+              },
+              {
+                "id": "h6ROWMpDR",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "02",
+                "$control__tZJiFIw9m": "Curiosidade",
+                "$control__t5ivuJCg8": "Fazemos a próxima pergunta, especialmente quando a resposta parece óbvia."
+              },
+              {
+                "id": "XNOEGksmT",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "03",
+                "$control__tZJiFIw9m": "Senso de Dono",
+                "$control__t5ivuJCg8": "Tratamos cada decisão do cliente como se o negócio fosse nosso."
+              },
+              {
+                "id": "NR9ibK2NL",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "04",
+                "$control__tZJiFIw9m": "Integridade",
+                "$control__t5ivuJCg8": "Damos o conselho de que o cliente precisa, não o que é mais fácil de ouvir."
+              },
+              {
+                "id": "teVIcLQ9L",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "05",
+                "$control__tZJiFIw9m": "Impacto",
+                "$control__t5ivuJCg8": "Avaliamos nosso trabalho pelo que muda na prática, não pelo que é apresentado."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WzOd6l8yIUNyieM2Ck",
+    "type": "FrameNode",
+    "name": "Values",
+    "$originalId": "UNyieM2Ck",
+    "$replicaId": "WzOd6l8yI",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "88px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "WzOd6l8yIHDe7uHbh2",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "HDe7uHbh2",
+        "$replicaId": "WzOd6l8yI",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "WzOd6l8yIzKizQHXq7",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "$originalId": "zKizQHXq7",
+            "$replicaId": "WzOd6l8yI",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "end",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "WzOd6l8yIZF8lgJlMe",
+                "type": "FrameNode",
+                "$originalId": "ZF8lgJlMe",
+                "$replicaId": "WzOd6l8yI",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.5fr",
+                "children": [
+                  {
+                    "id": "WzOd6l8yIxaSjusp87",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "xaSjusp87",
+                    "$replicaId": "WzOd6l8yI",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "WzOd6l8yIdgKTMvaV9",
+                        "type": "FrameNode",
+                        "$originalId": "dgKTMvaV9",
+                        "$replicaId": "WzOd6l8yI",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "WzOd6l8yIBjZYGuxlq",
+                        "type": "RichTextNode",
+                        "$originalId": "BjZYGuxlq",
+                        "$replicaId": "WzOd6l8yI",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Valores",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:WzOd6l8yIBjZYGuxlq:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:WzOd6l8yIBjZYGuxlq:0:0",
+                                "type": "TextRun",
+                                "text": "Valores",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "WzOd6l8yIZDeGE1w0n",
+                    "type": "RichTextNode",
+                    "$originalId": "ZDeGE1w0n",
+                    "$replicaId": "WzOd6l8yI",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "O que defendemos.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:WzOd6l8yIZDeGE1w0n:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:WzOd6l8yIZDeGE1w0n:0:0",
+                            "type": "TextRun",
+                            "text": "O que ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:WzOd6l8yIZDeGE1w0n:0:1",
+                            "type": "TextRun",
+                            "text": "defendemos.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "WzOd6l8yIsUQFX1na1",
+                "type": "FrameNode",
+                "$originalId": "sUQFX1na1",
+                "$replicaId": "WzOd6l8yI",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "WzOd6l8yIPLRUzuqHJ",
+                    "type": "RichTextNode",
+                    "$originalId": "PLRUzuqHJ",
+                    "$replicaId": "WzOd6l8yI",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "380px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Cinco princípios orientam como trabalhamos com nossos clientes e entre nós.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:WzOd6l8yIPLRUzuqHJ:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:WzOd6l8yIPLRUzuqHJ:0:0",
+                            "type": "TextRun",
+                            "text": "Cinco princípios orientam como trabalhamos com nossos clientes e entre nós.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "WzOd6l8yINbZ6wWTlS",
+            "type": "FrameNode",
+            "$originalId": "NbZ6wWTlS",
+            "$replicaId": "WzOd6l8yI",
+            "gap": "32px 20px",
+            "gridAlignment": "start",
+            "gridColumnCount": 3,
+            "gridColumnMinWidth": "50px",
+            "gridRowCount": 1,
+            "gridRowHeight": "200px",
+            "gridRowHeightType": "auto",
+            "height": "auto",
+            "layout": "grid",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "WzOd6l8yIpc79ZhBWS",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "pc79ZhBWS",
+                "$replicaId": "WzOd6l8yI",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "01",
+                "$control__tZJiFIw9m": "Clareza",
+                "$control__t5ivuJCg8": "Dizemos o que pensamos em linguagem direta e tornamos a escolha evidente."
+              },
+              {
+                "id": "WzOd6l8yIh6ROWMpDR",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "h6ROWMpDR",
+                "$replicaId": "WzOd6l8yI",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "02",
+                "$control__tZJiFIw9m": "Curiosidade",
+                "$control__t5ivuJCg8": "Fazemos a próxima pergunta, especialmente quando a resposta parece óbvia."
+              },
+              {
+                "id": "WzOd6l8yIXNOEGksmT",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "XNOEGksmT",
+                "$replicaId": "WzOd6l8yI",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "03",
+                "$control__tZJiFIw9m": "Senso de Dono",
+                "$control__t5ivuJCg8": "Tratamos cada decisão do cliente como se o negócio fosse nosso."
+              },
+              {
+                "id": "WzOd6l8yINR9ibK2NL",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "NR9ibK2NL",
+                "$replicaId": "WzOd6l8yI",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "04",
+                "$control__tZJiFIw9m": "Integridade",
+                "$control__t5ivuJCg8": "Damos o conselho de que o cliente precisa, não o que é mais fácil de ouvir."
+              },
+              {
+                "id": "WzOd6l8yIteVIcLQ9L",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "teVIcLQ9L",
+                "$replicaId": "WzOd6l8yI",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "05",
+                "$control__tZJiFIw9m": "Impacto",
+                "$control__t5ivuJCg8": "Avaliamos nosso trabalho pelo que muda na prática, não pelo que é apresentado."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Uj8YRuk9YUNyieM2Ck",
+    "type": "FrameNode",
+    "name": "Values",
+    "$originalId": "UNyieM2Ck",
+    "$replicaId": "Uj8YRuk9Y",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "64px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "Uj8YRuk9YHDe7uHbh2",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "HDe7uHbh2",
+        "$replicaId": "Uj8YRuk9Y",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "Uj8YRuk9YzKizQHXq7",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "$originalId": "zKizQHXq7",
+            "$replicaId": "Uj8YRuk9Y",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "20px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Uj8YRuk9YZF8lgJlMe",
+                "type": "FrameNode",
+                "$originalId": "ZF8lgJlMe",
+                "$replicaId": "Uj8YRuk9Y",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "Uj8YRuk9YxaSjusp87",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "xaSjusp87",
+                    "$replicaId": "Uj8YRuk9Y",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "Uj8YRuk9YdgKTMvaV9",
+                        "type": "FrameNode",
+                        "$originalId": "dgKTMvaV9",
+                        "$replicaId": "Uj8YRuk9Y",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "Uj8YRuk9YBjZYGuxlq",
+                        "type": "RichTextNode",
+                        "$originalId": "BjZYGuxlq",
+                        "$replicaId": "Uj8YRuk9Y",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Valores",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:Uj8YRuk9YBjZYGuxlq:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:Uj8YRuk9YBjZYGuxlq:0:0",
+                                "type": "TextRun",
+                                "text": "Valores",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "Uj8YRuk9YZDeGE1w0n",
+                    "type": "RichTextNode",
+                    "$originalId": "ZDeGE1w0n",
+                    "$replicaId": "Uj8YRuk9Y",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "O que defendemos.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:Uj8YRuk9YZDeGE1w0n:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:Uj8YRuk9YZDeGE1w0n:0:0",
+                            "type": "TextRun",
+                            "text": "O que ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:Uj8YRuk9YZDeGE1w0n:0:1",
+                            "type": "TextRun",
+                            "text": "defendemos.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Uj8YRuk9YsUQFX1na1",
+                "type": "FrameNode",
+                "$originalId": "sUQFX1na1",
+                "$replicaId": "Uj8YRuk9Y",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "Uj8YRuk9YPLRUzuqHJ",
+                    "type": "RichTextNode",
+                    "$originalId": "PLRUzuqHJ",
+                    "$replicaId": "Uj8YRuk9Y",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "380px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Cinco princípios orientam como trabalhamos com nossos clientes e entre nós.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:Uj8YRuk9YPLRUzuqHJ:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:Uj8YRuk9YPLRUzuqHJ:0:0",
+                            "type": "TextRun",
+                            "text": "Cinco princípios orientam como trabalhamos com nossos clientes e entre nós.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Uj8YRuk9YNbZ6wWTlS",
+            "type": "FrameNode",
+            "$originalId": "NbZ6wWTlS",
+            "$replicaId": "Uj8YRuk9Y",
+            "gap": "24px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Uj8YRuk9Ypc79ZhBWS",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "pc79ZhBWS",
+                "$replicaId": "Uj8YRuk9Y",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "01",
+                "$control__tZJiFIw9m": "Clareza",
+                "$control__t5ivuJCg8": "Dizemos o que pensamos em linguagem direta e tornamos a escolha evidente."
+              },
+              {
+                "id": "Uj8YRuk9Yh6ROWMpDR",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "h6ROWMpDR",
+                "$replicaId": "Uj8YRuk9Y",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "02",
+                "$control__tZJiFIw9m": "Curiosidade",
+                "$control__t5ivuJCg8": "Fazemos a próxima pergunta, especialmente quando a resposta parece óbvia."
+              },
+              {
+                "id": "Uj8YRuk9YXNOEGksmT",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "XNOEGksmT",
+                "$replicaId": "Uj8YRuk9Y",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "03",
+                "$control__tZJiFIw9m": "Senso de Dono",
+                "$control__t5ivuJCg8": "Tratamos cada decisão do cliente como se o negócio fosse nosso."
+              },
+              {
+                "id": "Uj8YRuk9YNR9ibK2NL",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "NR9ibK2NL",
+                "$replicaId": "Uj8YRuk9Y",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "04",
+                "$control__tZJiFIw9m": "Integridade",
+                "$control__t5ivuJCg8": "Damos o conselho de que o cliente precisa, não o que é mais fácil de ouvir."
+              },
+              {
+                "id": "Uj8YRuk9YteVIcLQ9L",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Feature Item",
+                "$originalId": "teVIcLQ9L",
+                "$replicaId": "Uj8YRuk9Y",
+                "paginationVariants": null,
+                "component": "EdeCrwGpM",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gVfE3X5s0",
+                "$control__P7Pw6JbSE": "05",
+                "$control__tZJiFIw9m": "Impacto",
+                "$control__t5ivuJCg8": "Avaliamos nosso trabalho pelo que muda na prática, não pelo que é apresentado."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

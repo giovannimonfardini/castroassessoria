@@ -1,0 +1,282 @@
+{
+  "id": "tLDDdMDgS",
+  "type": "ComponentNode",
+  "name": "Filter Tab",
+  "$variants": [
+    {
+      "id": "wovPQSbUB",
+      "name": "Default"
+    },
+    {
+      "id": "HjwvpAXNj",
+      "name": "Active"
+    },
+    {
+      "id": "Hjmnd1YEj",
+      "name": "Default"
+    }
+  ],
+  "variables": [
+    {
+      "optional": false,
+      "initialValue": "All",
+      "type": "string",
+      "name": "Title",
+      "id": "UFvaBzEqI"
+    },
+    {
+      "type": "eventhandler",
+      "name": "Click",
+      "id": "NaDXgtaGW"
+    },
+    {
+      "id": "y8ahJizcj",
+      "name": "Link",
+      "type": "link"
+    }
+  ],
+  "$control__UFvaBzEqI": "Todos",
+  "children": [
+    {
+      "id": "wovPQSbUB",
+      "type": "FrameNode",
+      "name": "Default",
+      "$isPrimary": true,
+      "cursor": "pointer",
+      "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "link": {
+        "href": {
+          "type": "reference",
+          "id": "y8ahJizcj",
+          "providerId": "tLDDdMDgS"
+        }
+      },
+      "onTap": [
+        {
+          "action": "TRIGGER_EVENT",
+          "controls": {
+            "id": {
+              "type": "reference",
+              "id": "NaDXgtaGW"
+            }
+          }
+        }
+      ],
+      "padding": "11px 18px 11px 18px",
+      "radius": "9px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "center",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "auto",
+      "children": [
+        {
+          "id": "XdifAfKla",
+          "type": "RichTextNode",
+          "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+          "textStylePreset": "GTX7EnsTw",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "UFvaBzEqI",
+            "providerId": "tLDDdMDgS"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 200,
+        "height": 200
+      }
+    },
+    {
+      "id": "HjwvpAXNj",
+      "type": "FrameNode",
+      "name": "Active",
+      "$isReplica": true,
+      "$originalId": "wovPQSbUB",
+      "boxShadows": [
+        "0px 6px 16px 0px rgba(14,14,16,0.18)"
+      ],
+      "cursor": "pointer",
+      "fill": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "300px",
+      "link": {
+        "href": {
+          "type": "reference",
+          "id": "y8ahJizcj",
+          "providerId": "tLDDdMDgS"
+        }
+      },
+      "onTap": [
+        {
+          "action": "TRIGGER_EVENT",
+          "controls": {
+            "id": {
+              "type": "reference",
+              "id": "NaDXgtaGW"
+            }
+          }
+        }
+      ],
+      "padding": "11px 18px 11px 18px",
+      "radius": "9px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "center",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "auto",
+      "children": [
+        {
+          "id": "HjwvpAXNjXdifAfKla",
+          "type": "RichTextNode",
+          "$originalId": "XdifAfKla",
+          "$replicaId": "HjwvpAXNj",
+          "textAlignment": "start",
+          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "textStylePreset": "GTX7EnsTw",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "UFvaBzEqI",
+            "providerId": "tLDDdMDgS"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 300,
+        "y": 0,
+        "width": 200,
+        "height": 200
+      }
+    },
+    {
+      "id": "Hjmnd1YEj",
+      "type": "FrameNode",
+      "name": "Default",
+      "gesture": "hover",
+      "$inheritsFrom": "wovPQSbUB",
+      "$isReplica": true,
+      "$originalId": "wovPQSbUB",
+      "cursor": "pointer",
+      "fill": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "0px",
+      "link": {
+        "href": {
+          "type": "reference",
+          "id": "y8ahJizcj",
+          "providerId": "tLDDdMDgS"
+        }
+      },
+      "onTap": [
+        {
+          "action": "TRIGGER_EVENT",
+          "controls": {
+            "id": {
+              "type": "reference",
+              "id": "NaDXgtaGW"
+            }
+          }
+        }
+      ],
+      "padding": "11px 18px 11px 18px",
+      "radius": "9px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "center",
+      "stackWrapEnabled": false,
+      "top": "120px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "auto",
+      "children": [
+        {
+          "id": "Hjmnd1YEjXdifAfKla",
+          "type": "RichTextNode",
+          "$originalId": "XdifAfKla",
+          "$replicaId": "Hjmnd1YEj",
+          "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+          "textStylePreset": "GTX7EnsTw",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "UFvaBzEqI",
+            "providerId": "tLDDdMDgS"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 120,
+        "width": 200,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

@@ -1,0 +1,2817 @@
+{
+  "id": "contentManagement",
+  "type": "ContentManagementNode",
+  "name": null,
+  "children": [
+    {
+      "id": "SJuRaGBDM",
+      "type": "CollectionNode",
+      "name": "Team",
+      "$itemCount": 6,
+      "variables": [
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Name",
+          "id": "dFeI5a2RG"
+        },
+        {
+          "associatedStringVariable": "dFeI5a2RG",
+          "initialValue": "",
+          "type": "slug",
+          "name": "Slug",
+          "id": "u7EiZs3z8"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Role",
+          "id": "e2Byswk7P"
+        },
+        {
+          "initialValue": "mH5JOxvsF",
+          "cases": [
+            {
+              "name": "Liderança",
+              "id": "mH5JOxvsF"
+            },
+            {
+              "name": "Estratégia",
+              "id": "a6hvCiiZQ"
+            },
+            {
+              "name": "Crescimento",
+              "id": "lHxjNkY4t"
+            },
+            {
+              "name": "Operações",
+              "id": "EKlqgbaek"
+            }
+          ],
+          "type": "enum",
+          "name": "Category",
+          "id": "SEkTvvkg1"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Bio",
+          "id": "JE5K6o3mh"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Expertise",
+          "id": "g9DGRfSmp"
+        },
+        {
+          "required": true,
+          "type": "image",
+          "name": "Photo",
+          "id": "uaQoNYu_6"
+        },
+        {
+          "required": true,
+          "type": "link",
+          "name": "Linked In",
+          "id": "Fu81iUS4i"
+        },
+        {
+          "initialValue": false,
+          "type": "boolean",
+          "name": "Show On Home",
+          "id": "P2kFgwKPb"
+        },
+        {
+          "initialValue": 0,
+          "type": "number",
+          "name": "Order",
+          "id": "a2ahUrLCz"
+        }
+      ],
+      "children": [
+        {
+          "id": "yZ1IHFXzM",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__dFeI5a2RG": "Alex Morgan",
+          "$control__u7EiZs3z8": "alex-morgan",
+          "$control__e2Byswk7P": "Sócio-Diretor",
+          "$control__SEkTvvkg1": "mH5JOxvsF",
+          "$control__JE5K6o3mh": "Alex lidera a atuação com clientes da Castro Assessoria e soma quinze anos assessorando equipes executivas em estratégia, crescimento e decisões que definem o próximo capítulo de uma empresa.",
+          "$control__g9DGRfSmp": "Estratégia corporativa · Assessoria a conselhos · Integração de M&A",
+          "$control__uaQoNYu_6": "data:framer/asset-reference,W9kj58e66ecq5jJgrBB8601ChxY.jpg?originalFilename=photo-1652471943570-f3590a4e52ed%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1350",
+          "$control__Fu81iUS4i": "https://www.linkedin.com",
+          "$control__P2kFgwKPb": true,
+          "$control__a2ahUrLCz": 1,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "U5SS_L_GR",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__dFeI5a2RG": "Sofia Bennett",
+          "$control__u7EiZs3z8": "sofia-bennett",
+          "$control__e2Byswk7P": "Diretora de Estratégia",
+          "$control__SEkTvvkg1": "a6hvCiiZQ",
+          "$control__JE5K6o3mh": "Sofia transforma questões ambíguas em escolhas claras. Ela lidera projetos de estratégia nos setores de tecnologia, consumo e serviços profissionais.",
+          "$control__g9DGRfSmp": "Planejamento estratégico · Entrada em mercados · Gestão de portfólio",
+          "$control__uaQoNYu_6": "data:framer/asset-reference,a7j3CyMXn4jvHstNDtqj0tKYn0A.jpg?originalFilename=photo-1655249481446-25d575f1c054%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1350",
+          "$control__Fu81iUS4i": "https://www.linkedin.com",
+          "$control__P2kFgwKPb": true,
+          "$control__a2ahUrLCz": 2,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "TEu32Gpe1",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__dFeI5a2RG": "Daniel Reed",
+          "$control__u7EiZs3z8": "daniel-reed",
+          "$control__e2Byswk7P": "Sócio de Crescimento",
+          "$control__SEkTvvkg1": "lHxjNkY4t",
+          "$control__JE5K6o3mh": "Daniel ajuda empresas a encontrar sua próxima fonte de crescimento e construir o motor comercial para capturá-la, da precificação ao go-to-market.",
+          "$control__g9DGRfSmp": "Go-to-market · Precificação · Excelência comercial",
+          "$control__uaQoNYu_6": "data:framer/asset-reference,sITDnNdam9FhMuh8uXYrSE9k9PE.jpg?originalFilename=photo-1590086782957-93c06ef21604%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1350",
+          "$control__Fu81iUS4i": "https://www.linkedin.com",
+          "$control__P2kFgwKPb": true,
+          "$control__a2ahUrLCz": 3,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "jwJUQ54pC",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__dFeI5a2RG": "Maya Collins",
+          "$control__u7EiZs3z8": "maya-collins",
+          "$control__e2Byswk7P": "Líder de Transformação",
+          "$control__SEkTvvkg1": "EKlqgbaek",
+          "$control__JE5K6o3mh": "Maya conduz programas complexos de mudança, conectando a estratégia aos sistemas, processos e pessoas que a tornam realidade.",
+          "$control__g9DGRfSmp": "Modelos operacionais · Transformação digital · Gestão da mudança",
+          "$control__uaQoNYu_6": "data:framer/asset-reference,ewPpzShRxcvI0oD9bmkMMSCT0j4.jpg?originalFilename=photo-1652471949169-9c587e8898cd%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1350",
+          "$control__Fu81iUS4i": "https://www.linkedin.com",
+          "$control__P2kFgwKPb": true,
+          "$control__a2ahUrLCz": 4,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "HneqLyDdB",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__dFeI5a2RG": "Jonathan Hale",
+          "$control__u7EiZs3z8": "jonathan-hale",
+          "$control__e2Byswk7P": "Fundador e Presidente do Conselho",
+          "$control__SEkTvvkg1": "mH5JOxvsF",
+          "$control__JE5K6o3mh": "Jonathan fundou a Castro Assessoria com base em uma convicção simples: negócios melhores começam com decisões melhores. Ele segue diretamente envolvido nos projetos mais complexos da firma.",
+          "$control__g9DGRfSmp": "Assessoria a lideranças · Governança · Estratégia de longo prazo",
+          "$control__uaQoNYu_6": "data:framer/asset-reference,Drw7gIrtK4V8R6VdbzuD42b5s.jpg?originalFilename=photo-1573603867003-89f5fd7a7576%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1171",
+          "$control__Fu81iUS4i": "https://www.linkedin.com",
+          "$control__P2kFgwKPb": false,
+          "$control__a2ahUrLCz": 0,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "p_y8zISSr",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__dFeI5a2RG": "Priya Nair",
+          "$control__u7EiZs3z8": "priya-nair",
+          "$control__e2Byswk7P": "Principal de Operações",
+          "$control__SEkTvvkg1": "EKlqgbaek",
+          "$control__JE5K6o3mh": "Priya trabalha junto às equipes operacionais para eliminar atritos, redesenhar processos e construir sistemas de gestão que sustentam o crescimento.",
+          "$control__g9DGRfSmp": "Redesenho de processos · Gestão de desempenho · Cadeia de suprimentos",
+          "$control__uaQoNYu_6": "data:framer/asset-reference,cXd0OH8AxzEeVddVKS6HUNlpAs.jpg?originalFilename=photo-1614786269829-d24616faf56d%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1200",
+          "$control__Fu81iUS4i": "https://www.linkedin.com",
+          "$control__P2kFgwKPb": false,
+          "$control__a2ahUrLCz": 5,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "paU2CLuFw",
+      "type": "CollectionNode",
+      "name": "Case Studies",
+      "$detailPageId": "fBUJYVa19",
+      "$itemCount": 6,
+      "variables": [
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Title",
+          "id": "fDMDq6cz7"
+        },
+        {
+          "associatedStringVariable": "fDMDq6cz7",
+          "initialValue": "",
+          "type": "slug",
+          "name": "Slug",
+          "id": "lro2ZpNhX"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Project",
+          "id": "QM6ilWNp1"
+        },
+        {
+          "initialValue": "m3p3djK51",
+          "cases": [
+            {
+              "name": "Estratégia",
+              "id": "m3p3djK51"
+            },
+            {
+              "name": "Crescimento",
+              "id": "eWC8ntBPJ"
+            },
+            {
+              "name": "Transformação",
+              "id": "e6VFO_H1B"
+            },
+            {
+              "name": "Operações",
+              "id": "iMZR_Jo2z"
+            }
+          ],
+          "type": "enum",
+          "name": "Category",
+          "id": "knfVBHuaD"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Challenge",
+          "id": "D3eW15l_Q"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Result",
+          "id": "A4PKYegCH"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Result Value",
+          "id": "jWgBhrOXN"
+        },
+        {
+          "required": true,
+          "type": "image",
+          "name": "Cover",
+          "id": "GPHAIVx0R"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Stat 1 Value",
+          "id": "I2gvsOfxV"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Stat 1 Label",
+          "id": "DVyMeKtN9"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Stat 2 Value",
+          "id": "hWYAsp0p5"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Stat 2 Label",
+          "id": "GaYy1FQ9K"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Stat 3 Value",
+          "id": "QjYNnZMar"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Stat 3 Label",
+          "id": "Y8EDWcleP"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "The Challenge",
+          "id": "CUJhUWdzP"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "The Opportunity",
+          "id": "slJmO4L0J"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Our Strategy",
+          "id": "rdhEG1ZNx"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Implementation",
+          "id": "ZJfxE2VE5"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Results",
+          "id": "wAof_gu7n"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Quote",
+          "id": "Mk8r5LzEK"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Quote Author",
+          "id": "ndGE3Ct5y"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Quote Role",
+          "id": "t7bBPuj_m"
+        },
+        {
+          "initialValue": false,
+          "type": "boolean",
+          "name": "Featured",
+          "id": "b4EsP6TR_"
+        },
+        {
+          "initialValue": 0,
+          "type": "number",
+          "name": "Order",
+          "id": "HumGIbZbg"
+        }
+      ],
+      "children": [
+        {
+          "id": "Qs5qG1l6Y",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__fDMDq6cz7": "NOVA",
+          "$control__lro2ZpNhX": "nova",
+          "$control__QM6ilWNp1": "Expansão de Mercado",
+          "$control__knfVBHuaD": "eWC8ntBPJ",
+          "$control__D3eW15l_Q": "Entrada em três novos mercados mantendo a eficiência operacional.",
+          "$control__A4PKYegCH": "Aumento de 42% em oportunidades qualificadas.",
+          "$control__jWgBhrOXN": "+42%",
+          "$control__GPHAIVx0R": "data:framer/asset-reference,KZPBWKYIPlkxA9GFu0aTkzdczg.jpg?originalFilename=photo-1488972685288-c3fd157d7c7a%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1400&height=933",
+          "$control__I2gvsOfxV": "+42%",
+          "$control__DVyMeKtN9": "Oportunidades Qualificadas",
+          "$control__hWYAsp0p5": "3",
+          "$control__GaYy1FQ9K": "Novos Mercados",
+          "$control__QjYNnZMar": "8",
+          "$control__Y8EDWcleP": "Meses de Projeto",
+          "$control__CUJhUWdzP": "A NOVA havia superado os limites de seu mercado de origem. A liderança queria entrar em três novas regiões em um ano, mas o modelo operacional já estava pressionado e todos os mercados pareciam atraentes no papel.",
+          "$control__slJmO4L0J": "Nem todo mercado merecia o mesmo investimento. Ao sequenciar a entrada e padronizar o que podia ser compartilhado, a NOVA pôde expandir mais rápido e com menor desgaste operacional.",
+          "$control__rdhEG1ZNx": "Classificamos os mercados por demanda, intensidade competitiva e custo de servir, e criamos um plano de entrada em fases com um playbook comercial compartilhado e critérios claros de decisão.",
+          "$control__ZJfxE2VE5": "Uma equipe conjunta lançou o primeiro mercado em dez semanas, registrou o que funcionou e replicou o playbook nos mercados dois e três com parceiros locais e uma estrutura regional enxuta.",
+          "$control__wAof_gu7n": "As oportunidades qualificadas cresceram 42% em oito meses, os três mercados foram lançados no prazo e o custo operacional por mercado ficou abaixo do orçado.",
+          "$control__Mk8r5LzEK": "A Castro Assessoria deu à nossa equipe de liderança a clareza necessária para tomar uma das decisões mais importantes da história da nossa empresa.",
+          "$control__ndGE3Ct5y": "James Carter",
+          "$control__t7bBPuj_m": "CEO, NOVA",
+          "$control__b4EsP6TR_": true,
+          "$control__HumGIbZbg": 1,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "L_0LNGd4x",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__fDMDq6cz7": "VERTEX",
+          "$control__lro2ZpNhX": "vertex",
+          "$control__QM6ilWNp1": "Transformação de Negócios",
+          "$control__knfVBHuaD": "e6VFO_H1B",
+          "$control__D3eW15l_Q": "Modernização das operações em uma organização em rápido crescimento.",
+          "$control__A4PKYegCH": "Ganho de 31% em eficiência operacional.",
+          "$control__jWgBhrOXN": "+31%",
+          "$control__GPHAIVx0R": "data:framer/asset-reference,v2wA1fS6XCiZyu0ULRYtnKbL3c.jpg?originalFilename=photo-1562185363-aa9551ce00d4%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1400&height=1050",
+          "$control__I2gvsOfxV": "+31%",
+          "$control__DVyMeKtN9": "Eficiência Operacional",
+          "$control__hWYAsp0p5": "14",
+          "$control__GaYy1FQ9K": "Processos Redesenhados",
+          "$control__QjYNnZMar": "11",
+          "$control__Y8EDWcleP": "Meses de Projeto",
+          "$control__CUJhUWdzP": "A VERTEX havia triplicado de tamanho em quatro anos. Processos criados para uma equipe pequena estavam atrasando decisões, duplicando esforços e frustrando clientes.",
+          "$control__slJmO4L0J": "Uma espinha dorsal operacional moderna liberaria capacidade para crescer, em vez de consumi-la, dando aos líderes uma visão única de desempenho.",
+          "$control__rdhEG1ZNx": "Mapeamos a cadeia de valor de ponta a ponta, priorizamos quatorze processos por impacto e desenhamos um modelo operacional alvo com responsabilidades claras e dados integrados.",
+          "$control__ZJfxE2VE5": "A entrega ocorreu em ondas trimestrais, combinando redesenho de processos, novas ferramentas e capacitação de gestores para consolidar cada mudança antes da próxima etapa.",
+          "$control__wAof_gu7n": "A eficiência operacional melhorou 31%, os tempos de ciclo caíram um terço e a liderança agora conduz o negócio a partir de uma visão semanal unificada de desempenho.",
+          "$control__Mk8r5LzEK": "Eles não trazem apenas ideias. Trazem estrutura, perspectiva e um caminho claro para a execução.",
+          "$control__ndGE3Ct5y": "Emma Wilson",
+          "$control__t7bBPuj_m": "COO, VERTEX",
+          "$control__b4EsP6TR_": true,
+          "$control__HumGIbZbg": 2,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "XtUA6i_Wd",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__fDMDq6cz7": "AUREL",
+          "$control__lro2ZpNhX": "aurel",
+          "$control__QM6ilWNp1": "Estratégia de Crescimento",
+          "$control__knfVBHuaD": "m3p3djK51",
+          "$control__D3eW15l_Q": "Construção de uma rota sustentável para superar a estagnação de receita.",
+          "$control__A4PKYegCH": "Aumento de 2,4× na taxa de crescimento anual.",
+          "$control__jWgBhrOXN": "2,4×",
+          "$control__GPHAIVx0R": "data:framer/asset-reference,LsneQIgx5ainKL0FTXPJzuI6j4.jpg?originalFilename=photo-1735023225117-7de6848db458%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1400&height=788",
+          "$control__I2gvsOfxV": "2,4×",
+          "$control__DVyMeKtN9": "Taxa de Crescimento Anual",
+          "$control__hWYAsp0p5": "2",
+          "$control__GaYy1FQ9K": "Novas Linhas de Receita",
+          "$control__QjYNnZMar": "6",
+          "$control__Y8EDWcleP": "Meses de Projeto",
+          "$control__CUJhUWdzP": "Após anos de avanço constante, a receita da AUREL havia estagnado. A equipe estava ocupada, mas o esforço se dispersava em iniciativas demais com retorno de menos.",
+          "$control__slJmO4L0J": "O negócio principal ainda tinha espaço para crescer. Concentrar o investimento nos clientes de maior valor e em duas ofertas adjacentes poderia retomar o ritmo.",
+          "$control__rdhEG1ZNx": "Segmentamos a base de clientes por valor ao longo do tempo (LTV), reduzimos a lista de iniciativas de dezenove para cinco e criamos um plano de crescimento focado em retenção e expansão.",
+          "$control__ZJfxE2VE5": "Precificação, pacotes e cobertura de contas foram reestruturados no primeiro trimestre, seguidos pelo lançamento de duas linhas adjacentes de receita com líderes dedicados.",
+          "$control__wAof_gu7n": "A taxa de crescimento anual aumentou 2,4× em um ano, com maior retenção e um portfólio mais simples e focado.",
+          "$control__Mk8r5LzEK": "Em poucas semanas, tínhamos uma estratégia que toda a nossa organização conseguia entender e colocar em prática.",
+          "$control__ndGE3Ct5y": "Michael Grant",
+          "$control__t7bBPuj_m": "Fundador, AUREL",
+          "$control__b4EsP6TR_": true,
+          "$control__HumGIbZbg": 3,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "ZoJWQswvk",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__fDMDq6cz7": "NORTH",
+          "$control__lro2ZpNhX": "north",
+          "$control__QM6ilWNp1": "Excelência Operacional",
+          "$control__knfVBHuaD": "iMZR_Jo2z",
+          "$control__D3eW15l_Q": "Redução do custo de servir sem comprometer a experiência do cliente.",
+          "$control__A4PKYegCH": "Redução de 18% no custo de servir em dois trimestres.",
+          "$control__jWgBhrOXN": "−18%",
+          "$control__GPHAIVx0R": "data:framer/asset-reference,p6wfPYscIFem7x1ZzVOVsJiM5s.jpg?originalFilename=photo-1588362993295-250cf6b24ad0%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1400&height=1050",
+          "$control__I2gvsOfxV": "−18%",
+          "$control__DVyMeKtN9": "Custo de Servir",
+          "$control__hWYAsp0p5": "96%",
+          "$control__GaYy1FQ9K": "Entregas no Prazo",
+          "$control__QjYNnZMar": "5",
+          "$control__Y8EDWcleP": "Meses de Projeto",
+          "$control__CUJhUWdzP": "As margens da NORTH estavam sob pressão. Os custos haviam subido nas operações de atendimento e logística, enquanto os níveis de serviço caíam.",
+          "$control__slJmO4L0J": "A maior parte do custo concentrava-se em poucas passagens de bastão evitáveis. Corrigi-las reduziria os custos e melhoraria a experiência do cliente simultaneamente.",
+          "$control__rdhEG1ZNx": "Rastreamos o custo de servir por segmento de cliente, identificamos as seis maiores fontes de retrabalho e redesenhamos o fluxo em torno delas.",
+          "$control__ZJfxE2VE5": "As equipes testaram o novo fluxo em uma região, acompanharam o desempenho diário e depois expandiram para toda a rede com trabalho padronizado e gestão à vista.",
+          "$control__wAof_gu7n": "O custo de servir caiu 18% em dois trimestres e as entregas no prazo atingiram 96%.",
+          "$control__Mk8r5LzEK": "Pela primeira vez conseguimos enxergar onde o custo realmente está e o que fazer a respeito.",
+          "$control__ndGE3Ct5y": "Laura Chen",
+          "$control__t7bBPuj_m": "VP de Operações, NORTH",
+          "$control__b4EsP6TR_": false,
+          "$control__HumGIbZbg": 4,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "qYXdXxqtW",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__fDMDq6cz7": "MONO",
+          "$control__lro2ZpNhX": "mono",
+          "$control__QM6ilWNp1": "Estratégia de Negócios",
+          "$control__knfVBHuaD": "m3p3djK51",
+          "$control__D3eW15l_Q": "Alinhamento da equipe executiva em torno de uma direção clara para cinco anos.",
+          "$control__A4PKYegCH": "Uma estratégia, cinco prioridades e aprovação unânime do conselho.",
+          "$control__jWgBhrOXN": "5",
+          "$control__GPHAIVx0R": "data:framer/asset-reference,iUKkjvd71TOc5JuljXPxkXIwJY.jpg?originalFilename=photo-1597848480859-45fd003a3dc7%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1400&height=933",
+          "$control__I2gvsOfxV": "5",
+          "$control__DVyMeKtN9": "Prioridades Estratégicas",
+          "$control__hWYAsp0p5": "100%",
+          "$control__GaYy1FQ9K": "Aprovação do Conselho",
+          "$control__QjYNnZMar": "10",
+          "$control__Y8EDWcleP": "Semanas de Sprint",
+          "$control__CUJhUWdzP": "A liderança da MONO concordava que a empresa precisava de um novo rumo, mas não sobre qual deveria ser. Os ciclos de planejamento geravam listas extensas em vez de escolhas reais.",
+          "$control__slJmO4L0J": "Um sprint estratégico curto e estruturado poderia explicitar os verdadeiros trade-offs e dar à equipe uma direção construída em conjunto.",
+          "$control__rdhEG1ZNx": "Conduzimos um sprint de dez semanas: base de fatos, opções e escolhas. Cada opção foi testada frente às evidências de mercado e às capacidades reais da empresa.",
+          "$control__ZJfxE2VE5": "A estratégia final foi desdobrada em cinco prioridades, cada uma com responsável, orçamento e plano de marcos para doze meses.",
+          "$control__wAof_gu7n": "O conselho aprovou a estratégia por unanimidade, e a organização agora planeja com base em cinco prioridades, em vez de trinta.",
+          "$control__Mk8r5LzEK": "Finalmente paramos de apenas debater e começamos a decidir.",
+          "$control__ndGE3Ct5y": "Robert Hayes",
+          "$control__t7bBPuj_m": "CEO, MONO",
+          "$control__b4EsP6TR_": false,
+          "$control__HumGIbZbg": 5,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "ahkH3NY3s",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__fDMDq6cz7": "VANTA",
+          "$control__lro2ZpNhX": "vanta",
+          "$control__QM6ilWNp1": "Inteligência de Mercado",
+          "$control__knfVBHuaD": "eWC8ntBPJ",
+          "$control__D3eW15l_Q": "Compreensão de uma base de clientes em transformação antes de uma grande aposta de produto.",
+          "$control__A4PKYegCH": "3 segmentos de alto valor identificados e priorizados.",
+          "$control__jWgBhrOXN": "3",
+          "$control__GPHAIVx0R": "data:framer/asset-reference,2DELsO4uSDcIXxxaWZU0xewMeoE.jpg?originalFilename=photo-1615962430093-5f81cfee73cd%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1400&height=933",
+          "$control__I2gvsOfxV": "3",
+          "$control__DVyMeKtN9": "Segmentos Prioritários",
+          "$control__hWYAsp0p5": "1.200",
+          "$control__GaYy1FQ9K": "Clientes Pesquisados",
+          "$control__QjYNnZMar": "7",
+          "$control__Y8EDWcleP": "Semanas de Projeto",
+          "$control__CUJhUWdzP": "A VANTA preparava um grande investimento em produto, mas sua visão sobre o cliente baseava-se em premissas com vários anos de defasagem.",
+          "$control__slJmO4L0J": "Evidências atualizadas sobre quem eram os melhores clientes — e o que eles valorizavam — dariam precisão à aposta de produto e reduziriam os riscos.",
+          "$control__rdhEG1ZNx": "Combinamos pesquisa com clientes, dados de uso e análise competitiva em uma segmentação única, dimensionando o potencial de cada segmento.",
+          "$control__ZJfxE2VE5": "As descobertas foram incorporadas ao roadmap de produto e ao plano comercial, com um painel objetivo para acompanhar o desempenho por segmento.",
+          "$control__wAof_gu7n": "Três segmentos de alto valor agora orientam as decisões de produto e marketing, e a tese de investimento foi aprovada com muito mais segurança.",
+          "$control__Mk8r5LzEK": "A pesquisa mudou o que construímos e para quem construímos.",
+          "$control__ndGE3Ct5y": "Nina Alvarez",
+          "$control__t7bBPuj_m": "CPO, VANTA",
+          "$control__b4EsP6TR_": false,
+          "$control__HumGIbZbg": 6,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "RCzKWhqpc",
+      "type": "CollectionNode",
+      "name": "Services",
+      "$detailPageId": "xOaBUSFj5",
+      "$itemCount": 6,
+      "variables": [
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Title",
+          "id": "uw0Hr7yEY"
+        },
+        {
+          "associatedStringVariable": "uw0Hr7yEY",
+          "initialValue": "",
+          "type": "slug",
+          "name": "Slug",
+          "id": "tn0G8IiBw"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Number",
+          "id": "Sfgu2RED6"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Summary",
+          "id": "YYWejARfS"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Headline",
+          "id": "ViNFmH5an"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Overview",
+          "id": "jxNKVZ8kG"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "The Challenge",
+          "id": "zpkinJ41d"
+        },
+        {
+          "required": false,
+          "itemVariables": [
+            {
+              "initialValue": "",
+              "type": "string",
+              "name": "Title",
+              "id": "wGgxl6W2z"
+            },
+            {
+              "initialValue": "",
+              "type": "string",
+              "name": "Detail",
+              "id": "XzJg1Nj_Y"
+            }
+          ],
+          "initialValue": [],
+          "type": "array",
+          "name": "What We Solve",
+          "id": "dHdKT2aSP"
+        },
+        {
+          "required": false,
+          "itemVariables": [
+            {
+              "initialValue": "",
+              "type": "string",
+              "name": "Step",
+              "id": "LOAKGgxJ9"
+            },
+            {
+              "initialValue": "",
+              "type": "string",
+              "name": "Detail",
+              "id": "DsA_Dxx1I"
+            }
+          ],
+          "initialValue": [],
+          "type": "array",
+          "name": "Framework",
+          "id": "Dlnemarm7"
+        },
+        {
+          "required": false,
+          "itemVariables": [
+            {
+              "initialValue": "",
+              "type": "string",
+              "name": "Item",
+              "id": "o9DMBfj8d"
+            }
+          ],
+          "initialValue": [],
+          "type": "array",
+          "name": "Deliverables",
+          "id": "TK7Vj537l"
+        },
+        {
+          "required": false,
+          "itemVariables": [
+            {
+              "initialValue": "",
+              "type": "string",
+              "name": "Value",
+              "id": "ur67Dmlsb"
+            },
+            {
+              "initialValue": "",
+              "type": "string",
+              "name": "Label",
+              "id": "wG55JPbiU"
+            }
+          ],
+          "initialValue": [],
+          "type": "array",
+          "name": "Outcomes",
+          "id": "AUEKwLhzr"
+        },
+        {
+          "required": true,
+          "type": "image",
+          "name": "Image",
+          "id": "Ifew8IHW5"
+        },
+        {
+          "required": true,
+          "type": "collectionreference",
+          "name": "Case Study",
+          "id": "gnaS72rmV",
+          "collection": "paU2CLuFw"
+        },
+        {
+          "initialValue": 0,
+          "type": "number",
+          "name": "Order",
+          "id": "xqo8r1tf_"
+        },
+        {
+          "id": "k9SvcIcon",
+          "name": "Card Icon",
+          "type": "image"
+        }
+      ],
+      "children": [
+        {
+          "id": "Gp31DWkPN",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__uw0Hr7yEY": "Contabilidade Consultiva",
+          "$control__tn0G8IiBw": "business-strategy",
+          "$control__Sfgu2RED6": "01",
+          "$control__YYWejARfS": "Relatórios Contábeis traduzidos em informações essenciais para a tomada de decisão de forma mais clara e com visão de futuro.",
+          "$control__ViNFmH5an": "Números claros para decisões empresariais mais seguras.",
+          "$control__jxNKVZ8kG": "Transformamos balancetes, DREs e indicadores contábeis em análises objetivas para que sócios e gestores acompanhem margens, custos e saúde financeira com visão de futuro.",
+          "$control__zpkinJ41d": "Muitas empresas tratam a contabilidade apenas como obrigação burocrática e acabam tomando decisões importantes sem enxergar a real rentabilidade e estrutura patrimonial do negócio.",
+          "$control__dHdKT2aSP": [
+            {
+              "wGgxl6W2z": "Relatórios difíceis de interpretar",
+              "XzJg1Nj_Y": "Demonstrativos técnicos que não viram informação prática para o empresário."
+            },
+            {
+              "wGgxl6W2z": "Falta de visibilidade de margens",
+              "XzJg1Nj_Y": "Dificuldade para identificar onde a operação realmente gera ou consome caixa."
+            },
+            {
+              "wGgxl6W2z": "Decisões sem base contábil",
+              "XzJg1Nj_Y": "Expansões, investimentos e distribuição de lucros feitos no escuro."
+            },
+            {
+              "wGgxl6W2z": "Atraso no fechamento mensal",
+              "XzJg1Nj_Y": "Informações que chegam tarde demais para corrigir a rota a tempo."
+            }
+          ],
+          "$control__Dlnemarm7": [
+            {
+              "LOAKGgxJ9": "Organizar",
+              "DsA_Dxx1I": "Padronizamos o plano de contas e a rotina de envio de informações da empresa."
+            },
+            {
+              "LOAKGgxJ9": "Escriturar",
+              "DsA_Dxx1I": "Realizamos a conciliação e o fechamento contábil com rigor técnico e pontualidade."
+            },
+            {
+              "LOAKGgxJ9": "Analisar",
+              "DsA_Dxx1I": "Traduzimos DRE, balanço e índices em leituras gerenciais claras."
+            },
+            {
+              "LOAKGgxJ9": "Orientar",
+              "DsA_Dxx1I": "Apoiamos a liderança em reuniões periódicas para decisões com visão de futuro."
+            }
+          ],
+          "$control__TK7Vj537l": [
+            {
+              "o9DMBfj8d": "Balanço Patrimonial e DRE mensais comentados"
+            },
+            {
+              "o9DMBfj8d": "Indicadores de liquidez, margem e rentabilidade"
+            },
+            {
+              "o9DMBfj8d": "Orientação segura para distribuição de lucros"
+            },
+            {
+              "o9DMBfj8d": "Reuniões consultivas de leitura de resultados"
+            },
+            {
+              "o9DMBfj8d": "Conformidade contábil completa (ECD/SPED)"
+            }
+          ],
+          "$control__AUEKwLhzr": [
+            {
+              "ur67Dmlsb": "100%",
+              "wG55JPbiU": "Conformidade e clareza nos demonstrativos"
+            },
+            {
+              "ur67Dmlsb": "Mensal",
+              "wG55JPbiU": "Fechamento contábil com visão gerencial"
+            },
+            {
+              "ur67Dmlsb": "1:1",
+              "wG55JPbiU": "Atendimento consultivo próximo aos sócios"
+            }
+          ],
+          "$control__Ifew8IHW5": "data:framer/asset-reference,b0wEv9ItjHyb8TR0dDcF4FuKe0Q.jpg?originalFilename=photo-1483366774565-c783b9f70e2c%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+          "$control__gnaS72rmV": "qYXdXxqtW",
+          "$control__xqo8r1tf_": 1,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "$control__k9SvcIcon": "data:framer/asset-reference,service-icon-01.jpg"
+        },
+        {
+          "id": "c9BOux7jz",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__uw0Hr7yEY": "Gestão Fiscal",
+          "$control__tn0G8IiBw": "growth-consulting",
+          "$control__Sfgu2RED6": "02",
+          "$control__YYWejARfS": "Avaliação cuidadosa e análise do cenário tributário da sua empresa.",
+          "$control__ViNFmH5an": "Segurança fiscal e precisão em cada apuração.",
+          "$control__jxNKVZ8kG": "Acompanhamos de perto toda a rotina fiscal e tributária da sua empresa — da validação de notas e apuração de impostos à entrega pontual de obrigações acessórias.",
+          "$control__zpkinJ41d": "A complexidade da legislação tributária brasileira gera riscos constantes de autuações, pagamentos indevidos de impostos e retrabalho operacional.",
+          "$control__dHdKT2aSP": [
+            {
+              "wGgxl6W2z": "Insegurança na emissão de notas",
+              "XzJg1Nj_Y": "Dúvidas recorrentes sobre CFOP, NCM, retenções e alíquotas aplicáveis."
+            },
+            {
+              "wGgxl6W2z": "Risco de multas e autuações",
+              "XzJg1Nj_Y": "Inconsistências em declarações e obrigações acessórias federais, estaduais e municipais."
+            },
+            {
+              "wGgxl6W2z": "Impostos pagos a maior",
+              "XzJg1Nj_Y": "Falta de conferência detalhada de créditos e benefícios previstos em lei."
+            },
+            {
+              "wGgxl6W2z": "Guias em cima do prazo",
+              "XzJg1Nj_Y": "Falta de previsibilidade para organizar o fluxo de caixa tributário."
+            }
+          ],
+          "$control__Dlnemarm7": [
+            {
+              "LOAKGgxJ9": "Revisar",
+              "DsA_Dxx1I": "Avaliamos o cadastro fiscal, notas emitidas e operações da empresa."
+            },
+            {
+              "LOAKGgxJ9": "Apurar",
+              "DsA_Dxx1I": "Calculamos todos os tributos com dupla conferência e antecedência."
+            },
+            {
+              "LOAKGgxJ9": "Declarar",
+              "DsA_Dxx1I": "Transmitimos SPEDs e obrigações acessórias dentro dos prazos legais."
+            },
+            {
+              "LOAKGgxJ9": "Monitorar",
+              "DsA_Dxx1I": "Acompanhamos certidões negativas e regularidade fiscal contínua."
+            }
+          ],
+          "$control__TK7Vj537l": [
+            {
+              "o9DMBfj8d": "Apuração mensal de tributos com antecedência"
+            },
+            {
+              "o9DMBfj8d": "Entrega completa de obrigações acessórias"
+            },
+            {
+              "o9DMBfj8d": "Orientação para emissão correta de notas fiscais"
+            },
+            {
+              "o9DMBfj8d": "Monitoramento contínuo de certidões (CND)"
+            },
+            {
+              "o9DMBfj8d": "Análise preventiva do cenário tributário"
+            }
+          ],
+          "$control__AUEKwLhzr": [
+            {
+              "ur67Dmlsb": "100%",
+              "wG55JPbiU": "Obrigações entregues dentro do prazo"
+            },
+            {
+              "ur67Dmlsb": "Zero",
+              "wG55JPbiU": "Improviso na rotina de apuração fiscal"
+            },
+            {
+              "ur67Dmlsb": "Contínuo",
+              "wG55JPbiU": "Monitoramento de regularidade e certidões"
+            }
+          ],
+          "$control__Ifew8IHW5": "data:framer/asset-reference,R6uCy6OnoyEBhYOUT0aOEBjE8l0.jpg?originalFilename=photo-1637088059539-ad62cba57895%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+          "$control__gnaS72rmV": "XtUA6i_Wd",
+          "$control__xqo8r1tf_": 2,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "$control__k9SvcIcon": "data:framer/asset-reference,service-icon-02.jpg"
+        },
+        {
+          "id": "f9ZCB7iNY",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__uw0Hr7yEY": "Departamento Pessoal",
+          "$control__tn0G8IiBw": "market-intelligence",
+          "$control__Sfgu2RED6": "03",
+          "$control__YYWejARfS": "Execução de rotinas trabalhistas entregando cuidado com as pessoas em todas as etapas.",
+          "$control__ViNFmH5an": "Rotinas trabalhistas organizadas com cuidado em cada etapa.",
+          "$control__jxNKVZ8kG": "Conduzimos todo o ciclo trabalhista e previdenciário da sua equipe — da admissão à folha de pagamento, férias, benefícios e eSocial — com precisão e atenção às pessoas.",
+          "$control__zpkinJ41d": "Erros na folha de pagamento, prazos apertados do eSocial e dúvidas trabalhistas geram passivos ocultos e desgastam a relação da empresa com seus colaboradores.",
+          "$control__dHdKT2aSP": [
+            {
+              "wGgxl6W2z": "Inconsistências na folha",
+              "XzJg1Nj_Y": "Erros em cálculos de encargos, horas, adicionais, férias e rescisões."
+            },
+            {
+              "wGgxl6W2z": "Exigências do eSocial",
+              "XzJg1Nj_Y": "Eventos trabalhistas e previdenciários que exigem envio rigoroso no prazo."
+            },
+            {
+              "wGgxl6W2z": "Passivos trabalhistas",
+              "XzJg1Nj_Y": "Desalinhamento com a CLT e convenções coletivas da categoria."
+            },
+            {
+              "wGgxl6W2z": "Processos lentos de admissão",
+              "XzJg1Nj_Y": "Burocracia excessiva na entrada e no acompanhamento de colaboradores."
+            }
+          ],
+          "$control__Dlnemarm7": [
+            {
+              "LOAKGgxJ9": "Integrar",
+              "DsA_Dxx1I": "Estruturamos admissões, cadastros e documentação com agilidade."
+            },
+            {
+              "LOAKGgxJ9": "Processar",
+              "DsA_Dxx1I": "Executamos folha de pagamento, pró-labore, férias e benefícios com precisão."
+            },
+            {
+              "LOAKGgxJ9": "Cumprir",
+              "DsA_Dxx1I": "Geramos encargos (FGTS, INSS, IRRF) e transmitimos todos os eventos do eSocial."
+            },
+            {
+              "LOAKGgxJ9": "Apoiar",
+              "DsA_Dxx1I": "Orientamos gestores sobre convenções coletivas e boas práticas trabalhistas."
+            }
+          ],
+          "$control__TK7Vj537l": [
+            {
+              "o9DMBfj8d": "Processamento completo de folha e pró-labore"
+            },
+            {
+              "o9DMBfj8d": "Gestão de admissões, férias, afastamentos e rescisões"
+            },
+            {
+              "o9DMBfj8d": "Apuração de encargos sociais e DCTFWeb"
+            },
+            {
+              "o9DMBfj8d": "Transmissão e auditoria de eventos no eSocial"
+            },
+            {
+              "o9DMBfj8d": "Suporte consultivo em legislação trabalhista e CCTs"
+            }
+          ],
+          "$control__AUEKwLhzr": [
+            {
+              "ur67Dmlsb": "100%",
+              "wG55JPbiU": "Conformidade com eSocial e convenções"
+            },
+            {
+              "ur67Dmlsb": "No prazo",
+              "wG55JPbiU": "Folhas, férias e encargos sempre pontuais"
+            },
+            {
+              "ur67Dmlsb": "+Cuidado",
+              "wG55JPbiU": "Segurança para a empresa e para a equipe"
+            }
+          ],
+          "$control__Ifew8IHW5": "data:framer/asset-reference,RlKQqOUl5BE1PNay5J7DwTRWCQ.jpg?originalFilename=photo-1501619438411-47314d5a0580%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+          "$control__gnaS72rmV": "ahkH3NY3s",
+          "$control__xqo8r1tf_": 3,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "$control__k9SvcIcon": "data:framer/asset-reference,service-icon-03.jpg"
+        },
+        {
+          "id": "ADfTaDU7a",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__uw0Hr7yEY": "Abertura de Empresas",
+          "$control__tn0G8IiBw": "digital-transformation",
+          "$control__Sfgu2RED6": "04",
+          "$control__YYWejARfS": "Uma base organizada para transformar sua ideia em empresa com mais tranquilidade.",
+          "$control__ViNFmH5an": "Comece sua empresa sobre uma base segura e bem estruturada.",
+          "$control__jxNKVZ8kG": "Orientamos desde a definição societária, CNAEs e melhor regime tributário até o registro completo nos órgãos competentes, para seu negócio nascer pronto para operar.",
+          "$control__zpkinJ41d": "Abrir uma empresa com escolhas inadequadas de atividade, contrato social ou regime tributário pode gerar impostos desnecessários e travas operacionais logo nos primeiros meses.",
+          "$control__dHdKT2aSP": [
+            {
+              "wGgxl6W2z": "Dúvida no tipo societário",
+              "XzJg1Nj_Y": "Escolha entre SLU, LTDA ou outras estruturas sem clareza patrimonial."
+            },
+            {
+              "wGgxl6W2z": "Enquadramento fiscal inadequado",
+              "XzJg1Nj_Y": "Entrada em regime tributário mais caro por falta de simulação prévia."
+            },
+            {
+              "wGgxl6W2z": "Burocracia entre órgãos",
+              "XzJg1Nj_Y": "Etapas dispersas entre Junta Comercial, Receita Federal, Prefeitura e Estado."
+            },
+            {
+              "wGgxl6W2z": "Atraso para emitir notas",
+              "XzJg1Nj_Y": "Demora na liberação de inscrições, alvarás e habilitação de faturamento."
+            }
+          ],
+          "$control__Dlnemarm7": [
+            {
+              "LOAKGgxJ9": "Planejar",
+              "DsA_Dxx1I": "Entendemos o modelo de negócio e simulamos CNAEs, sociedade e tributação ideal."
+            },
+            {
+              "LOAKGgxJ9": "Formalizar",
+              "DsA_Dxx1I": "Elaboramos o contrato social e conduzimos a viabilidade e o registro na Junta."
+            },
+            {
+              "LOAKGgxJ9": "Licenciar",
+              "DsA_Dxx1I": "Obtemos CNPJ, inscrições municipal/estadual e alvarás necessários."
+            },
+            {
+              "LOAKGgxJ9": "Ativar",
+              "DsA_Dxx1I": "Configuramos certificado digital e emissão de notas para iniciar a operação."
+            }
+          ],
+          "$control__TK7Vj537l": [
+            {
+              "o9DMBfj8d": "Estudo prévio de CNAEs e regime tributário"
+            },
+            {
+              "o9DMBfj8d": "Elaboração e registro do Contrato Social"
+            },
+            {
+              "o9DMBfj8d": "Emissão de CNPJ e inscrições fiscais"
+            },
+            {
+              "o9DMBfj8d": "Regularização municipal e licenças iniciais"
+            },
+            {
+              "o9DMBfj8d": "Habilitação para emissão de notas fiscais"
+            }
+          ],
+          "$control__AUEKwLhzr": [
+            {
+              "ur67Dmlsb": "Ponta a ponta",
+              "wG55JPbiU": "Acompanhamento completo em todos os órgãos"
+            },
+            {
+              "ur67Dmlsb": "100%",
+              "wG55JPbiU": "Enquadramento alinhado à atividade real"
+            },
+            {
+              "ur67Dmlsb": "Ágil",
+              "wG55JPbiU": "Empresa pronta para faturar com segurança"
+            }
+          ],
+          "$control__Ifew8IHW5": "data:framer/asset-reference,rc86avFuJ3jFfEa7xq4PGvI9KM.jpg?originalFilename=photo-1738844153732-a485f0e78382%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+          "$control__gnaS72rmV": "L_0LNGd4x",
+          "$control__xqo8r1tf_": 4,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "$control__k9SvcIcon": "data:framer/asset-reference,service-icon-04.jpg"
+        },
+        {
+          "id": "TdE4wkTn0",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__uw0Hr7yEY": "Planejamento Tributário",
+          "$control__tn0G8IiBw": "leadership-advisory",
+          "$control__Sfgu2RED6": "05",
+          "$control__YYWejARfS": "Estratégia legal e inteligente para escolher o melhor regime e reduzir a carga de impostos com segurança.",
+          "$control__ViNFmH5an": "Pague apenas o imposto devido, com respaldo técnico e visão estratégica.",
+          "$control__jxNKVZ8kG": "Simulamos cenários entre Simples Nacional, Lucro Presumido e Lucro Real considerando faturamento, folha, margens e benefícios fiscais para proteger o caixa da sua empresa.",
+          "$control__zpkinJ41d": "Muitas empresas permanecem anos no mesmo regime tributário por inércia, comprometendo margens importantes em impostos que poderiam ser legalmente otimizados.",
+          "$control__dHdKT2aSP": [
+            {
+              "wGgxl6W2z": "Regime tributário defasado",
+              "XzJg1Nj_Y": "Crescimento de receita ou mudança de margem sem reavaliação do enquadramento."
+            },
+            {
+              "wGgxl6W2z": "Carga tributária elevada",
+              "XzJg1Nj_Y": "Impacto direto dos tributos sobre a competitividade e a geração de caixa."
+            },
+            {
+              "wGgxl6W2z": "Benefícios não aproveitados",
+              "XzJg1Nj_Y": "Fator R, créditos fiscais e incentivos setoriais deixados de lado."
+            },
+            {
+              "wGgxl6W2z": "Falta de projeção anual",
+              "XzJg1Nj_Y": "Ausência de simulações antes da janela anual de opção tributária."
+            }
+          ],
+          "$control__Dlnemarm7": [
+            {
+              "LOAKGgxJ9": "Levantar",
+              "DsA_Dxx1I": "Coletamos histórico e projeções de receita, custos, despesas e folha."
+            },
+            {
+              "LOAKGgxJ9": "Simular",
+              "DsA_Dxx1I": "Comparamos Simples Nacional, Lucro Presumido e Lucro Real em cenários reais."
+            },
+            {
+              "LOAKGgxJ9": "Estruturar",
+              "DsA_Dxx1I": "Definimos o enquadramento mais eficiente com total segurança jurídica."
+            },
+            {
+              "LOAKGgxJ9": "Acompanhar",
+              "DsA_Dxx1I": "Revisamos periodicamente as premissas conforme a empresa cresce."
+            }
+          ],
+          "$control__TK7Vj537l": [
+            {
+              "o9DMBfj8d": "Diagnóstico tributário detalhado da operação"
+            },
+            {
+              "o9DMBfj8d": "Comparativo financeiro entre regimes tributários"
+            },
+            {
+              "o9DMBfj8d": "Mapeamento de créditos e benefícios legais"
+            },
+            {
+              "o9DMBfj8d": "Plano prático de transição ou adequação anual"
+            },
+            {
+              "o9DMBfj8d": "Revisão periódica de eficiência tributária"
+            }
+          ],
+          "$control__AUEKwLhzr": [
+            {
+              "ur67Dmlsb": "3 regimes",
+              "wG55JPbiU": "Comparados com dados reais do seu negócio"
+            },
+            {
+              "ur67Dmlsb": "100%",
+              "wG55JPbiU": "Conformidade legal e segurança fiscal"
+            },
+            {
+              "ur67Dmlsb": "+Caixa",
+              "wG55JPbiU": "Eficiência tributária revertida para o negócio"
+            }
+          ],
+          "$control__Ifew8IHW5": "data:framer/asset-reference,HaxmbpWBggl1DwHIHnroOCmUl8.jpg?originalFilename=photo-1665779736808-047a6bbf43a0%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+          "$control__gnaS72rmV": "qYXdXxqtW",
+          "$control__xqo8r1tf_": 5,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "$control__k9SvcIcon": "data:framer/asset-reference,service-icon-05.jpg"
+        },
+        {
+          "id": "h4rRLeql3",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__uw0Hr7yEY": "BPO Financeiro",
+          "$control__tn0G8IiBw": "operational-excellence",
+          "$control__Sfgu2RED6": "06",
+          "$control__YYWejARfS": "Gestão organizada de contas a pagar, faturamento, conciliação e fluxo de caixa para liberar o seu tempo.",
+          "$control__ViNFmH5an": "Sua rotina financeira em dia para você focar no crescimento.",
+          "$control__jxNKVZ8kG": "Assumimos a operação financeira diária da sua empresa com processos padronizados, conciliação bancária constante e relatórios claros de fluxo de caixa.",
+          "$control__zpkinJ41d": "Quando os próprios sócios acumulam o operacional financeiro, contas, conciliações e cobranças consomem horas preciosas e a visão real do caixa acaba ficando em segundo plano.",
+          "$control__dHdKT2aSP": [
+            {
+              "wGgxl6W2z": "Tempo tomado pelo operacional",
+              "XzJg1Nj_Y": "Sócios presos a agendamentos bancários, boletos e conferência de extratos."
+            },
+            {
+              "wGgxl6W2z": "Falta de clareza do caixa",
+              "XzJg1Nj_Y": "Dificuldade para prever entradas, saídas e necessidade de capital de giro."
+            },
+            {
+              "wGgxl6W2z": "Desconexão com a contabilidade",
+              "XzJg1Nj_Y": "Documentos financeiros desencontrados que atrasam o fechamento contábil."
+            },
+            {
+              "wGgxl6W2z": "Inadimplência sem controle",
+              "XzJg1Nj_Y": "Contas a receber e faturamento sem acompanhamento sistemático."
+            }
+          ],
+          "$control__Dlnemarm7": [
+            {
+              "LOAKGgxJ9": "Mapear",
+              "DsA_Dxx1I": "Organizamos categorias financeiras, bancos, centros de custo e fluxos de aprovação."
+            },
+            {
+              "LOAKGgxJ9": "Operar",
+              "DsA_Dxx1I": "Executamos contas a pagar, contas a receber, emissão de notas e boletos."
+            },
+            {
+              "LOAKGgxJ9": "Conciliar",
+              "DsA_Dxx1I": "Mantemos a conciliação bancária diária integrada diretamente à contabilidade."
+            },
+            {
+              "LOAKGgxJ9": "Reportar",
+              "DsA_Dxx1I": "Entregamos visão clara de fluxo de caixa e resultados financeiros."
+            }
+          ],
+          "$control__TK7Vj537l": [
+            {
+              "o9DMBfj8d": "Gestão diária de contas a pagar e agendamento bancário"
+            },
+            {
+              "o9DMBfj8d": "Controle de contas a receber e emissão de faturamento"
+            },
+            {
+              "o9DMBfj8d": "Conciliação bancária diária e documentação organizada"
+            },
+            {
+              "o9DMBfj8d": "Fluxo de caixa projetado e realizado"
+            },
+            {
+              "o9DMBfj8d": "Integração direta entre financeiro e contabilidade"
+            }
+          ],
+          "$control__AUEKwLhzr": [
+            {
+              "ur67Dmlsb": "Diária",
+              "wG55JPbiU": "Conciliação bancária e controle de caixa"
+            },
+            {
+              "ur67Dmlsb": "+Tempo",
+              "wG55JPbiU": "Liberado para a gestão e o comercial"
+            },
+            {
+              "ur67Dmlsb": "100%",
+              "wG55JPbiU": "Integração entre financeiro e contábil"
+            }
+          ],
+          "$control__Ifew8IHW5": "data:framer/asset-reference,qdSsxXMx6yLorYokdSVVaE6ZJCY.jpg?originalFilename=photo-1552821773-37cbce3a7965%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+          "$control__gnaS72rmV": "ZoJWQswvk",
+          "$control__xqo8r1tf_": 6,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "$control__k9SvcIcon": "data:framer/asset-reference,service-icon-06.jpg"
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "c8E3u0Rit",
+      "type": "CollectionNode",
+      "name": "Insights",
+      "$detailPageId": "zEIFm2hI2",
+      "$itemCount": 9,
+      "variables": [
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Title",
+          "id": "wfyPydFhw"
+        },
+        {
+          "associatedStringVariable": "wfyPydFhw",
+          "initialValue": "",
+          "type": "slug",
+          "name": "Slug",
+          "id": "YlfIOix7R"
+        },
+        {
+          "initialValue": "aNXR9zrDI",
+          "cases": [
+            {
+              "name": "Estratégia",
+              "id": "aNXR9zrDI"
+            },
+            {
+              "name": "Crescimento",
+              "id": "jFSgvHY6D"
+            },
+            {
+              "name": "Liderança",
+              "id": "uc1Vn96SM"
+            },
+            {
+              "name": "Mercados",
+              "id": "Ag19sZkyn"
+            },
+            {
+              "name": "Transformação",
+              "id": "ZxFVAnk6k"
+            }
+          ],
+          "type": "enum",
+          "name": "Category",
+          "id": "It_Rc1K2T"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Excerpt",
+          "id": "bMUX7rQQq"
+        },
+        {
+          "required": true,
+          "type": "image",
+          "name": "Cover",
+          "id": "jCvDzdJUd"
+        },
+        {
+          "required": true,
+          "type": "date",
+          "name": "Date",
+          "id": "j9X9E3hrI"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Read Time",
+          "id": "P4mpuxp6U"
+        },
+        {
+          "required": true,
+          "type": "collectionreference",
+          "name": "Author",
+          "id": "UYn9_G9Cj",
+          "collection": "SJuRaGBDM"
+        },
+        {
+          "required": true,
+          "type": "richtext",
+          "name": "Content",
+          "id": "BFe_ab07n",
+          "initialValue": "<p dir=\"auto\"><br class=\"trailing-break\"></p>"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Takeaway 1",
+          "id": "lAfAIjVRG"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Takeaway 2",
+          "id": "LgQ_BkS1a"
+        },
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Takeaway 3",
+          "id": "LfOg2QnMM"
+        },
+        {
+          "initialValue": false,
+          "type": "boolean",
+          "name": "Featured",
+          "id": "za4CTV0fQ"
+        },
+        {
+          "id": "ZaNqUA6BP",
+          "name": "Lead Article",
+          "type": "boolean",
+          "initialValue": false
+        }
+      ],
+      "children": [
+        {
+          "id": "qIFJJZVH1",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__wfyPydFhw": "Por Que a Clareza Estratégica Importa Mais do Que Nunca",
+          "$control__YlfIOix7R": "why-strategic-clarity-matters-more-than-ever",
+          "$control__It_Rc1K2T": "aNXR9zrDI",
+          "$control__bMUX7rQQq": "Quando tudo parece urgente, a clareza se torna o recurso mais escasso de uma equipe de liderança.",
+          "$control__jCvDzdJUd": "data:framer/asset-reference,2WjW3IDIODrpYDdgRuGIdar6IPQ.jpg?originalFilename=photo-1598520106830-8c45c2035460%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1200&height=900",
+          "$control__j9X9E3hrI": "2026-09-22T00:00:00.000Z",
+          "$control__P4mpuxp6U": "6 min de leitura",
+          "$control__UYn9_G9Cj": "U5SS_L_GR",
+          "$control__BFe_ab07n": [
+            {
+              "id": "v:qIFJJZVH1/BFe_ab07n:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:qIFJJZVH1/BFe_ab07n:0:0",
+                  "type": "TextRun",
+                  "text": "Os mercados mudam rapidamente, as prioridades se alteram e a maioria das organizações reage adicionando ainda mais itens ao plano. As empresas que saem na frente costumam fazer o oposto: decidem o que realmente importa e dizem não ao resto.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:qIFJJZVH1/BFe_ab07n:1",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:qIFJJZVH1/BFe_ab07n:1:0",
+                  "type": "TextRun",
+                  "text": "Clareza é uma escolha, não um documento",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:qIFJJZVH1/BFe_ab07n:2",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:qIFJJZVH1/BFe_ab07n:2:0",
+                  "type": "TextRun",
+                  "text": "Uma estratégia é clara quando pessoas em toda a empresa conseguem explicá-la com as mesmas palavras e usá-la para tomar decisões sem precisar pedir permissão.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:qIFJJZVH1/BFe_ab07n:3",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:qIFJJZVH1/BFe_ab07n:3:0",
+                  "type": "TextRun",
+                  "text": "O custo da ambiguidade",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:qIFJJZVH1/BFe_ab07n:4",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:qIFJJZVH1/BFe_ab07n:4:0",
+                  "type": "TextRun",
+                  "text": "Prioridades pouco claras aparecem na forma de decisões lentas, trabalho duplicado e iniciativas que disputam silenciosamente os mesmos recursos.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:qIFJJZVH1/BFe_ab07n:5",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:qIFJJZVH1/BFe_ab07n:5:0",
+                  "type": "TextRun",
+                  "text": "Por onde começar",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:qIFJJZVH1/BFe_ab07n:6",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:qIFJJZVH1/BFe_ab07n:6:0",
+                  "type": "TextRun",
+                  "text": "Escreva as três escolhas que definem o seu rumo. Se a equipe de liderança não chegar a um consenso sobre elas, esse é o primeiro trabalho a ser feito.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            }
+          ],
+          "$control__lAfAIjVRG": "A clareza vem de escolhas bem-feitas, não de planos mais extensos.",
+          "$control__LgQ_BkS1a": "A ambiguidade tem um custo mensurável em velocidade e foco.",
+          "$control__LfOg2QnMM": "Teste sua estratégia pedindo a cinco pessoas da empresa que a expliquem.",
+          "$control__za4CTV0fQ": true,
+          "$control__ZaNqUA6BP": true,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "aLO2K_sRy",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__wfyPydFhw": "5 Perguntas que Toda Empresa em Crescimento Deveria Fazer",
+          "$control__YlfIOix7R": "5-questions-every-growing-business-should-ask",
+          "$control__It_Rc1K2T": "jFSgvHY6D",
+          "$control__bMUX7rQQq": "O crescimento cria novos desafios. Estas cinco perguntas ajudam líderes a enxergá-los antes que saiam caro.",
+          "$control__jCvDzdJUd": "data:framer/asset-reference,aWGRUARjhXDnXFuZJwGeCJQvU.jpg?originalFilename=photo-1533090161767-e6ffed986c88%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1200&height=801",
+          "$control__j9X9E3hrI": "2026-09-08T00:00:00.000Z",
+          "$control__P4mpuxp6U": "5 min de leitura",
+          "$control__UYn9_G9Cj": "TEu32Gpe1",
+          "$control__BFe_ab07n": [
+            {
+              "id": "v:aLO2K_sRy/BFe_ab07n:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:aLO2K_sRy/BFe_ab07n:0:0",
+                  "type": "TextRun",
+                  "text": "O crescimento raramente é limitado pela falta de ambição. Na maioria das vezes, é limitado pelas perguntas que a empresa ainda não fez a si mesma.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:aLO2K_sRy/BFe_ab07n:1",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:aLO2K_sRy/BFe_ab07n:1:0",
+                  "type": "TextRun",
+                  "text": "De onde vem realmente o nosso lucro?",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:aLO2K_sRy/BFe_ab07n:2",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:aLO2K_sRy/BFe_ab07n:2:0",
+                  "type": "TextRun",
+                  "text": "A receita esconde muita coisa. Entender quais clientes e produtos realmente geram valor é a base de toda boa decisão de crescimento.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:aLO2K_sRy/BFe_ab07n:3",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:aLO2K_sRy/BFe_ab07n:3:0",
+                  "type": "TextRun",
+                  "text": "O que deveríamos parar de fazer?",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:aLO2K_sRy/BFe_ab07n:4",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:aLO2K_sRy/BFe_ab07n:4:0",
+                  "type": "TextRun",
+                  "text": "Toda nova prioridade exige capacidade. Se nada para, nada novo realmente começa.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:aLO2K_sRy/BFe_ab07n:5",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:aLO2K_sRy/BFe_ab07n:5:0",
+                  "type": "TextRun",
+                  "text": "Estamos estruturados para o próximo estágio?",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:aLO2K_sRy/BFe_ab07n:6",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:aLO2K_sRy/BFe_ab07n:6:0",
+                  "type": "TextRun",
+                  "text": "A estrutura que trouxe sua empresa até aqui nem sempre é a que a levará ao próximo nível. Revise-a antes que ela sobrecarregue.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            }
+          ],
+          "$control__lAfAIjVRG": "Saiba de onde vem o lucro antes de buscar mais receita.",
+          "$control__LgQ_BkS1a": "Encerrar iniciativas é tão estratégico quanto iniciá-las.",
+          "$control__LfOg2QnMM": "Revise o modelo operacional a cada novo estágio de crescimento.",
+          "$control__za4CTV0fQ": true,
+          "$control__ZaNqUA6BP": false,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "d9pDtkykl",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__wfyPydFhw": "Da Estratégia à Execução: Como Fechar Essa Lacuna",
+          "$control__YlfIOix7R": "from-strategy-to-execution-closing-the-gap",
+          "$control__It_Rc1K2T": "aNXR9zrDI",
+          "$control__bMUX7rQQq": "A maioria das estratégias não falha na sala do conselho. Ela falha no espaço entre o plano e a manhã de segunda-feira.",
+          "$control__jCvDzdJUd": "data:framer/asset-reference,I4ukbZKRkuGwKyu7jFzMF2mHZTI.jpg?originalFilename=photo-1532622785990-d2c36a76f5a6%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1200&height=800",
+          "$control__j9X9E3hrI": "2026-08-26T00:00:00.000Z",
+          "$control__P4mpuxp6U": "7 min de leitura",
+          "$control__UYn9_G9Cj": "yZ1IHFXzM",
+          "$control__BFe_ab07n": [
+            {
+              "id": "v:d9pDtkykl/BFe_ab07n:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:d9pDtkykl/BFe_ab07n:0:0",
+                  "type": "TextRun",
+                  "text": "A distância entre estratégia e execução não é um problema de motivação. É um problema de tradução.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:d9pDtkykl/BFe_ab07n:1",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:d9pDtkykl/BFe_ab07n:1:0",
+                  "type": "TextRun",
+                  "text": "Traduza escolhas em responsáveis",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:d9pDtkykl/BFe_ab07n:2",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:d9pDtkykl/BFe_ab07n:2:0",
+                  "type": "TextRun",
+                  "text": "Cada prioridade estratégica precisa de um único responsável direto, um orçamento definido e um primeiro marco em até noventa dias.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:d9pDtkykl/BFe_ab07n:3",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:d9pDtkykl/BFe_ab07n:3:0",
+                  "type": "TextRun",
+                  "text": "Construa um ritmo de gestão",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:d9pDtkykl/BFe_ab07n:4",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:d9pDtkykl/BFe_ab07n:4:0",
+                  "type": "TextRun",
+                  "text": "Uma revisão mensal objetiva das prioridades faz mais pela execução do que qualquer painel de indicadores.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:d9pDtkykl/BFe_ab07n:5",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:d9pDtkykl/BFe_ab07n:5:0",
+                  "type": "TextRun",
+                  "text": "Torne os trade-offs visíveis",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:d9pDtkykl/BFe_ab07n:6",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:d9pDtkykl/BFe_ab07n:6:0",
+                  "type": "TextRun",
+                  "text": "Quando os recursos são limitados, os líderes precisam decidir abertamente o que avança e o que aguarda.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            }
+          ],
+          "$control__lAfAIjVRG": "Atribua um único responsável para cada prioridade.",
+          "$control__LgQ_BkS1a": "Um ritmo consistente de acompanhamento supera um plano perfeito.",
+          "$control__LfOg2QnMM": "Torne os trade-offs explícitos desde cedo.",
+          "$control__za4CTV0fQ": true,
+          "$control__ZaNqUA6BP": false,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "pbdG72QQq",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__wfyPydFhw": "Como Líderes Podem Navegar em Tempos de Incerteza",
+          "$control__YlfIOix7R": "how-leaders-can-navigate-uncertainty",
+          "$control__It_Rc1K2T": "uc1Vn96SM",
+          "$control__bMUX7rQQq": "A incerteza não é um motivo para esperar. É um motivo para decidir de forma diferente.",
+          "$control__jCvDzdJUd": "data:framer/asset-reference,6lSwczk7QTN2xaLhCD8mE3pdloM.jpg?originalFilename=photo-1580465446156-0a5b3eee11ae%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1200&height=802",
+          "$control__j9X9E3hrI": "2026-08-12T00:00:00.000Z",
+          "$control__P4mpuxp6U": "6 min de leitura",
+          "$control__UYn9_G9Cj": "HneqLyDdB",
+          "$control__BFe_ab07n": [
+            {
+              "id": "v:pbdG72QQq/BFe_ab07n:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:pbdG72QQq/BFe_ab07n:0:0",
+                  "type": "TextRun",
+                  "text": "Nenhum líder dispõe de informações completas. A habilidade está em saber quais decisões são reversíveis e quais não são.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:pbdG72QQq/BFe_ab07n:1",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:pbdG72QQq/BFe_ab07n:1:0",
+                  "type": "TextRun",
+                  "text": "Separe o reversível do irreversível",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:pbdG72QQq/BFe_ab07n:2",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:pbdG72QQq/BFe_ab07n:2:0",
+                  "type": "TextRun",
+                  "text": "Seja ágil no que pode ser desfeito. Desacelere e reúna evidências no que não tem volta.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:pbdG72QQq/BFe_ab07n:3",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:pbdG72QQq/BFe_ab07n:3:0",
+                  "type": "TextRun",
+                  "text": "Planeje por cenários",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:pbdG72QQq/BFe_ab07n:4",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:pbdG72QQq/BFe_ab07n:4:0",
+                  "type": "TextRun",
+                  "text": "Três futuros plausíveis preparam melhor uma equipe do que uma única previsão otimista.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:pbdG72QQq/BFe_ab07n:5",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:pbdG72QQq/BFe_ab07n:5:0",
+                  "type": "TextRun",
+                  "text": "Comunique o que você sabe",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:pbdG72QQq/BFe_ab07n:6",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:pbdG72QQq/BFe_ab07n:6:0",
+                  "type": "TextRun",
+                  "text": "As pessoas sabem lidar com a incerteza. O que elas têm dificuldade em enfrentar é o silêncio.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            }
+          ],
+          "$control__lAfAIjVRG": "Classifique as decisões pelo seu grau de reversibilidade.",
+          "$control__LgQ_BkS1a": "Trabalhe com cenários, não com previsões únicas.",
+          "$control__LfOg2QnMM": "Comunique cedo, mesmo sem ter todas as respostas.",
+          "$control__za4CTV0fQ": true,
+          "$control__ZaNqUA6BP": false,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "WL96uEY17",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__wfyPydFhw": "As Novas Regras do Crescimento Sustentável",
+          "$control__YlfIOix7R": "the-new-rules-of-sustainable-growth",
+          "$control__It_Rc1K2T": "jFSgvHY6D",
+          "$control__bMUX7rQQq": "O crescimento a qualquer custo ficou para trás. As empresas que vencem hoje crescem com disciplina.",
+          "$control__jCvDzdJUd": "data:framer/asset-reference,Ead69xQi8iBCPa10WBf9NJkjFms.jpg?originalFilename=photo-1604352704611-cce8fe2a4e0d%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1200&height=801",
+          "$control__j9X9E3hrI": "2026-07-30T00:00:00.000Z",
+          "$control__P4mpuxp6U": "8 min de leitura",
+          "$control__UYn9_G9Cj": "TEu32Gpe1",
+          "$control__BFe_ab07n": [
+            {
+              "id": "v:WL96uEY17/BFe_ab07n:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:WL96uEY17/BFe_ab07n:0:0",
+                  "type": "TextRun",
+                  "text": "Durante uma década, o crescimento foi recompensado quase independentemente de como era alcançado. Essa era chegou ao fim.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:WL96uEY17/BFe_ab07n:1",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:WL96uEY17/BFe_ab07n:1:0",
+                  "type": "TextRun",
+                  "text": "Eficiência faz parte do crescimento",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:WL96uEY17/BFe_ab07n:2",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:WL96uEY17/BFe_ab07n:2:0",
+                  "type": "TextRun",
+                  "text": "Os melhores planos de crescimento agora começam pela economia unitária, não apenas pela participação de mercado.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:WL96uEY17/BFe_ab07n:3",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:WL96uEY17/BFe_ab07n:3:0",
+                  "type": "TextRun",
+                  "text": "Retenção antes da aquisição",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:WL96uEY17/BFe_ab07n:4",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:WL96uEY17/BFe_ab07n:4:0",
+                  "type": "TextRun",
+                  "text": "Manter e expandir os clientes atuais costuma ser a fonte de crescimento mais eficiente disponível.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:WL96uEY17/BFe_ab07n:5",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:WL96uEY17/BFe_ab07n:5:0",
+                  "type": "TextRun",
+                  "text": "Menos apostas, porém melhores",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:WL96uEY17/BFe_ab07n:6",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:WL96uEY17/BFe_ab07n:6:0",
+                  "type": "TextRun",
+                  "text": "O investimento concentrado em poucas oportunidades comprovadas supera um portfólio pulverizado de experimentos.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            }
+          ],
+          "$control__lAfAIjVRG": "Comece o planejamento de crescimento pela economia unitária.",
+          "$control__LgQ_BkS1a": "A retenção é a alavanca de crescimento mais confiável.",
+          "$control__LfOg2QnMM": "Concentre investimentos em poucas apostas comprovadas.",
+          "$control__za4CTV0fQ": false,
+          "$control__ZaNqUA6BP": false,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "uZsovosrU",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__wfyPydFhw": "Por Que a Estratégia Falha Sem Execução",
+          "$control__YlfIOix7R": "why-strategy-fails-without-execution",
+          "$control__It_Rc1K2T": "aNXR9zrDI",
+          "$control__bMUX7rQQq": "Uma estratégia que ninguém coloca em prática é apenas uma opinião. Veja como torná-la realidade.",
+          "$control__jCvDzdJUd": "data:framer/asset-reference,xRs7prMhcsZqP5PqPTCUtSDGyg.jpg?originalFilename=photo-1532619675605-1ede6c2ed2b0%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1200&height=800",
+          "$control__j9X9E3hrI": "2026-07-15T00:00:00.000Z",
+          "$control__P4mpuxp6U": "5 min de leitura",
+          "$control__UYn9_G9Cj": "U5SS_L_GR",
+          "$control__BFe_ab07n": [
+            {
+              "id": "v:uZsovosrU/BFe_ab07n:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:uZsovosrU/BFe_ab07n:0:0",
+                  "type": "TextRun",
+                  "text": "Equipes de liderança dedicam meses à formulação da estratégia e poucos dias a como ela será entregue. Essa proporção deveria ser muito mais equilibrada.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:uZsovosrU/BFe_ab07n:1",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:uZsovosrU/BFe_ab07n:1:0",
+                  "type": "TextRun",
+                  "text": "Planos exigem capacidade real",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:uZsovosrU/BFe_ab07n:2",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:uZsovosrU/BFe_ab07n:2:0",
+                  "type": "TextRun",
+                  "text": "Se as pessoas responsáveis já estão no limite, a estratégia sempre perderá espaço para a rotina operacional.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:uZsovosrU/BFe_ab07n:3",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:uZsovosrU/BFe_ab07n:3:0",
+                  "type": "TextRun",
+                  "text": "Meça progresso, não atividade",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:uZsovosrU/BFe_ab07n:4",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:uZsovosrU/BFe_ab07n:4:0",
+                  "type": "TextRun",
+                  "text": "Acompanhe resultados que mostrem que a estratégia está funcionando, e não a quantidade de projetos lançados.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:uZsovosrU/BFe_ab07n:5",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:uZsovosrU/BFe_ab07n:5:0",
+                  "type": "TextRun",
+                  "text": "Mantenha a liderança próxima",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:uZsovosrU/BFe_ab07n:6",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:uZsovosrU/BFe_ab07n:6:0",
+                  "type": "TextRun",
+                  "text": "A atenção da liderança sênior é o sinal mais claro do que realmente importa.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            }
+          ],
+          "$control__lAfAIjVRG": "Libere capacidade antes de lançar novas prioridades.",
+          "$control__LgQ_BkS1a": "Meça resultados concretos em vez de volume de atividades.",
+          "$control__LfOg2QnMM": "A atenção contínua da liderança impulsiona a entrega.",
+          "$control__za4CTV0fQ": false,
+          "$control__ZaNqUA6BP": false,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "jHEknEDSr",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__wfyPydFhw": "Construindo Empresas Resilientes",
+          "$control__YlfIOix7R": "building-resilient-businesses",
+          "$control__It_Rc1K2T": "ZxFVAnk6k",
+          "$control__bMUX7rQQq": "Resiliência não é prever choques. É construir uma empresa capaz de absorvê-los.",
+          "$control__jCvDzdJUd": "data:framer/asset-reference,UZ40luH5i0uApuuCJNypq6zqKH8.jpg?originalFilename=photo-1611639929892-96899fa08fcb%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1200&height=675",
+          "$control__j9X9E3hrI": "2026-06-24T00:00:00.000Z",
+          "$control__P4mpuxp6U": "7 min de leitura",
+          "$control__UYn9_G9Cj": "jwJUQ54pC",
+          "$control__BFe_ab07n": [
+            {
+              "id": "v:jHEknEDSr/BFe_ab07n:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:jHEknEDSr/BFe_ab07n:0:0",
+                  "type": "TextRun",
+                  "text": "Toda empresa enfrentará disrupções. A diferença está na velocidade com que consegue reagir.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:jHEknEDSr/BFe_ab07n:1",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:jHEknEDSr/BFe_ab07n:1:0",
+                  "type": "TextRun",
+                  "text": "Projete para a flexibilidade",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:jHEknEDSr/BFe_ab07n:2",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:jHEknEDSr/BFe_ab07n:2:0",
+                  "type": "TextRun",
+                  "text": "Processos modulares e alçadas de decisão claras permitem que as equipes se adaptem sem depender de aprovações centrais demoradas.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:jHEknEDSr/BFe_ab07n:3",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:jHEknEDSr/BFe_ab07n:3:0",
+                  "type": "TextRun",
+                  "text": "Conheça seus pontos vitais",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:jHEknEDSr/BFe_ab07n:4",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:jHEknEDSr/BFe_ab07n:4:0",
+                  "type": "TextRun",
+                  "text": "Identifique o conjunto essencial de capacidades, fornecedores e clientes sem os quais o negócio não pode operar.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:jHEknEDSr/BFe_ab07n:5",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:jHEknEDSr/BFe_ab07n:5:0",
+                  "type": "TextRun",
+                  "text": "Treine a capacidade de resposta",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:jHEknEDSr/BFe_ab07n:6",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:jHEknEDSr/BFe_ab07n:6:0",
+                  "type": "TextRun",
+                  "text": "Organizações que simulam cenários difíceis reagem muito mais rápido quando eles acontecem.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            }
+          ],
+          "$control__lAfAIjVRG": "Incorpore flexibilidade aos processos e às alçadas de decisão.",
+          "$control__LgQ_BkS1a": "Proteja as dependências críticas do negócio.",
+          "$control__LfOg2QnMM": "Simule respostas antes de precisar delas.",
+          "$control__za4CTV0fQ": false,
+          "$control__ZaNqUA6BP": false,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "Z__QDs8NV",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__wfyPydFhw": "Tomando Decisões Melhores com Menos Informação",
+          "$control__YlfIOix7R": "making-better-decisions-with-less-information",
+          "$control__It_Rc1K2T": "uc1Vn96SM",
+          "$control__bMUX7rQQq": "Esperar pela certeza absoluta já é uma decisão — e quase sempre a mais cara.",
+          "$control__jCvDzdJUd": "data:framer/asset-reference,OLlhxTLEklAvJOSiXK1IeHp4gZU.jpg?originalFilename=photo-1449247709967-d4461a6a6103%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1200&height=800",
+          "$control__j9X9E3hrI": "2026-06-10T00:00:00.000Z",
+          "$control__P4mpuxp6U": "6 min de leitura",
+          "$control__UYn9_G9Cj": "yZ1IHFXzM",
+          "$control__BFe_ab07n": [
+            {
+              "id": "v:Z__QDs8NV/BFe_ab07n:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:Z__QDs8NV/BFe_ab07n:0:0",
+                  "type": "TextRun",
+                  "text": "Boas decisões raramente vêm de ter todos os fatos em mãos. Elas vêm de saber quais fatos realmente importam.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Z__QDs8NV/BFe_ab07n:1",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:Z__QDs8NV/BFe_ab07n:1:0",
+                  "type": "TextRun",
+                  "text": "Defina a decisão primeiro",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Z__QDs8NV/BFe_ab07n:2",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:Z__QDs8NV/BFe_ab07n:2:0",
+                  "type": "TextRun",
+                  "text": "Explicite a escolha, as alternativas e os critérios antes de coletar dados. Isso reduz a análise pela metade.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Z__QDs8NV/BFe_ab07n:3",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:Z__QDs8NV/BFe_ab07n:3:0",
+                  "type": "TextRun",
+                  "text": "Estabeleça um critério suficiente",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Z__QDs8NV/BFe_ab07n:4",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:Z__QDs8NV/BFe_ab07n:4:0",
+                  "type": "TextRun",
+                  "text": "Defina com antecedência quanta evidência é suficiente para agir.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Z__QDs8NV/BFe_ab07n:5",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:Z__QDs8NV/BFe_ab07n:5:0",
+                  "type": "TextRun",
+                  "text": "Revise e aprenda",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Z__QDs8NV/BFe_ab07n:6",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:Z__QDs8NV/BFe_ab07n:6:0",
+                  "type": "TextRun",
+                  "text": "Uma revisão rápida das decisões tomadas desenvolve o discernimento mais rápido do que qualquer metodologia.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            }
+          ],
+          "$control__lAfAIjVRG": "Estruture a decisão antes de sair coletando dados.",
+          "$control__LgQ_BkS1a": "Combine previamente quanta evidência basta para agir.",
+          "$control__LfOg2QnMM": "Revise decisões passadas para aprimorar o julgamento.",
+          "$control__za4CTV0fQ": false,
+          "$control__ZaNqUA6BP": false,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "Kyx3dgFWs",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__wfyPydFhw": "O Futuro da Transformação de Negócios",
+          "$control__YlfIOix7R": "the-future-of-business-transformation",
+          "$control__It_Rc1K2T": "Ag19sZkyn",
+          "$control__bMUX7rQQq": "A transformação deixou de ser um programa com data para terminar. Hoje, é a forma como empresas bem geridas operam.",
+          "$control__jCvDzdJUd": "data:framer/asset-reference,OGENP7qLNduVh9BVJPZmZlhEk.jpg?originalFilename=photo-1784203898907-cd0c0f2c99ae%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1200&height=800",
+          "$control__j9X9E3hrI": "2026-05-28T00:00:00.000Z",
+          "$control__P4mpuxp6U": "8 min de leitura",
+          "$control__UYn9_G9Cj": "jwJUQ54pC",
+          "$control__BFe_ab07n": [
+            {
+              "id": "v:Kyx3dgFWs/BFe_ab07n:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:Kyx3dgFWs/BFe_ab07n:0:0",
+                  "type": "TextRun",
+                  "text": "A ideia de uma grande transformação a cada década está ficando para trás. Os mercados agora exigem mudança contínua.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Kyx3dgFWs/BFe_ab07n:1",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:Kyx3dgFWs/BFe_ab07n:1:0",
+                  "type": "TextRun",
+                  "text": "De programas pontuais a uma capacidade contínua",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Kyx3dgFWs/BFe_ab07n:2",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:Kyx3dgFWs/BFe_ab07n:2:0",
+                  "type": "TextRun",
+                  "text": "Empresas líderes incorporam a capacidade de adaptação ao seu modelo operacional, em vez de tratá-la como um projeto isolado.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Kyx3dgFWs/BFe_ab07n:3",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:Kyx3dgFWs/BFe_ab07n:3:0",
+                  "type": "TextRun",
+                  "text": "A tecnologia segue o negócio",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Kyx3dgFWs/BFe_ab07n:4",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:Kyx3dgFWs/BFe_ab07n:4:0",
+                  "type": "TextRun",
+                  "text": "Os resultados mais sólidos surgem quando processos e valor para o cliente lideram — e a tecnologia viabiliza.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Kyx3dgFWs/BFe_ab07n:5",
+              "type": "TextBlock",
+              "tag": "h2",
+              "children": [
+                {
+                  "id": "v:Kyx3dgFWs/BFe_ab07n:5:0",
+                  "type": "TextRun",
+                  "text": "São as pessoas que sustentam a mudança",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            },
+            {
+              "id": "v:Kyx3dgFWs/BFe_ab07n:6",
+              "type": "TextBlock",
+              "tag": "p",
+              "children": [
+                {
+                  "id": "v:Kyx3dgFWs/BFe_ab07n:6:0",
+                  "type": "TextRun",
+                  "text": "A adoção real — e não apenas a implantação — é a verdadeira medida de sucesso de uma transformação.",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false
+                }
+              ]
+            }
+          ],
+          "$control__lAfAIjVRG": "Trate a mudança como uma capacidade permanente, não como um projeto.",
+          "$control__LgQ_BkS1a": "Deixe os resultados de negócio guiarem as escolhas tecnológicas.",
+          "$control__LfOg2QnMM": "Meça a adoção real, não apenas a entrada no ar.",
+          "$control__za4CTV0fQ": false,
+          "$control__ZaNqUA6BP": false,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "AwOcZVzVN",
+      "type": "CollectionNode",
+      "name": "FAQs",
+      "$itemCount": 5,
+      "variables": [
+        {
+          "required": true,
+          "initialValue": "",
+          "type": "string",
+          "name": "Question",
+          "id": "aBHjrnxbV"
+        },
+        {
+          "associatedStringVariable": "aBHjrnxbV",
+          "initialValue": "",
+          "type": "slug",
+          "name": "Slug",
+          "id": "wruzBLYdG"
+        },
+        {
+          "required": true,
+          "options": {
+            "displayTextArea": true
+          },
+          "initialValue": "",
+          "type": "string",
+          "name": "Answer",
+          "id": "E1efhfKNm"
+        },
+        {
+          "initialValue": 0,
+          "type": "number",
+          "name": "Order",
+          "id": "LJwXC7pdE"
+        }
+      ],
+      "children": [
+        {
+          "id": "H9D_4eZ7r",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__aBHjrnxbV": "Para quais empresas os serviços são indicados?",
+          "$control__wruzBLYdG": "what-type-of-businesses-do-you-work-with",
+          "$control__E1efhfKNm": "Nossos serviços são indicados para pequenas, médias e grandes empresas que buscam organização contábil, segurança fiscal e visão financeira estratégica para crescer com consistência.",
+          "$control__LJwXC7pdE": 1,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "ZjxREfm26",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__aBHjrnxbV": "Já tenho contador. Como funciona a transição?",
+          "$control__wruzBLYdG": "how-does-a-consulting-engagement-begin",
+          "$control__E1efhfKNm": "Cuidamos de todo o processo de transição junto à sua contabilidade atual, organizando documentos, prazos e obrigações para que a migração ocorra de forma tranquila e sem interrupções na rotina da sua empresa.",
+          "$control__LJwXC7pdE": 2,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "qU5vTR9Af",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__aBHjrnxbV": "Posso contratar apenas um serviço?",
+          "$control__wruzBLYdG": "how-long-does-a-project-typically-take",
+          "$control__E1efhfKNm": "Sim. Você pode contratar um serviço específico de acordo com a necessidade atual da sua empresa ou combinar soluções sob medida conforme o negócio evolui.",
+          "$control__LJwXC7pdE": 3,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "Aqow64AGh",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__aBHjrnxbV": "Como é definido o valor do atendimento?",
+          "$control__wruzBLYdG": "do-you-work-with-international-companies",
+          "$control__E1efhfKNm": "O valor é definido de forma personalizada após entendermos o porte da empresa, o regime tributário, o volume de operações e os serviços desejados, garantindo uma proposta justa e transparente.",
+          "$control__LJwXC7pdE": 4,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        },
+        {
+          "id": "G60YXCyMO",
+          "type": "CollectionItemNode",
+          "name": null,
+          "$control__aBHjrnxbV": "O que preciso para a primeira conversa?",
+          "$control__wruzBLYdG": "can-you-help-with-implementation",
+          "$control__E1efhfKNm": "Apenas compartilhar um panorama geral do momento atual da sua empresa e seus principais desafios. Não é necessário preparar relatórios complexos antes do nosso primeiro bate-papo.",
+          "$control__LJwXC7pdE": 5,
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

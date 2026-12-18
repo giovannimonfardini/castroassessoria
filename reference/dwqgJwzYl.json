@@ -1,0 +1,424 @@
+{
+  "id": "dwqgJwzYl",
+  "type": "ComponentNode",
+  "name": "FAQ Item",
+  "$variants": [
+    {
+      "id": "VxH9O9wYp",
+      "name": "Open"
+    },
+    {
+      "id": "IYJ024dKS",
+      "name": "Closed"
+    }
+  ],
+  "variables": [
+    {
+      "optional": false,
+      "initialValue": "What type of businesses do you work with?",
+      "type": "string",
+      "name": "Question",
+      "id": "lADPQCMul"
+    },
+    {
+      "optional": false,
+      "options": {
+        "displayTextArea": true
+      },
+      "initialValue": "We work with ambitious startups, growing companies, established organizations, and leadership teams navigating important moments of change.",
+      "type": "string",
+      "name": "Answer",
+      "id": "zyz8nzAic"
+    }
+  ],
+  "$control__lADPQCMul": "Para quais empresas os serviços são indicados?",
+  "$control__zyz8nzAic": "Nossos serviços são indicados para pequenas, médias e grandes empresas que buscam organização contábil, segurança fiscal e visão financeira estratégica para crescer com consistência.",
+  "children": [
+    {
+      "id": "VxH9O9wYp",
+      "type": "FrameNode",
+      "name": "Open",
+      "$isPrimary": true,
+      "borderBottom": "1px",
+      "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+      "borderLeft": "0px",
+      "borderRight": "0px",
+      "borderStyle": "solid",
+      "borderTop": "0px",
+      "gap": "14px",
+      "height": "auto",
+      "layout": "stack",
+      "overflow": "clip",
+      "padding": "24px 0px 24px 0px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "640px",
+      "children": [
+        {
+          "id": "T4J8AY7jW",
+          "type": "FrameNode",
+          "name": "Question",
+          "cursor": "pointer",
+          "gap": "24px",
+          "height": "auto",
+          "layout": "stack",
+          "onTap": [
+            {
+              "action": "SET_VARIANT",
+              "controls": {
+                "variant": "cycle"
+              }
+            }
+          ],
+          "padding": "0px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "QDRXpmeMK",
+              "type": "RichTextNode",
+              "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+              "textStylePreset": "FP1ivb9N6",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "h4",
+              "text": {
+                "type": "reference",
+                "id": "lADPQCMul",
+                "providerId": "dwqgJwzYl"
+              },
+              "userSelect": "none",
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "TiQLMBQtl",
+              "type": "FrameNode",
+              "name": "Icon Box",
+              "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+              "gap": "0px",
+              "height": "36px",
+              "layout": "stack",
+              "padding": "0px",
+              "position": "relative",
+              "radius": "7px",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "center",
+              "stackWrapEnabled": false,
+              "width": "36px",
+              "children": [
+                {
+                  "id": "GwAaH8RNb",
+                  "type": "IconNode",
+                  "icon": "Minus",
+                  "paginationVariants": null,
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "set": "omX0gWFPqDwhaiWwf6ab",
+                  "width": "16px",
+                  "$control__ezTt3ayMo": "rgb(255,255,255)",
+                  "$control__lschgej4H": 1.5,
+                  "$control__qxTvv_EBh": 0,
+                  "$rect": {
+                    "x": -8,
+                    "y": -100,
+                    "width": 16,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -18,
+                "y": -18,
+                "width": 36,
+                "height": 36
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "QxzeQa4tS",
+          "type": "FrameNode",
+          "name": "Answer",
+          "gap": "0px",
+          "height": "auto",
+          "layout": "stack",
+          "padding": "0px 60px 4px 0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "PzATGcv6L",
+              "type": "RichTextNode",
+              "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+              "textStylePreset": "g8vrV8_v2",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "zyz8nzAic",
+                "providerId": "dwqgJwzYl"
+              },
+              "userSelect": "none",
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 200
+      }
+    },
+    {
+      "id": "IYJ024dKS",
+      "type": "FrameNode",
+      "name": "Closed",
+      "$isReplica": true,
+      "$originalId": "VxH9O9wYp",
+      "borderBottom": "1px",
+      "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+      "borderLeft": "0px",
+      "borderRight": "0px",
+      "borderStyle": "solid",
+      "borderTop": "0px",
+      "gap": "14px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "800px",
+      "overflow": "clip",
+      "padding": "24px 0px 24px 0px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "640px",
+      "children": [
+        {
+          "id": "IYJ024dKST4J8AY7jW",
+          "type": "FrameNode",
+          "name": "Question",
+          "$originalId": "T4J8AY7jW",
+          "$replicaId": "IYJ024dKS",
+          "cursor": "pointer",
+          "gap": "24px",
+          "height": "auto",
+          "layout": "stack",
+          "onTap": [
+            {
+              "action": "SET_VARIANT",
+              "controls": {
+                "variant": "cycle"
+              }
+            }
+          ],
+          "padding": "0px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "IYJ024dKSQDRXpmeMK",
+              "type": "RichTextNode",
+              "$originalId": "QDRXpmeMK",
+              "$replicaId": "IYJ024dKS",
+              "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+              "textStylePreset": "FP1ivb9N6",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "h4",
+              "text": {
+                "type": "reference",
+                "id": "lADPQCMul",
+                "providerId": "dwqgJwzYl"
+              },
+              "userSelect": "none",
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "IYJ024dKSTiQLMBQtl",
+              "type": "FrameNode",
+              "name": "Icon Box",
+              "$originalId": "TiQLMBQtl",
+              "$replicaId": "IYJ024dKS",
+              "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+              "gap": "0px",
+              "height": "36px",
+              "layout": "stack",
+              "padding": "0px",
+              "position": "relative",
+              "radius": "7px",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "center",
+              "stackWrapEnabled": false,
+              "width": "36px",
+              "children": [
+                {
+                  "id": "IYJ024dKSGwAaH8RNb",
+                  "type": "IconNode",
+                  "icon": "Plus",
+                  "$originalId": "GwAaH8RNb",
+                  "$replicaId": "IYJ024dKS",
+                  "paginationVariants": null,
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "set": "omX0gWFPqDwhaiWwf6ab",
+                  "width": "16px",
+                  "$control__ezTt3ayMo": "rgb(38,38,38)",
+                  "$control__lschgej4H": 1.5,
+                  "$control__qxTvv_EBh": 0,
+                  "$rect": {
+                    "x": -8,
+                    "y": -100,
+                    "width": 16,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -18,
+                "y": -18,
+                "width": 36,
+                "height": 36
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "IYJ024dKSQxzeQa4tS",
+          "type": "FrameNode",
+          "name": "Answer",
+          "$originalId": "QxzeQa4tS",
+          "$replicaId": "IYJ024dKS",
+          "gap": "0px",
+          "height": "auto",
+          "layout": "stack",
+          "padding": "0px 60px 4px 0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "visible": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "IYJ024dKSPzATGcv6L",
+              "type": "RichTextNode",
+              "$originalId": "PzATGcv6L",
+              "$replicaId": "IYJ024dKS",
+              "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+              "textStylePreset": "g8vrV8_v2",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "zyz8nzAic",
+                "providerId": "dwqgJwzYl"
+              },
+              "userSelect": "none",
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 800,
+        "y": 0,
+        "width": 640,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

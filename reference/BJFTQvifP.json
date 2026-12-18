@@ -1,0 +1,770 @@
+{
+  "id": "BJFTQvifP",
+  "type": "ComponentNode",
+  "name": "Service Card",
+  "$variants": [
+    {
+      "id": "yNUILR4qC",
+      "name": "Default"
+    },
+    {
+      "id": "RTAu7rkUR",
+      "name": "Default"
+    }
+  ],
+  "variables": [
+    {
+      "optional": false,
+      "initialValue": "01",
+      "type": "string",
+      "name": "Number",
+      "id": "cU3H4lRjG"
+    },
+    {
+      "optional": false,
+      "initialValue": "Business Strategy",
+      "type": "string",
+      "name": "Title",
+      "id": "nDQDB4leo"
+    },
+    {
+      "optional": false,
+      "options": {
+        "displayTextArea": true
+      },
+      "initialValue": "Build a clear strategic direction aligned with your ambitions, market, and competitive landscape.",
+      "type": "string",
+      "name": "Summary",
+      "id": "dXOfZcf_Z"
+    },
+    {
+      "type": "link",
+      "name": "Link",
+      "id": "J5xlx3PIx"
+    },
+    {
+      "id": "svcIconImg",
+      "name": "Icon",
+      "type": "image"
+    }
+  ],
+  "$control__cU3H4lRjG": "01",
+  "$control__nDQDB4leo": "Contabilidade Consultiva",
+  "$control__dXOfZcf_Z": "Relatórios Contábeis traduzidos em informações essenciais para a tomada de decisão de forma mais clara e com visão de futuro.",
+  "children": [
+    {
+      "id": "yNUILR4qC",
+      "type": "FrameNode",
+      "name": "Default",
+      "$isPrimary": true,
+      "cursor": "pointer",
+      "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+      "height": "440px",
+      "layout": "stack",
+      "link": {
+        "href": {
+          "type": "reference",
+          "id": "J5xlx3PIx",
+          "providerId": "BJFTQvifP"
+        }
+      },
+      "overflow": "clip",
+      "padding": "28px",
+      "radius": "22px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "space-between",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "400px",
+      "children": [
+        {
+          "id": "tdRPGjxmp",
+          "type": "RichTextNode",
+          "name": "Texture",
+          "fontName": "LED Dot",
+          "fontSize": "11px",
+          "fontStyle": "normal",
+          "fontWeight": 400,
+          "letterSpacing": "0.25em",
+          "lineHeight": "1.7em",
+          "textColor": "rgba(255, 255, 255, 0.1)",
+          "height": "auto",
+          "masks": [
+            {
+              "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 62%)",
+              "maskComposite": "add",
+              "maskMode": "luminance",
+              "maskResize": "cover",
+              "maskRepeat": "no-repeat",
+              "maskPosition": "center"
+            }
+          ],
+          "pointerEvents": "none",
+          "position": "absolute",
+          "tag": "p",
+          "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 ",
+          "userSelect": "none",
+          "width": "100%",
+          "children": [
+            {
+              "id": "v:tdRPGjxmp:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "fontName": "LED Dot",
+              "fontSize": "11px",
+              "fontStyle": "normal",
+              "fontWeight": 400,
+              "letterSpacing": "0.25em",
+              "lineHeight": "1.7em",
+              "textColor": "rgba(255, 255, 255, 0.1)",
+              "children": [
+                {
+                  "id": "v:tdRPGjxmp:0:0",
+                  "type": "TextRun",
+                  "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 ",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "fontName": "LED Dot",
+                  "fontSize": "11px",
+                  "fontStyle": "normal",
+                  "fontWeight": 400,
+                  "letterSpacing": "0.25em",
+                  "textColor": "rgba(255, 255, 255, 0.1)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 400,
+            "height": 200
+          }
+        },
+        {
+          "id": "IYsyYVHZU",
+          "type": "FrameNode",
+          "height": "auto",
+          "layout": "stack",
+          "name": null,
+          "padding": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "horizontal",
+          "stackDistribution": "space-between",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "XKqAsOaAi",
+              "type": "RichTextNode",
+              "fontName": "LED Dot",
+              "fontSize": "22px",
+              "fontStyle": "normal",
+              "fontWeight": 400,
+              "letterSpacing": "0.05em",
+              "lineHeight": "1em",
+              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "cU3H4lRjG",
+                "providerId": "BJFTQvifP"
+              },
+              "width": "auto",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "kFtfhSoxo",
+              "type": "FrameNode",
+              "name": "Arrow",
+              "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+              "gap": "0px",
+              "height": "40px",
+              "layout": "stack",
+              "padding": "0px",
+              "position": "relative",
+              "radius": "8px",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "center",
+              "stackWrapEnabled": false,
+              "width": "40px",
+              "children": [
+                {
+                  "id": "EeJgpzRAI",
+                  "type": "IconNode",
+                  "icon": "Arrow Up Right",
+                  "paginationVariants": null,
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "set": "omX0gWFPqDwhaiWwf6ab",
+                  "width": "16px",
+                  "$control__ezTt3ayMo": "rgb(38,38,38)",
+                  "$control__lschgej4H": 1.5,
+                  "$control__qxTvv_EBh": 0,
+                  "$rect": {
+                    "x": -8,
+                    "y": -100,
+                    "width": 16,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -20,
+                "y": -20,
+                "width": 40,
+                "height": 40
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "yNUILR4qC_iconWrap",
+          "type": "FrameNode",
+          "name": "Icon Wrap",
+          "height": "auto",
+          "layout": "stack",
+          "padding": "0px",
+          "pointerEvents": "none",
+          "position": "absolute",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "auto",
+          "children": [
+            {
+              "id": "yNUILR4qC_iconImg",
+              "type": "FrameNode",
+              "name": "Service Icon",
+              "width": "184px",
+              "height": "184px",
+              "position": "relative",
+              "fill": {
+                "type": "reference",
+                "id": "svcIconImg",
+                "providerId": "BJFTQvifP"
+              },
+              "masks": [
+                {
+                  "mask": "radial-gradient(circle, rgba(0,0,0,1) 52%, rgba(0,0,0,0) 73%)"
+                }
+              ]
+            }
+          ],
+          "top": "52px",
+          "left": "0px",
+          "right": "0px"
+        },
+        {
+          "id": "yAN_XosdY",
+          "type": "FrameNode",
+          "gap": "12px",
+          "height": "auto",
+          "layout": "stack",
+          "name": null,
+          "padding": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "D5K57riJ9",
+              "type": "RichTextNode",
+              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+              "textStylePreset": "MilSWiIqT",
+              "height": "auto",
+              "name": null,
+              "opacity": 0.9,
+              "position": "relative",
+              "tag": "p",
+              "text": "Serviço",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "v:D5K57riJ9:0",
+                  "type": "TextBlock",
+                  "tag": "p",
+                  "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                  "textStylePreset": "MilSWiIqT",
+                  "children": [
+                    {
+                      "id": "v:D5K57riJ9:0:0",
+                      "type": "TextRun",
+                      "text": "Serviço",
+                      "bold": false,
+                      "italic": false,
+                      "inlineCode": false,
+                      "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                    }
+                  ]
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "PDZCVgrbq",
+              "type": "RichTextNode",
+              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+              "textStylePreset": "VYFYakUGg",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "h3",
+              "text": {
+                "type": "reference",
+                "id": "nDQDB4leo",
+                "providerId": "BJFTQvifP"
+              },
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "JoYvADuf5",
+              "type": "RichTextNode",
+              "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+              "textStylePreset": "g8vrV8_v2",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "dXOfZcf_Z",
+                "providerId": "BJFTQvifP"
+              },
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 400,
+        "height": 440
+      }
+    },
+    {
+      "id": "RTAu7rkUR",
+      "type": "FrameNode",
+      "name": "Default",
+      "gesture": "hover",
+      "$inheritsFrom": "yNUILR4qC",
+      "$isReplica": true,
+      "$originalId": "yNUILR4qC",
+      "cursor": "pointer",
+      "fill": "var(--token-f12c44f8-0b15-4c04-abb8-2c6b4566e46a)",
+      "height": "440px",
+      "layout": "stack",
+      "left": "0px",
+      "link": {
+        "href": {
+          "type": "reference",
+          "id": "J5xlx3PIx",
+          "providerId": "BJFTQvifP"
+        }
+      },
+      "overflow": "clip",
+      "padding": "28px",
+      "radius": "22px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "space-between",
+      "stackWrapEnabled": false,
+      "top": "520px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "400px",
+      "children": [
+        {
+          "id": "RTAu7rkURtdRPGjxmp",
+          "type": "RichTextNode",
+          "name": "Texture",
+          "$originalId": "tdRPGjxmp",
+          "$replicaId": "RTAu7rkUR",
+          "fontName": "LED Dot",
+          "fontSize": "11px",
+          "fontStyle": "normal",
+          "fontWeight": 400,
+          "letterSpacing": "0.25em",
+          "lineHeight": "1.7em",
+          "textColor": "rgba(255, 255, 255, 0.1)",
+          "height": "auto",
+          "masks": [
+            {
+              "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 62%)",
+              "maskComposite": "add",
+              "maskMode": "luminance",
+              "maskResize": "cover",
+              "maskRepeat": "no-repeat",
+              "maskPosition": "center"
+            }
+          ],
+          "pointerEvents": "none",
+          "position": "absolute",
+          "tag": "p",
+          "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 ",
+          "userSelect": "none",
+          "width": "100%",
+          "children": [
+            {
+              "id": "v:RTAu7rkURtdRPGjxmp:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "fontName": "LED Dot",
+              "fontSize": "11px",
+              "fontStyle": "normal",
+              "fontWeight": 400,
+              "letterSpacing": "0.25em",
+              "lineHeight": "1.7em",
+              "textColor": "rgba(255, 255, 255, 0.1)",
+              "children": [
+                {
+                  "id": "v:RTAu7rkURtdRPGjxmp:0:0",
+                  "type": "TextRun",
+                  "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 ",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "fontName": "LED Dot",
+                  "fontSize": "11px",
+                  "fontStyle": "normal",
+                  "fontWeight": 400,
+                  "letterSpacing": "0.25em",
+                  "textColor": "rgba(255, 255, 255, 0.1)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 400,
+            "height": 200
+          }
+        },
+        {
+          "id": "RTAu7rkURIYsyYVHZU",
+          "type": "FrameNode",
+          "$originalId": "IYsyYVHZU",
+          "$replicaId": "RTAu7rkUR",
+          "height": "auto",
+          "layout": "stack",
+          "name": null,
+          "padding": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "horizontal",
+          "stackDistribution": "space-between",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "RTAu7rkURXKqAsOaAi",
+              "type": "RichTextNode",
+              "$originalId": "XKqAsOaAi",
+              "$replicaId": "RTAu7rkUR",
+              "fontName": "LED Dot",
+              "fontSize": "22px",
+              "fontStyle": "normal",
+              "fontWeight": 400,
+              "letterSpacing": "0.05em",
+              "lineHeight": "1em",
+              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "cU3H4lRjG",
+                "providerId": "BJFTQvifP"
+              },
+              "width": "auto",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "RTAu7rkURkFtfhSoxo",
+              "type": "FrameNode",
+              "name": "Arrow",
+              "$originalId": "kFtfhSoxo",
+              "$replicaId": "RTAu7rkUR",
+              "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+              "gap": "0px",
+              "height": "40px",
+              "layout": "stack",
+              "padding": "0px",
+              "position": "relative",
+              "radius": "8px",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "center",
+              "stackWrapEnabled": false,
+              "width": "40px",
+              "children": [
+                {
+                  "id": "RTAu7rkUREeJgpzRAI",
+                  "type": "IconNode",
+                  "icon": "Arrow Up Right",
+                  "$originalId": "EeJgpzRAI",
+                  "$replicaId": "RTAu7rkUR",
+                  "paginationVariants": null,
+                  "height": "auto",
+                  "name": null,
+                  "position": "relative",
+                  "set": "omX0gWFPqDwhaiWwf6ab",
+                  "width": "16px",
+                  "$control__ezTt3ayMo": "rgb(255,255,255)",
+                  "$control__lschgej4H": 1.5,
+                  "$control__qxTvv_EBh": 0,
+                  "$rect": {
+                    "x": -8,
+                    "y": -100,
+                    "width": 16,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -20,
+                "y": -20,
+                "width": 40,
+                "height": 40
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "RTAu7rkUR_iconWrap",
+          "type": "FrameNode",
+          "name": "Icon Wrap",
+          "height": "auto",
+          "layout": "stack",
+          "padding": "0px",
+          "pointerEvents": "none",
+          "position": "absolute",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "auto",
+          "children": [
+            {
+              "id": "RTAu7rkUR_iconImg",
+              "type": "FrameNode",
+              "name": "Service Icon",
+              "width": "184px",
+              "height": "184px",
+              "position": "relative",
+              "fill": {
+                "type": "reference",
+                "id": "svcIconImg",
+                "providerId": "BJFTQvifP"
+              },
+              "masks": [
+                {
+                  "mask": "radial-gradient(circle, rgba(0,0,0,1) 52%, rgba(0,0,0,0) 73%)"
+                }
+              ]
+            }
+          ],
+          "top": "52px",
+          "left": "0px",
+          "right": "0px"
+        },
+        {
+          "id": "RTAu7rkURyAN_XosdY",
+          "type": "FrameNode",
+          "$originalId": "yAN_XosdY",
+          "$replicaId": "RTAu7rkUR",
+          "gap": "12px",
+          "height": "auto",
+          "layout": "stack",
+          "name": null,
+          "padding": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "RTAu7rkURD5K57riJ9",
+              "type": "RichTextNode",
+              "$originalId": "D5K57riJ9",
+              "$replicaId": "RTAu7rkUR",
+              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+              "textStylePreset": "MilSWiIqT",
+              "height": "auto",
+              "name": null,
+              "opacity": 0.9,
+              "position": "relative",
+              "tag": "p",
+              "text": "Serviço",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "v:RTAu7rkURD5K57riJ9:0",
+                  "type": "TextBlock",
+                  "tag": "p",
+                  "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                  "textStylePreset": "MilSWiIqT",
+                  "children": [
+                    {
+                      "id": "v:RTAu7rkURD5K57riJ9:0:0",
+                      "type": "TextRun",
+                      "text": "Serviço",
+                      "bold": false,
+                      "italic": false,
+                      "inlineCode": false,
+                      "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                    }
+                  ]
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "RTAu7rkURPDZCVgrbq",
+              "type": "RichTextNode",
+              "$originalId": "PDZCVgrbq",
+              "$replicaId": "RTAu7rkUR",
+              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+              "textStylePreset": "VYFYakUGg",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "h3",
+              "text": {
+                "type": "reference",
+                "id": "nDQDB4leo",
+                "providerId": "BJFTQvifP"
+              },
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "RTAu7rkURJoYvADuf5",
+              "type": "RichTextNode",
+              "$originalId": "JoYvADuf5",
+              "$replicaId": "RTAu7rkUR",
+              "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+              "textStylePreset": "g8vrV8_v2",
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "dXOfZcf_Z",
+                "providerId": "BJFTQvifP"
+              },
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 520,
+        "width": 400,
+        "height": 440
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  },
+  "$control__svcIconImg": "data:framer/asset-reference,service-icon-01.jpg"
+}

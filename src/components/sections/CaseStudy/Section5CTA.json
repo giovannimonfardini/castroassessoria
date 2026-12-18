@@ -1,0 +1,274 @@
+[
+  {
+    "id": "C6qpD9WDq",
+    "type": "FrameNode",
+    "name": "CTA",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "dBZWI4PFP",
+        "type": "ComponentInstanceNode",
+        "$componentDisplayName": "CTA Banner",
+        "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.15,
+          "replay": true,
+          "enter": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          },
+          "exit": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          }
+        },
+        "paginationVariants": null,
+        "component": "ftm0rGKrm",
+        "height": "auto",
+        "maxWidth": "1424px",
+        "name": null,
+        "position": "relative",
+        "width": "1fr",
+        "$control__variant": "yeEBKdwqi",
+        "$control__a_tMwJpoE": "Pronto para avançar?",
+        "$control__RJb5LgG_x": "Vamos transformar seu próximo desafio em uma oportunidade.",
+        "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+        "$control__BzIxSGzoQ": "Agendar Consultoria",
+        "$control__nTfNSLe5H": "/book-a-consultation",
+        "$control__DmE1fNn1I": "data:framer/asset-reference,3FnuqaEoOl9GjTVGyUetQ55jgI.jpg?originalFilename=photo-1777976867284-86b7984eb841%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1600"
+      }
+    ]
+  },
+  {
+    "id": "t7uwwti2YC6qpD9WDq",
+    "type": "FrameNode",
+    "name": "CTA",
+    "$originalId": "C6qpD9WDq",
+    "$replicaId": "t7uwwti2Y",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "t7uwwti2YdBZWI4PFP",
+        "type": "ComponentInstanceNode",
+        "$componentDisplayName": "CTA Banner",
+        "$originalId": "dBZWI4PFP",
+        "$replicaId": "t7uwwti2Y",
+        "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.15,
+          "replay": true,
+          "enter": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          },
+          "exit": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          }
+        },
+        "paginationVariants": null,
+        "component": "ftm0rGKrm",
+        "height": "auto",
+        "maxWidth": "1424px",
+        "name": null,
+        "position": "relative",
+        "width": "1fr",
+        "$control__variant": "yeEBKdwqi",
+        "$control__a_tMwJpoE": "Pronto para avançar?",
+        "$control__RJb5LgG_x": "Vamos transformar seu próximo desafio em uma oportunidade.",
+        "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+        "$control__BzIxSGzoQ": "Agendar Consultoria",
+        "$control__nTfNSLe5H": "/book-a-consultation",
+        "$control__DmE1fNn1I": "data:framer/asset-reference,3FnuqaEoOl9GjTVGyUetQ55jgI.jpg?originalFilename=photo-1777976867284-86b7984eb841%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1600"
+      }
+    ]
+  },
+  {
+    "id": "UvySa98UPC6qpD9WDq",
+    "type": "FrameNode",
+    "name": "CTA",
+    "$originalId": "C6qpD9WDq",
+    "$replicaId": "UvySa98UP",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "UvySa98UPdBZWI4PFP",
+        "type": "ComponentInstanceNode",
+        "$componentDisplayName": "CTA Banner",
+        "$originalId": "dBZWI4PFP",
+        "$replicaId": "UvySa98UP",
+        "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.15,
+          "replay": true,
+          "enter": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          },
+          "exit": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          }
+        },
+        "paginationVariants": null,
+        "component": "ftm0rGKrm",
+        "height": "auto",
+        "maxWidth": "1424px",
+        "name": null,
+        "position": "relative",
+        "width": "1fr",
+        "$control__variant": "ASIN1iFqD",
+        "$control__a_tMwJpoE": "Pronto para avançar?",
+        "$control__RJb5LgG_x": "Vamos transformar seu próximo desafio em uma oportunidade.",
+        "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+        "$control__BzIxSGzoQ": "Agendar Consultoria",
+        "$control__nTfNSLe5H": "/book-a-consultation",
+        "$control__DmE1fNn1I": "data:framer/asset-reference,3FnuqaEoOl9GjTVGyUetQ55jgI.jpg?originalFilename=photo-1777976867284-86b7984eb841%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1600"
+      }
+    ]
+  }
+]

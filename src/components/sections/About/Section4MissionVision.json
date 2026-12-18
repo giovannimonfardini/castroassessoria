@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "QVuKt2Njg",
+    "type": "FrameNode",
+    "name": "Mission & Vision",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "ZGJWuQq08",
+        "type": "FrameNode",
+        "gap": "8px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "name": null,
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "horizontal",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "hKN6BYfqQ",
+            "type": "FrameNode",
+            "name": "Mission",
+            "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+            "height": "440px",
+            "layout": "stack",
+            "overflow": "clip",
+            "padding": "48px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "hOT5kHr_u",
+                "type": "RichTextNode",
+                "name": "Texture",
+                "fontName": "LED Dot",
+                "fontSize": "11px",
+                "fontStyle": "normal",
+                "fontWeight": 400,
+                "letterSpacing": "0.25em",
+                "lineHeight": "1.7em",
+                "textColor": "rgba(255, 255, 255, 0.1)",
+                "height": "auto",
+                "masks": [
+                  {
+                    "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 62%)",
+                    "maskComposite": "add",
+                    "maskMode": "luminance",
+                    "maskResize": "cover",
+                    "maskRepeat": "no-repeat",
+                    "maskPosition": "center"
+                  }
+                ],
+                "pointerEvents": "none",
+                "position": "absolute",
+                "tag": "p",
+                "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × ",
+                "userSelect": "none",
+                "width": "100%",
+                "children": [
+                  {
+                    "id": "v:hOT5kHr_u:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "fontName": "LED Dot",
+                    "fontSize": "11px",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "letterSpacing": "0.25em",
+                    "lineHeight": "1.7em",
+                    "textColor": "rgba(255, 255, 255, 0.1)",
+                    "children": [
+                      {
+                        "id": "v:hOT5kHr_u:0:0",
+                        "type": "TextRun",
+                        "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × ",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "fontName": "LED Dot",
+                        "fontSize": "11px",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "letterSpacing": "0.25em",
+                        "textColor": "rgba(255, 255, 255, 0.1)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "DHrInwwDI",
+                "type": "FrameNode",
+                "name": "Eyebrow",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "b98hi_cYW",
+                    "type": "FrameNode",
+                    "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "I4rlImWhs",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Missão",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:I4rlImWhs:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:I4rlImWhs:0:0",
+                            "type": "TextRun",
+                            "text": "Missão",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Ze8sBAlT1",
+                "type": "RichTextNode",
+                "textAlignment": "start",
+                "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                "textStylePreset": "pH2qTmRkI",
+                "height": "auto",
+                "maxWidth": "480px",
+                "name": null,
+                "position": "relative",
+                "tag": "h2",
+                "text": "Simplificar a complexidade. Tornar o progresso mais claro.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "word",
+                  "delay": "0.04s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:Ze8sBAlT1:0",
+                    "type": "TextBlock",
+                    "tag": "h2",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "children": [
+                      {
+                        "id": "v:Ze8sBAlT1:0:0",
+                        "type": "TextRun",
+                        "text": "Simplificar a complexidade. Tornar o progresso mais claro.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "FFgmqXQ5u",
+            "type": "FrameNode",
+            "name": "Vision",
+            "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+            "height": "440px",
+            "layout": "stack",
+            "padding": "48px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "y2mCax_f7",
+                "type": "FrameNode",
+                "name": "Eyebrow",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "x7doL6Zgz",
+                    "type": "FrameNode",
+                    "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "RjgTtqDQF",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Visão",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:RjgTtqDQF:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:RjgTtqDQF:0:0",
+                            "type": "TextRun",
+                            "text": "Visão",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "D2itw1muS",
+                "type": "RichTextNode",
+                "textAlignment": "start",
+                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                "textStylePreset": "pH2qTmRkI",
+                "height": "auto",
+                "maxWidth": "520px",
+                "name": null,
+                "position": "relative",
+                "tag": "h2",
+                "text": "Um mundo em que toda empresa ambiciosa tenha clareza para avançar.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "word",
+                  "delay": "0.04s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:D2itw1muS:0",
+                    "type": "TextBlock",
+                    "tag": "h2",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "children": [
+                      {
+                        "id": "v:D2itw1muS:0:0",
+                        "type": "TextRun",
+                        "text": "Um mundo em que toda empresa ambiciosa tenha clareza para avançar.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WzOd6l8yIQVuKt2Njg",
+    "type": "FrameNode",
+    "name": "Mission & Vision",
+    "$originalId": "QVuKt2Njg",
+    "$replicaId": "WzOd6l8yI",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "WzOd6l8yIZGJWuQq08",
+        "type": "FrameNode",
+        "$originalId": "ZGJWuQq08",
+        "$replicaId": "WzOd6l8yI",
+        "gap": "8px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "name": null,
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "horizontal",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "WzOd6l8yIhKN6BYfqQ",
+            "type": "FrameNode",
+            "name": "Mission",
+            "$originalId": "hKN6BYfqQ",
+            "$replicaId": "WzOd6l8yI",
+            "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+            "height": "400px",
+            "layout": "stack",
+            "overflow": "clip",
+            "padding": "32px 28px 32px 28px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "WzOd6l8yIhOT5kHr_u",
+                "type": "RichTextNode",
+                "name": "Texture",
+                "$originalId": "hOT5kHr_u",
+                "$replicaId": "WzOd6l8yI",
+                "fontName": "LED Dot",
+                "fontSize": "11px",
+                "fontStyle": "normal",
+                "fontWeight": 400,
+                "letterSpacing": "0.25em",
+                "lineHeight": "1.7em",
+                "textColor": "rgba(255, 255, 255, 0.1)",
+                "height": "auto",
+                "masks": [
+                  {
+                    "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 62%)",
+                    "maskComposite": "add",
+                    "maskMode": "luminance",
+                    "maskResize": "cover",
+                    "maskRepeat": "no-repeat",
+                    "maskPosition": "center"
+                  }
+                ],
+                "pointerEvents": "none",
+                "position": "absolute",
+                "tag": "p",
+                "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × ",
+                "userSelect": "none",
+                "width": "100%",
+                "children": [
+                  {
+                    "id": "v:WzOd6l8yIhOT5kHr_u:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "fontName": "LED Dot",
+                    "fontSize": "11px",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "letterSpacing": "0.25em",
+                    "lineHeight": "1.7em",
+                    "textColor": "rgba(255, 255, 255, 0.1)",
+                    "children": [
+                      {
+                        "id": "v:WzOd6l8yIhOT5kHr_u:0:0",
+                        "type": "TextRun",
+                        "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × ",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "fontName": "LED Dot",
+                        "fontSize": "11px",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "letterSpacing": "0.25em",
+                        "textColor": "rgba(255, 255, 255, 0.1)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "WzOd6l8yIDHrInwwDI",
+                "type": "FrameNode",
+                "name": "Eyebrow",
+                "$originalId": "DHrInwwDI",
+                "$replicaId": "WzOd6l8yI",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "WzOd6l8yIb98hi_cYW",
+                    "type": "FrameNode",
+                    "$originalId": "b98hi_cYW",
+                    "$replicaId": "WzOd6l8yI",
+                    "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "WzOd6l8yII4rlImWhs",
+                    "type": "RichTextNode",
+                    "$originalId": "I4rlImWhs",
+                    "$replicaId": "WzOd6l8yI",
+                    "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Missão",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:WzOd6l8yII4rlImWhs:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:WzOd6l8yII4rlImWhs:0:0",
+                            "type": "TextRun",
+                            "text": "Missão",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "WzOd6l8yIZe8sBAlT1",
+                "type": "RichTextNode",
+                "$originalId": "Ze8sBAlT1",
+                "$replicaId": "WzOd6l8yI",
+                "textAlignment": "start",
+                "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                "textStylePreset": "pH2qTmRkI",
+                "height": "auto",
+                "maxWidth": "480px",
+                "name": null,
+                "position": "relative",
+                "tag": "h2",
+                "text": "Simplificar a complexidade. Tornar o progresso mais claro.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "word",
+                  "delay": "0.04s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:WzOd6l8yIZe8sBAlT1:0",
+                    "type": "TextBlock",
+                    "tag": "h2",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "children": [
+                      {
+                        "id": "v:WzOd6l8yIZe8sBAlT1:0:0",
+                        "type": "TextRun",
+                        "text": "Simplificar a complexidade. Tornar o progresso mais claro.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "WzOd6l8yIFFgmqXQ5u",
+            "type": "FrameNode",
+            "name": "Vision",
+            "$originalId": "FFgmqXQ5u",
+            "$replicaId": "WzOd6l8yI",
+            "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+            "height": "400px",
+            "layout": "stack",
+            "padding": "32px 28px 32px 28px",
+            "position": "relative",
+            "radius": "24px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "space-between",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "WzOd6l8yIy2mCax_f7",
+                "type": "FrameNode",
+                "name": "Eyebrow",
+                "$originalId": "y2mCax_f7",
+                "$replicaId": "WzOd6l8yI",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "WzOd6l8yIx7doL6Zgz",
+                    "type": "FrameNode",
+                    "$originalId": "x7doL6Zgz",
+                    "$replicaId": "WzOd6l8yI",
+                    "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "WzOd6l8yIRjgTtqDQF",
+                    "type": "RichTextNode",
+                    "$originalId": "RjgTtqDQF",
+                    "$replicaId": "WzOd6l8yI",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Visão",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:WzOd6l8yIRjgTtqDQF:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:WzOd6l8yIRjgTtqDQF:0:0",
+                            "type": "TextRun",
+                            "text": "Visão",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "WzOd6l8yID2itw1muS",
+                "type": "RichTextNode",
+                "$originalId": "D2itw1muS",
+                "$replicaId": "WzOd6l8yI",
+                "textAlignment": "start",
+                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                "textStylePreset": "pH2qTmRkI",
+                "height": "auto",
+                "maxWidth": "520px",
+                "name": null,
+                "position": "relative",
+                "tag": "h2",
+                "text": "Um mundo em que toda empresa ambiciosa tenha clareza para avançar.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "word",
+                  "delay": "0.04s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:WzOd6l8yID2itw1muS:0",
+                    "type": "TextBlock",
+                    "tag": "h2",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "children": [
+                      {
+                        "id": "v:WzOd6l8yID2itw1muS:0:0",
+                        "type": "TextRun",
+                        "text": "Um mundo em que toda empresa ambiciosa tenha clareza para avançar.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Uj8YRuk9YQVuKt2Njg",
+    "type": "FrameNode",
+    "name": "Mission & Vision",
+    "$originalId": "QVuKt2Njg",
+    "$replicaId": "Uj8YRuk9Y",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "Uj8YRuk9YZGJWuQq08",
+        "type": "FrameNode",
+        "$originalId": "ZGJWuQq08",
+        "$replicaId": "Uj8YRuk9Y",
+        "gap": "8px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "name": null,
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "Uj8YRuk9YhKN6BYfqQ",
+            "type": "FrameNode",
+            "name": "Mission",
+            "$originalId": "hKN6BYfqQ",
+            "$replicaId": "Uj8YRuk9Y",
+            "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+            "gap": "64px",
+            "height": "auto",
+            "layout": "stack",
+            "overflow": "clip",
+            "padding": "32px 20px 32px 20px",
+            "position": "relative",
+            "radius": "18px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Uj8YRuk9YhOT5kHr_u",
+                "type": "RichTextNode",
+                "name": "Texture",
+                "$originalId": "hOT5kHr_u",
+                "$replicaId": "Uj8YRuk9Y",
+                "fontName": "LED Dot",
+                "fontSize": "11px",
+                "fontStyle": "normal",
+                "fontWeight": 400,
+                "letterSpacing": "0.25em",
+                "lineHeight": "1.7em",
+                "textColor": "rgba(255, 255, 255, 0.1)",
+                "height": "auto",
+                "masks": [
+                  {
+                    "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 62%)",
+                    "maskComposite": "add",
+                    "maskMode": "luminance",
+                    "maskResize": "cover",
+                    "maskRepeat": "no-repeat",
+                    "maskPosition": "center"
+                  }
+                ],
+                "pointerEvents": "none",
+                "position": "absolute",
+                "tag": "p",
+                "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × ",
+                "userSelect": "none",
+                "width": "100%",
+                "children": [
+                  {
+                    "id": "v:Uj8YRuk9YhOT5kHr_u:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "fontName": "LED Dot",
+                    "fontSize": "11px",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "letterSpacing": "0.25em",
+                    "lineHeight": "1.7em",
+                    "textColor": "rgba(255, 255, 255, 0.1)",
+                    "children": [
+                      {
+                        "id": "v:Uj8YRuk9YhOT5kHr_u:0:0",
+                        "type": "TextRun",
+                        "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × ",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "fontName": "LED Dot",
+                        "fontSize": "11px",
+                        "fontStyle": "normal",
+                        "fontWeight": 400,
+                        "letterSpacing": "0.25em",
+                        "textColor": "rgba(255, 255, 255, 0.1)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Uj8YRuk9YDHrInwwDI",
+                "type": "FrameNode",
+                "name": "Eyebrow",
+                "$originalId": "DHrInwwDI",
+                "$replicaId": "Uj8YRuk9Y",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "Uj8YRuk9Yb98hi_cYW",
+                    "type": "FrameNode",
+                    "$originalId": "b98hi_cYW",
+                    "$replicaId": "Uj8YRuk9Y",
+                    "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "Uj8YRuk9YI4rlImWhs",
+                    "type": "RichTextNode",
+                    "$originalId": "I4rlImWhs",
+                    "$replicaId": "Uj8YRuk9Y",
+                    "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Missão",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:Uj8YRuk9YI4rlImWhs:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:Uj8YRuk9YI4rlImWhs:0:0",
+                            "type": "TextRun",
+                            "text": "Missão",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Uj8YRuk9YZe8sBAlT1",
+                "type": "RichTextNode",
+                "$originalId": "Ze8sBAlT1",
+                "$replicaId": "Uj8YRuk9Y",
+                "textAlignment": "start",
+                "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                "textStylePreset": "pH2qTmRkI",
+                "height": "auto",
+                "maxWidth": "480px",
+                "name": null,
+                "position": "relative",
+                "tag": "h2",
+                "text": "Simplificar a complexidade. Tornar o progresso mais claro.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "word",
+                  "delay": "0.04s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:Uj8YRuk9YZe8sBAlT1:0",
+                    "type": "TextBlock",
+                    "tag": "h2",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "children": [
+                      {
+                        "id": "v:Uj8YRuk9YZe8sBAlT1:0:0",
+                        "type": "TextRun",
+                        "text": "Simplificar a complexidade. Tornar o progresso mais claro.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Uj8YRuk9YFFgmqXQ5u",
+            "type": "FrameNode",
+            "name": "Vision",
+            "$originalId": "FFgmqXQ5u",
+            "$replicaId": "Uj8YRuk9Y",
+            "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+            "gap": "64px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "32px 20px 32px 20px",
+            "position": "relative",
+            "radius": "18px",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "Uj8YRuk9Yy2mCax_f7",
+                "type": "FrameNode",
+                "name": "Eyebrow",
+                "$originalId": "y2mCax_f7",
+                "$replicaId": "Uj8YRuk9Y",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "Uj8YRuk9Yx7doL6Zgz",
+                    "type": "FrameNode",
+                    "$originalId": "x7doL6Zgz",
+                    "$replicaId": "Uj8YRuk9Y",
+                    "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "Uj8YRuk9YRjgTtqDQF",
+                    "type": "RichTextNode",
+                    "$originalId": "RjgTtqDQF",
+                    "$replicaId": "Uj8YRuk9Y",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Visão",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:Uj8YRuk9YRjgTtqDQF:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:Uj8YRuk9YRjgTtqDQF:0:0",
+                            "type": "TextRun",
+                            "text": "Visão",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "Uj8YRuk9YD2itw1muS",
+                "type": "RichTextNode",
+                "$originalId": "D2itw1muS",
+                "$replicaId": "Uj8YRuk9Y",
+                "textAlignment": "start",
+                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                "textStylePreset": "pH2qTmRkI",
+                "height": "auto",
+                "maxWidth": "520px",
+                "name": null,
+                "position": "relative",
+                "tag": "h2",
+                "text": "Um mundo em que toda empresa ambiciosa tenha clareza para avançar.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "word",
+                  "delay": "0.04s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:Uj8YRuk9YD2itw1muS:0",
+                    "type": "TextBlock",
+                    "tag": "h2",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "children": [
+                      {
+                        "id": "v:Uj8YRuk9YD2itw1muS:0:0",
+                        "type": "TextRun",
+                        "text": "Um mundo em que toda empresa ambiciosa tenha clareza para avançar.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

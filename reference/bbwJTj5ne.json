@@ -1,0 +1,638 @@
+{
+  "id": "bbwJTj5ne",
+  "type": "ComponentNode",
+  "name": "Submit Button",
+  "$variants": [
+    {
+      "id": "xYRCJgrx1",
+      "name": "Default"
+    },
+    {
+      "id": "FzHXMTnF0",
+      "name": "Pending"
+    },
+    {
+      "id": "AJIpTPpiE",
+      "name": "Success"
+    },
+    {
+      "id": "tRD7OyTyG",
+      "name": "Error"
+    },
+    {
+      "id": "ungQGCPls",
+      "name": "Default"
+    }
+  ],
+  "variables": [
+    {
+      "optional": false,
+      "initialValue": "Send Inquiry",
+      "type": "string",
+      "name": "Title",
+      "id": "aPybEihLG"
+    }
+  ],
+  "$control__aPybEihLG": "Enviar Mensagem",
+  "children": [
+    {
+      "id": "xYRCJgrx1",
+      "type": "FrameNode",
+      "name": "Default",
+      "$isPrimary": true,
+      "cursor": "pointer",
+      "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+      "gap": "12px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "overflow": "clip",
+      "padding": "4px 18px 4px 4px",
+      "radius": "10px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "auto",
+      "children": [
+        {
+          "id": "WGIBqFRvS",
+          "type": "FrameNode",
+          "name": "Icon Box",
+          "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "gap": "0px",
+          "height": "40px",
+          "layout": "stack",
+          "padding": "0px",
+          "position": "relative",
+          "radius": "7px",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "40px",
+          "children": [
+            {
+              "id": "wHKw0xxJV",
+              "type": "IconNode",
+              "icon": "Arrow Right",
+              "paginationVariants": null,
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "set": "omX0gWFPqDwhaiWwf6ab",
+              "width": "16px",
+              "$control__ezTt3ayMo": "rgb(38,38,38)",
+              "$control__lschgej4H": 1.5,
+              "$control__qxTvv_EBh": 0,
+              "$rect": {
+                "x": -8,
+                "y": -100,
+                "width": 16,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -20,
+            "y": -20,
+            "width": 40,
+            "height": 40
+          }
+        },
+        {
+          "id": "p_HiI4nzs",
+          "type": "RichTextNode",
+          "textAlignment": "start",
+          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "textStylePreset": "GTX7EnsTw",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "aPybEihLG",
+            "providerId": "bbwJTj5ne"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 200,
+        "height": 200
+      }
+    },
+    {
+      "id": "FzHXMTnF0",
+      "type": "FrameNode",
+      "name": "Pending",
+      "$isReplica": true,
+      "$originalId": "xYRCJgrx1",
+      "cursor": "pointer",
+      "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+      "gap": "12px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "left": "340px",
+      "opacity": 0.7,
+      "overflow": "clip",
+      "padding": "4px 18px 4px 4px",
+      "radius": "10px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "auto",
+      "children": [
+        {
+          "id": "FzHXMTnF0WGIBqFRvS",
+          "type": "FrameNode",
+          "name": "Icon Box",
+          "$originalId": "WGIBqFRvS",
+          "$replicaId": "FzHXMTnF0",
+          "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "gap": "0px",
+          "height": "40px",
+          "layout": "stack",
+          "padding": "0px",
+          "position": "relative",
+          "radius": "7px",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "40px",
+          "children": [
+            {
+              "id": "FzHXMTnF0wHKw0xxJV",
+              "type": "IconNode",
+              "icon": "Clock",
+              "$originalId": "wHKw0xxJV",
+              "$replicaId": "FzHXMTnF0",
+              "paginationVariants": null,
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "set": "omX0gWFPqDwhaiWwf6ab",
+              "width": "16px",
+              "$control__ezTt3ayMo": "rgb(38,38,38)",
+              "$control__lschgej4H": 1.5,
+              "$control__qxTvv_EBh": 0,
+              "$rect": {
+                "x": -8,
+                "y": -100,
+                "width": 16,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -20,
+            "y": -20,
+            "width": 40,
+            "height": 40
+          }
+        },
+        {
+          "id": "FzHXMTnF0p_HiI4nzs",
+          "type": "RichTextNode",
+          "$originalId": "p_HiI4nzs",
+          "$replicaId": "FzHXMTnF0",
+          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": "Enviando…",
+          "userSelect": "none",
+          "width": "auto",
+          "children": [
+            {
+              "id": "v:FzHXMTnF0p_HiI4nzs:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+              "children": [
+                {
+                  "id": "v:FzHXMTnF0p_HiI4nzs:0:0",
+                  "type": "TextRun",
+                  "text": "Enviando…",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 340,
+        "y": 0,
+        "width": 200,
+        "height": 200
+      }
+    },
+    {
+      "id": "AJIpTPpiE",
+      "type": "FrameNode",
+      "name": "Success",
+      "$isReplica": true,
+      "$originalId": "xYRCJgrx1",
+      "cursor": "pointer",
+      "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+      "gap": "12px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "left": "680px",
+      "overflow": "clip",
+      "padding": "4px 18px 4px 4px",
+      "radius": "10px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "auto",
+      "children": [
+        {
+          "id": "AJIpTPpiEWGIBqFRvS",
+          "type": "FrameNode",
+          "name": "Icon Box",
+          "$originalId": "WGIBqFRvS",
+          "$replicaId": "AJIpTPpiE",
+          "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "gap": "0px",
+          "height": "40px",
+          "layout": "stack",
+          "padding": "0px",
+          "position": "relative",
+          "radius": "7px",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "40px",
+          "children": [
+            {
+              "id": "AJIpTPpiEwHKw0xxJV",
+              "type": "IconNode",
+              "icon": "Check",
+              "$originalId": "wHKw0xxJV",
+              "$replicaId": "AJIpTPpiE",
+              "paginationVariants": null,
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "set": "omX0gWFPqDwhaiWwf6ab",
+              "width": "16px",
+              "$control__ezTt3ayMo": "rgb(38,38,38)",
+              "$control__lschgej4H": 1.5,
+              "$control__qxTvv_EBh": 0,
+              "$rect": {
+                "x": -8,
+                "y": -100,
+                "width": 16,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -20,
+            "y": -20,
+            "width": 40,
+            "height": 40
+          }
+        },
+        {
+          "id": "AJIpTPpiEp_HiI4nzs",
+          "type": "RichTextNode",
+          "$originalId": "p_HiI4nzs",
+          "$replicaId": "AJIpTPpiE",
+          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": "Obrigado — entraremos em contato",
+          "userSelect": "none",
+          "width": "auto",
+          "children": [
+            {
+              "id": "v:AJIpTPpiEp_HiI4nzs:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+              "children": [
+                {
+                  "id": "v:AJIpTPpiEp_HiI4nzs:0:0",
+                  "type": "TextRun",
+                  "text": "Obrigado — entraremos em contato",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 680,
+        "y": 0,
+        "width": 200,
+        "height": 200
+      }
+    },
+    {
+      "id": "tRD7OyTyG",
+      "type": "FrameNode",
+      "name": "Error",
+      "$isReplica": true,
+      "$originalId": "xYRCJgrx1",
+      "cursor": "pointer",
+      "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+      "gap": "12px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "left": "1120px",
+      "overflow": "clip",
+      "padding": "4px 18px 4px 4px",
+      "radius": "10px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "auto",
+      "children": [
+        {
+          "id": "tRD7OyTyGWGIBqFRvS",
+          "type": "FrameNode",
+          "name": "Icon Box",
+          "$originalId": "WGIBqFRvS",
+          "$replicaId": "tRD7OyTyG",
+          "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "gap": "0px",
+          "height": "40px",
+          "layout": "stack",
+          "padding": "0px",
+          "position": "relative",
+          "radius": "7px",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "40px",
+          "children": [
+            {
+              "id": "tRD7OyTyGwHKw0xxJV",
+              "type": "IconNode",
+              "icon": "X",
+              "$originalId": "wHKw0xxJV",
+              "$replicaId": "tRD7OyTyG",
+              "paginationVariants": null,
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "set": "omX0gWFPqDwhaiWwf6ab",
+              "width": "16px",
+              "$control__ezTt3ayMo": "rgb(38,38,38)",
+              "$control__lschgej4H": 1.5,
+              "$control__qxTvv_EBh": 0,
+              "$rect": {
+                "x": -8,
+                "y": -100,
+                "width": 16,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -20,
+            "y": -20,
+            "width": 40,
+            "height": 40
+          }
+        },
+        {
+          "id": "tRD7OyTyGp_HiI4nzs",
+          "type": "RichTextNode",
+          "$originalId": "p_HiI4nzs",
+          "$replicaId": "tRD7OyTyG",
+          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": "Algo deu errado — tente novamente",
+          "userSelect": "none",
+          "width": "auto",
+          "children": [
+            {
+              "id": "v:tRD7OyTyGp_HiI4nzs:0",
+              "type": "TextBlock",
+              "tag": "p",
+              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+              "children": [
+                {
+                  "id": "v:tRD7OyTyGp_HiI4nzs:0:0",
+                  "type": "TextRun",
+                  "text": "Algo deu errado — tente novamente",
+                  "bold": false,
+                  "italic": false,
+                  "inlineCode": false,
+                  "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                }
+              ]
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 1120,
+        "y": 0,
+        "width": 200,
+        "height": 200
+      }
+    },
+    {
+      "id": "ungQGCPls",
+      "type": "FrameNode",
+      "name": "Default",
+      "gesture": "hover",
+      "$inheritsFrom": "xYRCJgrx1",
+      "$isReplica": true,
+      "$originalId": "xYRCJgrx1",
+      "cursor": "pointer",
+      "fill": "var(--token-f12c44f8-0b15-4c04-abb8-2c6b4566e46a)",
+      "gap": "12px",
+      "height": "auto",
+      "htmlTag": "button",
+      "layout": "stack",
+      "left": "0px",
+      "overflow": "clip",
+      "padding": "4px 18px 4px 4px",
+      "radius": "10px",
+      "stackAlignment": "center",
+      "stackDirection": "horizontal",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "120px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "auto",
+      "children": [
+        {
+          "id": "ungQGCPlsWGIBqFRvS",
+          "type": "FrameNode",
+          "name": "Icon Box",
+          "$originalId": "WGIBqFRvS",
+          "$replicaId": "ungQGCPls",
+          "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+          "gap": "0px",
+          "height": "40px",
+          "layout": "stack",
+          "padding": "0px",
+          "position": "relative",
+          "radius": "7px",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "40px",
+          "children": [
+            {
+              "id": "ungQGCPlswHKw0xxJV",
+              "type": "IconNode",
+              "icon": "Arrow Right",
+              "$originalId": "wHKw0xxJV",
+              "$replicaId": "ungQGCPls",
+              "paginationVariants": null,
+              "height": "auto",
+              "name": null,
+              "position": "relative",
+              "set": "omX0gWFPqDwhaiWwf6ab",
+              "width": "16px",
+              "$control__ezTt3ayMo": "rgb(38,38,38)",
+              "$control__lschgej4H": 1.5,
+              "$control__qxTvv_EBh": 0,
+              "$rect": {
+                "x": -8,
+                "y": -100,
+                "width": 16,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -20,
+            "y": -20,
+            "width": 40,
+            "height": 40
+          }
+        },
+        {
+          "id": "ungQGCPlsp_HiI4nzs",
+          "type": "RichTextNode",
+          "$originalId": "p_HiI4nzs",
+          "$replicaId": "ungQGCPls",
+          "textAlignment": "start",
+          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "textStylePreset": "GTX7EnsTw",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "aPybEihLG",
+            "providerId": "bbwJTj5ne"
+          },
+          "userSelect": "none",
+          "width": "auto",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 120,
+        "width": 200,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "AHtfwoOn3",
+    "type": "FrameNode",
+    "name": "Team",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "IBNQZsbgj",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "MG3C33UHH",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "end",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VBtWQAiuC",
+                "type": "FrameNode",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.5fr",
+                "children": [
+                  {
+                    "id": "ZOmrohuD6",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "F7fclEv7C",
+                        "type": "FrameNode",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "t3N7QqTAC",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Conheça a equipe",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:t3N7QqTAC:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:t3N7QqTAC:0:0",
+                                "type": "TextRun",
+                                "text": "Conheça a equipe",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "CkIWwdQQe",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Experiência pronta para gerar resultados.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:CkIWwdQQe:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:CkIWwdQQe:0:0",
+                            "type": "TextRun",
+                            "text": "Experiência pronta para ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:CkIWwdQQe:0:1",
+                            "type": "TextRun",
+                            "text": "gerar resultados.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "WxHWMpqxt",
+                "type": "FrameNode",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "KRM0uz00e",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "380px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Nossa equipe reúne estrategistas, operadores, analistas e especialistas setoriais unidos por um objetivo: ajudar empresas a tomar decisões melhores e avançar com confiança.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:KRM0uz00e:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:KRM0uz00e:0:0",
+                            "type": "TextRun",
+                            "text": "Nossa equipe reúne estrategistas, operadores, analistas e especialistas setoriais unidos por um objetivo: ajudar empresas a tomar decisões melhores e avançar com confiança.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "Dg26khvHs",
+            "type": "FrameNode",
+            "name": "Team List",
+            "collectionList": {
+              "collection": "SJuRaGBDM",
+              "repeatedDescendantId": "xGgJUGUiw",
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "a2ahUrLCz",
+                    "providerId": "Dg26khvHs"
+                  },
+                  "direction": "asc"
+                }
+              ],
+              "filters": [
+                {
+                  "variableId": {
+                    "type": "reference",
+                    "id": "P2kFgwKPb",
+                    "providerId": "Dg26khvHs"
+                  },
+                  "transforms": [
+                    {
+                      "name": "equals",
+                      "value": true
+                    }
+                  ]
+                }
+              ],
+              "filtersOperator": "and"
+            },
+            "gap": "12px",
+            "gridAlignment": "start",
+            "gridColumnCount": 4,
+            "gridColumnMinWidth": "50px",
+            "height": "auto",
+            "layout": "grid",
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "xGgJUGUiw",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Team Card",
+                "paginationVariants": null,
+                "component": "e7EHN186b",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__iidSC2nim": {
+                  "type": "reference",
+                  "id": "dFeI5a2RG",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__eocrFktPI": {
+                  "type": "reference",
+                  "id": "e2Byswk7P",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__GAtwKqJFK": {
+                  "type": "reference",
+                  "id": "uaQoNYu_6",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__FKkx6zEhZ": {
+                  "type": "reference",
+                  "id": "JE5K6o3mh",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__LOCxmF1Mz": {
+                  "type": "reference",
+                  "id": "g9DGRfSmp",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__lrRAi2QRs": "/team",
+                "$control__k1GlyXo4e": {
+                  "from": {
+                    "type": "reference",
+                    "id": "SEkTvvkg1",
+                    "providerId": "Dg26khvHs"
+                  },
+                  "transforms": [
+                    {
+                      "name": "optionToDisplayName"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "I7vNYOIdf",
+            "type": "FrameNode",
+            "gap": "0px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "center",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "HXSQz7mY6",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Button",
+                "paginationVariants": null,
+                "component": "zQFLIJJh9",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "auto",
+                "$control__variant": "aRC0NCEu6",
+                "$control__bNkEyTSCI": "Conheça Toda a Equipe",
+                "$control__mLChxkvv0": "/team"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "visible": false
+  },
+  {
+    "id": "aUJduosaLAHtfwoOn3",
+    "type": "FrameNode",
+    "name": "Team",
+    "$originalId": "AHtfwoOn3",
+    "$replicaId": "aUJduosaL",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLIBNQZsbgj",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "IBNQZsbgj",
+        "$replicaId": "aUJduosaL",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLMG3C33UHH",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "$originalId": "MG3C33UHH",
+            "$replicaId": "aUJduosaL",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "end",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLVBtWQAiuC",
+                "type": "FrameNode",
+                "$originalId": "VBtWQAiuC",
+                "$replicaId": "aUJduosaL",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.5fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLZOmrohuD6",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "ZOmrohuD6",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLF7fclEv7C",
+                        "type": "FrameNode",
+                        "$originalId": "F7fclEv7C",
+                        "$replicaId": "aUJduosaL",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "aUJduosaLt3N7QqTAC",
+                        "type": "RichTextNode",
+                        "$originalId": "t3N7QqTAC",
+                        "$replicaId": "aUJduosaL",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Conheça a equipe",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLt3N7QqTAC:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLt3N7QqTAC:0:0",
+                                "type": "TextRun",
+                                "text": "Conheça a equipe",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLCkIWwdQQe",
+                    "type": "RichTextNode",
+                    "$originalId": "CkIWwdQQe",
+                    "$replicaId": "aUJduosaL",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Experiência pronta para gerar resultados.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLCkIWwdQQe:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLCkIWwdQQe:0:0",
+                            "type": "TextRun",
+                            "text": "Experiência pronta para ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:aUJduosaLCkIWwdQQe:0:1",
+                            "type": "TextRun",
+                            "text": "gerar resultados.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLWxHWMpqxt",
+                "type": "FrameNode",
+                "$originalId": "WxHWMpqxt",
+                "$replicaId": "aUJduosaL",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "end",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLKRM0uz00e",
+                    "type": "RichTextNode",
+                    "$originalId": "KRM0uz00e",
+                    "$replicaId": "aUJduosaL",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "380px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Nossa equipe reúne estrategistas, operadores, analistas e especialistas setoriais unidos por um objetivo: ajudar empresas a tomar decisões melhores e avançar com confiança.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLKRM0uz00e:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLKRM0uz00e:0:0",
+                            "type": "TextRun",
+                            "text": "Nossa equipe reúne estrategistas, operadores, analistas e especialistas setoriais unidos por um objetivo: ajudar empresas a tomar decisões melhores e avançar com confiança.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aUJduosaLDg26khvHs",
+            "type": "FrameNode",
+            "name": "Team List",
+            "$originalId": "Dg26khvHs",
+            "$replicaId": "aUJduosaL",
+            "collectionList": {
+              "collection": "SJuRaGBDM",
+              "repeatedDescendantId": "xGgJUGUiw",
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "a2ahUrLCz",
+                    "providerId": "aUJduosaLDg26khvHs"
+                  },
+                  "direction": "asc"
+                }
+              ],
+              "filters": [
+                {
+                  "variableId": {
+                    "type": "reference",
+                    "id": "P2kFgwKPb",
+                    "providerId": "aUJduosaLDg26khvHs"
+                  },
+                  "transforms": [
+                    {
+                      "name": "equals",
+                      "value": true
+                    }
+                  ]
+                }
+              ],
+              "filtersOperator": "and"
+            },
+            "gap": "12px",
+            "gridAlignment": "start",
+            "gridColumnCount": 2,
+            "gridColumnMinWidth": "50px",
+            "height": "auto",
+            "layout": "grid",
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLxGgJUGUiw",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Team Card",
+                "$originalId": "xGgJUGUiw",
+                "$replicaId": "aUJduosaL",
+                "paginationVariants": null,
+                "component": "e7EHN186b",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__iidSC2nim": {
+                  "type": "reference",
+                  "id": "dFeI5a2RG",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__eocrFktPI": {
+                  "type": "reference",
+                  "id": "e2Byswk7P",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__GAtwKqJFK": {
+                  "type": "reference",
+                  "id": "uaQoNYu_6",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__FKkx6zEhZ": {
+                  "type": "reference",
+                  "id": "JE5K6o3mh",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__LOCxmF1Mz": {
+                  "type": "reference",
+                  "id": "g9DGRfSmp",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__lrRAi2QRs": "/team",
+                "$control__k1GlyXo4e": {
+                  "from": {
+                    "type": "reference",
+                    "id": "SEkTvvkg1",
+                    "providerId": "Dg26khvHs"
+                  },
+                  "transforms": [
+                    {
+                      "name": "optionToDisplayName"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "aUJduosaLI7vNYOIdf",
+            "type": "FrameNode",
+            "$originalId": "I7vNYOIdf",
+            "$replicaId": "aUJduosaL",
+            "gap": "0px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "center",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLHXSQz7mY6",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Button",
+                "$originalId": "HXSQz7mY6",
+                "$replicaId": "aUJduosaL",
+                "paginationVariants": null,
+                "component": "zQFLIJJh9",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "auto",
+                "$control__variant": "aRC0NCEu6",
+                "$control__bNkEyTSCI": "Conheça Toda a Equipe",
+                "$control__mLChxkvv0": "/team"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "visible": false
+  },
+  {
+    "id": "VFRN02zstAHtfwoOn3",
+    "type": "FrameNode",
+    "name": "Team",
+    "$originalId": "AHtfwoOn3",
+    "$replicaId": "VFRN02zst",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zstIBNQZsbgj",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "IBNQZsbgj",
+        "$replicaId": "VFRN02zst",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zstMG3C33UHH",
+            "type": "FrameNode",
+            "name": "Section Head",
+            "$originalId": "MG3C33UHH",
+            "$replicaId": "VFRN02zst",
+            "appearEffect": {
+              "trigger": "onInView",
+              "threshold": 0.15,
+              "replay": true,
+              "enter": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              },
+              "exit": {
+                "opacity": 0,
+                "x": 0,
+                "y": 24,
+                "scale": 1,
+                "rotate": 0,
+                "rotateX": 0,
+                "rotateY": 0,
+                "skewX": 0,
+                "skewY": 0,
+                "transition": {
+                  "type": "tween",
+                  "ease": [
+                    0.2,
+                    0.8,
+                    0.2,
+                    1
+                  ],
+                  "duration": "0.8s",
+                  "delay": "0s",
+                  "stagger": "0s"
+                }
+              }
+            },
+            "gap": "20px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstVBtWQAiuC",
+                "type": "FrameNode",
+                "$originalId": "VBtWQAiuC",
+                "$replicaId": "VFRN02zst",
+                "gap": "18px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstZOmrohuD6",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "ZOmrohuD6",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstF7fclEv7C",
+                        "type": "FrameNode",
+                        "$originalId": "F7fclEv7C",
+                        "$replicaId": "VFRN02zst",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "VFRN02zstt3N7QqTAC",
+                        "type": "RichTextNode",
+                        "$originalId": "t3N7QqTAC",
+                        "$replicaId": "VFRN02zst",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Conheça a equipe",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstt3N7QqTAC:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstt3N7QqTAC:0:0",
+                                "type": "TextRun",
+                                "text": "Conheça a equipe",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstCkIWwdQQe",
+                    "type": "RichTextNode",
+                    "$originalId": "CkIWwdQQe",
+                    "$replicaId": "VFRN02zst",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "maxWidth": "660px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Experiência pronta para gerar resultados.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstCkIWwdQQe:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstCkIWwdQQe:0:0",
+                            "type": "TextRun",
+                            "text": "Experiência pronta para ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:VFRN02zstCkIWwdQQe:0:1",
+                            "type": "TextRun",
+                            "text": "gerar resultados.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstWxHWMpqxt",
+                "type": "FrameNode",
+                "$originalId": "WxHWMpqxt",
+                "$replicaId": "VFRN02zst",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstKRM0uz00e",
+                    "type": "RichTextNode",
+                    "$originalId": "KRM0uz00e",
+                    "$replicaId": "VFRN02zst",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "g8vrV8_v2",
+                    "height": "auto",
+                    "maxWidth": "380px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Nossa equipe reúne estrategistas, operadores, analistas e especialistas setoriais unidos por um objetivo: ajudar empresas a tomar decisões melhores e avançar com confiança.",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstKRM0uz00e:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "g8vrV8_v2",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstKRM0uz00e:0:0",
+                            "type": "TextRun",
+                            "text": "Nossa equipe reúne estrategistas, operadores, analistas e especialistas setoriais unidos por um objetivo: ajudar empresas a tomar decisões melhores e avançar com confiança.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "VFRN02zstDg26khvHs",
+            "type": "FrameNode",
+            "name": "Team List",
+            "$originalId": "Dg26khvHs",
+            "$replicaId": "VFRN02zst",
+            "collectionList": {
+              "collection": "SJuRaGBDM",
+              "repeatedDescendantId": "xGgJUGUiw",
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "a2ahUrLCz",
+                    "providerId": "VFRN02zstDg26khvHs"
+                  },
+                  "direction": "asc"
+                }
+              ],
+              "filters": [
+                {
+                  "variableId": {
+                    "type": "reference",
+                    "id": "P2kFgwKPb",
+                    "providerId": "VFRN02zstDg26khvHs"
+                  },
+                  "transforms": [
+                    {
+                      "name": "equals",
+                      "value": true
+                    }
+                  ]
+                }
+              ],
+              "filtersOperator": "and"
+            },
+            "gap": "12px",
+            "gridAlignment": "start",
+            "gridColumnCount": 1,
+            "gridColumnMinWidth": "50px",
+            "height": "auto",
+            "layout": "grid",
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstxGgJUGUiw",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Team Card",
+                "$originalId": "xGgJUGUiw",
+                "$replicaId": "VFRN02zst",
+                "paginationVariants": null,
+                "component": "e7EHN186b",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__iidSC2nim": {
+                  "type": "reference",
+                  "id": "dFeI5a2RG",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__eocrFktPI": {
+                  "type": "reference",
+                  "id": "e2Byswk7P",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__GAtwKqJFK": {
+                  "type": "reference",
+                  "id": "uaQoNYu_6",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__FKkx6zEhZ": {
+                  "type": "reference",
+                  "id": "JE5K6o3mh",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__LOCxmF1Mz": {
+                  "type": "reference",
+                  "id": "g9DGRfSmp",
+                  "providerId": "Dg26khvHs"
+                },
+                "$control__lrRAi2QRs": "/team",
+                "$control__k1GlyXo4e": {
+                  "from": {
+                    "type": "reference",
+                    "id": "SEkTvvkg1",
+                    "providerId": "Dg26khvHs"
+                  },
+                  "transforms": [
+                    {
+                      "name": "optionToDisplayName"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "VFRN02zstI7vNYOIdf",
+            "type": "FrameNode",
+            "$originalId": "I7vNYOIdf",
+            "$replicaId": "VFRN02zst",
+            "gap": "0px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "center",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstHXSQz7mY6",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Button",
+                "$originalId": "HXSQz7mY6",
+                "$replicaId": "VFRN02zst",
+                "paginationVariants": null,
+                "component": "zQFLIJJh9",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "auto",
+                "$control__variant": "aRC0NCEu6",
+                "$control__bNkEyTSCI": "Conheça Toda a Equipe",
+                "$control__mLChxkvv0": "/team"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "visible": false
+  }
+]

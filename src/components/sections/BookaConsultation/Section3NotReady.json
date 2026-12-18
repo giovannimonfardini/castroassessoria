@@ -1,0 +1,599 @@
+[
+  {
+    "id": "LfS0mPBlU",
+    "type": "FrameNode",
+    "name": "Not Ready",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "dMLT0rxjh",
+        "type": "FrameNode",
+        "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "name": null,
+        "padding": "56px 48px 56px 48px",
+        "position": "relative",
+        "radius": "24px",
+        "stackAlignment": "end",
+        "stackDirection": "horizontal",
+        "stackDistribution": "space-between",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "SizUShFDq",
+            "type": "FrameNode",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "auto",
+            "children": [
+              {
+                "id": "Jeq8n8yLQ",
+                "type": "FrameNode",
+                "name": "Eyebrow",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "RFvXxUdxY",
+                    "type": "FrameNode",
+                    "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "IAlea6BZg",
+                    "type": "RichTextNode",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Ainda não quer agendar?",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:IAlea6BZg:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:IAlea6BZg:0:0",
+                            "type": "TextRun",
+                            "text": "Ainda não quer agendar?",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "hK2NVsVa0",
+                "type": "RichTextNode",
+                "textAlignment": "start",
+                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                "textStylePreset": "pH2qTmRkI",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "h2",
+                "text": "Conheça nossos serviços primeiro.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "word",
+                  "delay": "0.04s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "v:hK2NVsVa0:0",
+                    "type": "TextBlock",
+                    "tag": "h2",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "children": [
+                      {
+                        "id": "v:hK2NVsVa0:0:0",
+                        "type": "TextRun",
+                        "text": "Conheça nossos serviços primeiro.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "CQfVAw7_a",
+            "type": "ComponentInstanceNode",
+            "$componentDisplayName": "Button",
+            "paginationVariants": null,
+            "component": "zQFLIJJh9",
+            "height": "auto",
+            "name": null,
+            "position": "relative",
+            "width": "auto",
+            "$control__variant": "h9wYzz5lo",
+            "$control__bNkEyTSCI": "Explorar Nossos Serviços",
+            "$control__mLChxkvv0": "/services"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MT7N5SWanLfS0mPBlU",
+    "type": "FrameNode",
+    "name": "Not Ready",
+    "$originalId": "LfS0mPBlU",
+    "$replicaId": "MT7N5SWan",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "MT7N5SWandMLT0rxjh",
+        "type": "FrameNode",
+        "$originalId": "dMLT0rxjh",
+        "$replicaId": "MT7N5SWan",
+        "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "name": null,
+        "padding": "40px 28px 40px 28px",
+        "position": "relative",
+        "radius": "24px",
+        "stackAlignment": "end",
+        "stackDirection": "horizontal",
+        "stackDistribution": "space-between",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "MT7N5SWanSizUShFDq",
+            "type": "FrameNode",
+            "$originalId": "SizUShFDq",
+            "$replicaId": "MT7N5SWan",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "auto",
+            "children": [
+              {
+                "id": "MT7N5SWanJeq8n8yLQ",
+                "type": "FrameNode",
+                "name": "Eyebrow",
+                "$originalId": "Jeq8n8yLQ",
+                "$replicaId": "MT7N5SWan",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "MT7N5SWanRFvXxUdxY",
+                    "type": "FrameNode",
+                    "$originalId": "RFvXxUdxY",
+                    "$replicaId": "MT7N5SWan",
+                    "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "MT7N5SWanIAlea6BZg",
+                    "type": "RichTextNode",
+                    "$originalId": "IAlea6BZg",
+                    "$replicaId": "MT7N5SWan",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Ainda não quer agendar?",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:MT7N5SWanIAlea6BZg:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:MT7N5SWanIAlea6BZg:0:0",
+                            "type": "TextRun",
+                            "text": "Ainda não quer agendar?",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "MT7N5SWanhK2NVsVa0",
+                "type": "RichTextNode",
+                "$originalId": "hK2NVsVa0",
+                "$replicaId": "MT7N5SWan",
+                "textAlignment": "start",
+                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                "textStylePreset": "pH2qTmRkI",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "h2",
+                "text": "Conheça nossos serviços primeiro.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "word",
+                  "delay": "0.04s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "v:MT7N5SWanhK2NVsVa0:0",
+                    "type": "TextBlock",
+                    "tag": "h2",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "children": [
+                      {
+                        "id": "v:MT7N5SWanhK2NVsVa0:0:0",
+                        "type": "TextRun",
+                        "text": "Conheça nossos serviços primeiro.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "MT7N5SWanCQfVAw7_a",
+            "type": "ComponentInstanceNode",
+            "$componentDisplayName": "Button",
+            "$originalId": "CQfVAw7_a",
+            "$replicaId": "MT7N5SWan",
+            "paginationVariants": null,
+            "component": "zQFLIJJh9",
+            "height": "auto",
+            "name": null,
+            "position": "relative",
+            "width": "auto",
+            "$control__variant": "h9wYzz5lo",
+            "$control__bNkEyTSCI": "Explorar Nossos Serviços",
+            "$control__mLChxkvv0": "/services"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gHStXB4AmLfS0mPBlU",
+    "type": "FrameNode",
+    "name": "Not Ready",
+    "$originalId": "LfS0mPBlU",
+    "$replicaId": "gHStXB4Am",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 8px 8px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "gHStXB4AmdMLT0rxjh",
+        "type": "FrameNode",
+        "$originalId": "dMLT0rxjh",
+        "$replicaId": "gHStXB4Am",
+        "fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+        "gap": "28px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "name": null,
+        "padding": "32px 20px 32px 20px",
+        "position": "relative",
+        "radius": "18px",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "gHStXB4AmSizUShFDq",
+            "type": "FrameNode",
+            "$originalId": "SizUShFDq",
+            "$replicaId": "gHStXB4Am",
+            "gap": "12px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "gHStXB4AmJeq8n8yLQ",
+                "type": "FrameNode",
+                "name": "Eyebrow",
+                "$originalId": "Jeq8n8yLQ",
+                "$replicaId": "gHStXB4Am",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "auto",
+                "children": [
+                  {
+                    "id": "gHStXB4AmRFvXxUdxY",
+                    "type": "FrameNode",
+                    "$originalId": "RFvXxUdxY",
+                    "$replicaId": "gHStXB4Am",
+                    "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "gHStXB4AmIAlea6BZg",
+                    "type": "RichTextNode",
+                    "$originalId": "IAlea6BZg",
+                    "$replicaId": "gHStXB4Am",
+                    "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Ainda não quer agendar?",
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "v:gHStXB4AmIAlea6BZg:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:gHStXB4AmIAlea6BZg:0:0",
+                            "type": "TextRun",
+                            "text": "Ainda não quer agendar?",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "gHStXB4AmhK2NVsVa0",
+                "type": "RichTextNode",
+                "$originalId": "hK2NVsVa0",
+                "$replicaId": "gHStXB4Am",
+                "textAlignment": "start",
+                "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                "textStylePreset": "pH2qTmRkI",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "h2",
+                "text": "Conheça nossos serviços primeiro.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "word",
+                  "delay": "0.04s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:gHStXB4AmhK2NVsVa0:0",
+                    "type": "TextBlock",
+                    "tag": "h2",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                    "textStylePreset": "pH2qTmRkI",
+                    "children": [
+                      {
+                        "id": "v:gHStXB4AmhK2NVsVa0:0:0",
+                        "type": "TextRun",
+                        "text": "Conheça nossos serviços primeiro.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gHStXB4AmCQfVAw7_a",
+            "type": "ComponentInstanceNode",
+            "$componentDisplayName": "Button",
+            "$originalId": "CQfVAw7_a",
+            "$replicaId": "gHStXB4Am",
+            "paginationVariants": null,
+            "component": "zQFLIJJh9",
+            "height": "auto",
+            "name": null,
+            "position": "relative",
+            "width": "auto",
+            "$control__variant": "h9wYzz5lo",
+            "$control__bNkEyTSCI": "Explorar Nossos Serviços",
+            "$control__mLChxkvv0": "/services"
+          }
+        ]
+      }
+    ]
+  }
+]

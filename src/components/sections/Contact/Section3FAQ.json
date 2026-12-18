@@ -1,0 +1,877 @@
+[
+  {
+    "id": "mw9YTsZAh",
+    "type": "FrameNode",
+    "name": "FAQ",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "MpLR3rO3l",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "Melhh6ujZ",
+            "type": "FrameNode",
+            "gap": "80px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "K5rG3q1LY",
+                "type": "FrameNode",
+                "gap": "22px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "OElN61BCZ",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "hn2UpGTHe",
+                        "type": "FrameNode",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "ulasa8dU1",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Perguntas frequentes",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:ulasa8dU1:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:ulasa8dU1:0:0",
+                                "type": "TextRun",
+                                "text": "Perguntas frequentes",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "b3mYFG7gv",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Perguntas respondidas.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:b3mYFG7gv:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:b3mYFG7gv:0:0",
+                            "type": "TextRun",
+                            "text": "Perguntas ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:b3mYFG7gv:0:1",
+                            "type": "TextRun",
+                            "text": "respondidas.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "otzwNEKgG",
+                "type": "FrameNode",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.3fr",
+                "children": [
+                  {
+                    "id": "Pm0EEepyF",
+                    "type": "FrameNode",
+                    "name": "FAQ List",
+                    "borderBottom": "0px",
+                    "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+                    "borderLeft": "0px",
+                    "borderRight": "0px",
+                    "borderStyle": "solid",
+                    "borderTop": "1px",
+                    "collectionList": {
+                      "collection": "AwOcZVzVN",
+                      "repeatedDescendantId": "enY3_Sl7X",
+                      "sorting": [
+                        {
+                          "variable": {
+                            "type": "reference",
+                            "id": "LJwXC7pdE",
+                            "providerId": "Pm0EEepyF"
+                          },
+                          "direction": "asc"
+                        }
+                      ]
+                    },
+                    "gap": "0px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "enY3_Sl7X",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "FAQ Item",
+                        "paginationVariants": null,
+                        "component": "dwqgJwzYl",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "IYJ024dKS",
+                        "$control__lADPQCMul": {
+                          "type": "reference",
+                          "id": "aBHjrnxbV",
+                          "providerId": "Pm0EEepyF"
+                        },
+                        "$control__zyz8nzAic": {
+                          "type": "reference",
+                          "id": "E1efhfKNm",
+                          "providerId": "Pm0EEepyF"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WAG85q639mw9YTsZAh",
+    "type": "FrameNode",
+    "name": "FAQ",
+    "$originalId": "mw9YTsZAh",
+    "$replicaId": "WAG85q639",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "WAG85q639MpLR3rO3l",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "MpLR3rO3l",
+        "$replicaId": "WAG85q639",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "WAG85q639Melhh6ujZ",
+            "type": "FrameNode",
+            "$originalId": "Melhh6ujZ",
+            "$replicaId": "WAG85q639",
+            "gap": "40px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "WAG85q639K5rG3q1LY",
+                "type": "FrameNode",
+                "$originalId": "K5rG3q1LY",
+                "$replicaId": "WAG85q639",
+                "gap": "22px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "WAG85q639OElN61BCZ",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "OElN61BCZ",
+                    "$replicaId": "WAG85q639",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "WAG85q639hn2UpGTHe",
+                        "type": "FrameNode",
+                        "$originalId": "hn2UpGTHe",
+                        "$replicaId": "WAG85q639",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "WAG85q639ulasa8dU1",
+                        "type": "RichTextNode",
+                        "$originalId": "ulasa8dU1",
+                        "$replicaId": "WAG85q639",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Perguntas frequentes",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:WAG85q639ulasa8dU1:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:WAG85q639ulasa8dU1:0:0",
+                                "type": "TextRun",
+                                "text": "Perguntas frequentes",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "WAG85q639b3mYFG7gv",
+                    "type": "RichTextNode",
+                    "$originalId": "b3mYFG7gv",
+                    "$replicaId": "WAG85q639",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Perguntas respondidas.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:WAG85q639b3mYFG7gv:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:WAG85q639b3mYFG7gv:0:0",
+                            "type": "TextRun",
+                            "text": "Perguntas ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:WAG85q639b3mYFG7gv:0:1",
+                            "type": "TextRun",
+                            "text": "respondidas.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "WAG85q639otzwNEKgG",
+                "type": "FrameNode",
+                "$originalId": "otzwNEKgG",
+                "$replicaId": "WAG85q639",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1.3fr",
+                "children": [
+                  {
+                    "id": "WAG85q639Pm0EEepyF",
+                    "type": "FrameNode",
+                    "name": "FAQ List",
+                    "$originalId": "Pm0EEepyF",
+                    "$replicaId": "WAG85q639",
+                    "borderBottom": "0px",
+                    "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+                    "borderLeft": "0px",
+                    "borderRight": "0px",
+                    "borderStyle": "solid",
+                    "borderTop": "1px",
+                    "collectionList": {
+                      "collection": "AwOcZVzVN",
+                      "repeatedDescendantId": "enY3_Sl7X",
+                      "sorting": [
+                        {
+                          "variable": {
+                            "type": "reference",
+                            "id": "LJwXC7pdE",
+                            "providerId": "WAG85q639Pm0EEepyF"
+                          },
+                          "direction": "asc"
+                        }
+                      ]
+                    },
+                    "gap": "0px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "WAG85q639enY3_Sl7X",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "FAQ Item",
+                        "$originalId": "enY3_Sl7X",
+                        "$replicaId": "WAG85q639",
+                        "paginationVariants": null,
+                        "component": "dwqgJwzYl",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "IYJ024dKS",
+                        "$control__lADPQCMul": {
+                          "type": "reference",
+                          "id": "aBHjrnxbV",
+                          "providerId": "Pm0EEepyF"
+                        },
+                        "$control__zyz8nzAic": {
+                          "type": "reference",
+                          "id": "E1efhfKNm",
+                          "providerId": "Pm0EEepyF"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "JNOYH2Pcumw9YTsZAh",
+    "type": "FrameNode",
+    "name": "FAQ",
+    "$originalId": "mw9YTsZAh",
+    "$replicaId": "JNOYH2Pcu",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "0px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "JNOYH2PcuMpLR3rO3l",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "MpLR3rO3l",
+        "$replicaId": "JNOYH2Pcu",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "JNOYH2PcuMelhh6ujZ",
+            "type": "FrameNode",
+            "$originalId": "Melhh6ujZ",
+            "$replicaId": "JNOYH2Pcu",
+            "gap": "32px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "JNOYH2PcuK5rG3q1LY",
+                "type": "FrameNode",
+                "$originalId": "K5rG3q1LY",
+                "$replicaId": "JNOYH2Pcu",
+                "gap": "22px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "JNOYH2PcuOElN61BCZ",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "OElN61BCZ",
+                    "$replicaId": "JNOYH2Pcu",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "JNOYH2Pcuhn2UpGTHe",
+                        "type": "FrameNode",
+                        "$originalId": "hn2UpGTHe",
+                        "$replicaId": "JNOYH2Pcu",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "JNOYH2Pcuulasa8dU1",
+                        "type": "RichTextNode",
+                        "$originalId": "ulasa8dU1",
+                        "$replicaId": "JNOYH2Pcu",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Perguntas frequentes",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:JNOYH2Pcuulasa8dU1:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:JNOYH2Pcuulasa8dU1:0:0",
+                                "type": "TextRun",
+                                "text": "Perguntas frequentes",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "JNOYH2Pcub3mYFG7gv",
+                    "type": "RichTextNode",
+                    "$originalId": "b3mYFG7gv",
+                    "$replicaId": "JNOYH2Pcu",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Perguntas respondidas.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:JNOYH2Pcub3mYFG7gv:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:JNOYH2Pcub3mYFG7gv:0:0",
+                            "type": "TextRun",
+                            "text": "Perguntas ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:JNOYH2Pcub3mYFG7gv:0:1",
+                            "type": "TextRun",
+                            "text": "respondidas.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "JNOYH2PcuotzwNEKgG",
+                "type": "FrameNode",
+                "$originalId": "otzwNEKgG",
+                "$replicaId": "JNOYH2Pcu",
+                "gap": "0px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "JNOYH2PcuPm0EEepyF",
+                    "type": "FrameNode",
+                    "name": "FAQ List",
+                    "$originalId": "Pm0EEepyF",
+                    "$replicaId": "JNOYH2Pcu",
+                    "borderBottom": "0px",
+                    "borderColor": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+                    "borderLeft": "0px",
+                    "borderRight": "0px",
+                    "borderStyle": "solid",
+                    "borderTop": "1px",
+                    "collectionList": {
+                      "collection": "AwOcZVzVN",
+                      "repeatedDescendantId": "enY3_Sl7X",
+                      "sorting": [
+                        {
+                          "variable": {
+                            "type": "reference",
+                            "id": "LJwXC7pdE",
+                            "providerId": "JNOYH2PcuPm0EEepyF"
+                          },
+                          "direction": "asc"
+                        }
+                      ]
+                    },
+                    "gap": "0px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "JNOYH2PcuenY3_Sl7X",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "FAQ Item",
+                        "$originalId": "enY3_Sl7X",
+                        "$replicaId": "JNOYH2Pcu",
+                        "paginationVariants": null,
+                        "component": "dwqgJwzYl",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "IYJ024dKS",
+                        "$control__lADPQCMul": {
+                          "type": "reference",
+                          "id": "aBHjrnxbV",
+                          "providerId": "Pm0EEepyF"
+                        },
+                        "$control__zyz8nzAic": {
+                          "type": "reference",
+                          "id": "E1efhfKNm",
+                          "providerId": "Pm0EEepyF"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

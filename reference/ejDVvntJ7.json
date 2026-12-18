@@ -1,0 +1,179 @@
+{
+  "id": "ejDVvntJ7",
+  "type": "ComponentNode",
+  "name": "Stat Card",
+  "$variants": [
+    {
+      "id": "wuafTq86k",
+      "name": "Default"
+    }
+  ],
+  "variables": [
+    {
+      "id": "F20q8iLT_",
+      "name": "Number",
+      "type": "string",
+      "initialValue": "01",
+      "optional": false
+    },
+    {
+      "id": "uFxcWOKAP",
+      "name": "Value",
+      "type": "string",
+      "initialValue": "120+",
+      "optional": false
+    },
+    {
+      "id": "gJ9HJolzN",
+      "name": "Label",
+      "type": "string",
+      "initialValue": "Businesses Advised",
+      "optional": false
+    }
+  ],
+  "$control__F20q8iLT_": "01",
+  "$control__uFxcWOKAP": "120+",
+  "$control__gJ9HJolzN": "Empresas Assessoradas",
+  "children": [
+    {
+      "id": "wuafTq86k",
+      "type": "FrameNode",
+      "name": "Default",
+      "$isPrimary": true,
+      "border": "1px solid var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+      "borderBottom": "1px",
+      "borderLeft": "1px",
+      "borderRight": "1px",
+      "borderWidth": "1px",
+      "borderTop": "1px",
+      "fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+      "gap": "14px",
+      "height": "auto",
+      "layout": "stack",
+      "padding": "24px 28px 24px 28px",
+      "radius": "20px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "360px",
+      "children": [
+        {
+          "id": "xl2aWlgAZ",
+          "type": "RichTextNode",
+          "fontName": "LED Dot",
+          "fontStyle": "normal",
+          "fontWeight": 400,
+          "lineHeight": "1em",
+          "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "F20q8iLT_",
+            "providerId": "ejDVvntJ7"
+          },
+          "width": "1fr",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "jYwi5EdVK",
+          "type": "RichTextNode",
+          "textAlignment": "start",
+          "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+          "textStylePreset": "sAtRk_cOd",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "uFxcWOKAP",
+            "providerId": "ejDVvntJ7"
+          },
+          "textEffect": {
+            "threshold": 0.2,
+            "trigger": "onInView",
+            "tokenization": "word",
+            "delay": "0.04s",
+            "style": {
+              "opacity": 0,
+              "x": "0px",
+              "y": "18px",
+              "scale": 1,
+              "rotate": "0deg",
+              "skewX": "0deg",
+              "skewY": "0deg",
+              "blur": "6px",
+              "transition": {
+                "type": "tween",
+                "ease": [
+                  0.2,
+                  0.8,
+                  0.2,
+                  1
+                ],
+                "duration": "0.7s",
+                "delay": "0.05s"
+              }
+            }
+          },
+          "width": "1fr",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "dL6whhDcn",
+          "type": "RichTextNode",
+          "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+          "textStylePreset": "g8vrV8_v2",
+          "height": "auto",
+          "name": null,
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "gJ9HJolzN",
+            "providerId": "ejDVvntJ7"
+          },
+          "width": "1fr",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

@@ -1,0 +1,1827 @@
+[
+  {
+    "id": "zmGKu7bT2",
+    "type": "FrameNode",
+    "name": "Difference",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "8px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "T7uus75wB",
+        "type": "FrameNode",
+        "name": "Stage",
+        "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "overflow": "clip",
+        "padding": "96px 48px 72px 48px",
+        "position": "relative",
+        "radius": "24px",
+        "stackAlignment": "center",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "hBNK9IqUC",
+            "type": "RichTextNode",
+            "name": "Texture",
+            "fontName": "LED Dot",
+            "fontSize": "11px",
+            "fontStyle": "normal",
+            "fontWeight": 400,
+            "letterSpacing": "0.25em",
+            "lineHeight": "1.7em",
+            "textColor": "rgba(255, 255, 255, 0.1)",
+            "height": "auto",
+            "masks": [
+              {
+                "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 65%)",
+                "maskComposite": "add",
+                "maskMode": "luminance",
+                "maskResize": "cover",
+                "maskRepeat": "no-repeat",
+                "maskPosition": "center"
+              }
+            ],
+            "pointerEvents": "none",
+            "position": "absolute",
+            "tag": "p",
+            "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 0 4 2 2 8 6 4 + 8 × + × + + × × 0 4 4 8 × 0 + 2 8 × 8 6 6 2 6 6 2 × 0 8 × 4 4 × + + 6 + 2 6 + 6 × 2 × + × × + 8 + + + 4 × 8 + × + 8 4 + × 4 × 8 × 4 0 × 4 × 0 4 + 6 4 × 0 6 2 6 + 2 + 0 × + + 0 + 6 0 8 × 8 2 0 2 + 8 0 × 8 × 4 × × + 8 8 8 × 2 4 4 + 2 8 × × + 2 8 + × + + 8 × 6 8 × × + 4 + 2 × 4 6 0 4 + 8 6 6 2 9 2 8 + 8 2 6 2 8 2 8 2 + 0 6 6 0 6 0 + 8 2 2 4 6 4 8 8 + 8 + 6 6 × 2 6 + 2 + × × 4 4 × 6 2 8 0 4 8 + 2 + 6 6 4 0 × 2 × × 4 2 4 4 × 0 + × 4 8 8 + 8 6 × 6 2 × 8 2 × 4 4 0 × × 0 6 0 6 8 × 8 × 8 2 8 × 6 0 6 0 + 2 × 6 + 8 6 2 + 6 6 2 2 4 + + × 2 6 8 2 0 + 6 0 × + 4 + + 4 8 8 + 6 4 6 4 8 × 4 0 × 8 2 0 8 0 8 2 6 + 2 8 × + 0 4 8 6 0 + 2 0 + 1 + 6 × 6 4 4 × + 0 8 2 8 × 6 2 0 4 6 4 8 4 4 2 × 8 × 6 4 6 2 8 2 8 6 4 × × 8 + × 4 + 4 × 6 4 8 + 0 4 × + 2 × 4 8 4 0 + 4 6 0 + 0 2 + 0 + 6 2 2 4 8 5 4 6 + × 8 6 + 8 8 + 4 8 0 8 0 + 8 4 8 2 6 2 2 0 4 × 0 4 2 × 0 8 8 2 2 × 6 + 2 + 4 2 8 6 + 4 6 2 6 8 4 × 6 6 8 6 8 + × 8 × + 0 2 8 0 + 2 6 8 8 × 6 + 4 6 6 4 8 2 6 × × 4 4 6 8 8 + 6 4 + 4 0 4 8 + 4 0 8 4 × + 4 8 4 2 + + 4 4 8 6 4 × 6 8 2 × + 8 2 0 6 4 + 4 6 4 × 2 2 × 6 0 6 × 8 0 × + 6 × 8 2 × × 4 8 8 0 × × + 4 × 2 2 0 + 8 2 + 8 0 4 × 0 × 4 1 + × + + 2 × × 6 0 4 6 6 2 0 + 0 8 2 2 6 × 6 6 8 6 8 8 + × 4 0 8 ",
+            "userSelect": "none",
+            "width": "100%",
+            "children": [
+              {
+                "id": "v:hBNK9IqUC:0",
+                "type": "TextBlock",
+                "tag": "p",
+                "fontName": "LED Dot",
+                "fontSize": "11px",
+                "fontStyle": "normal",
+                "fontWeight": 400,
+                "letterSpacing": "0.25em",
+                "lineHeight": "1.7em",
+                "textColor": "rgba(255, 255, 255, 0.1)",
+                "children": [
+                  {
+                    "id": "v:hBNK9IqUC:0:0",
+                    "type": "TextRun",
+                    "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 0 4 2 2 8 6 4 + 8 × + × + + × × 0 4 4 8 × 0 + 2 8 × 8 6 6 2 6 6 2 × 0 8 × 4 4 × + + 6 + 2 6 + 6 × 2 × + × × + 8 + + + 4 × 8 + × + 8 4 + × 4 × 8 × 4 0 × 4 × 0 4 + 6 4 × 0 6 2 6 + 2 + 0 × + + 0 + 6 0 8 × 8 2 0 2 + 8 0 × 8 × 4 × × + 8 8 8 × 2 4 4 + 2 8 × × + 2 8 + × + + 8 × 6 8 × × + 4 + 2 × 4 6 0 4 + 8 6 6 2 9 2 8 + 8 2 6 2 8 2 8 2 + 0 6 6 0 6 0 + 8 2 2 4 6 4 8 8 + 8 + 6 6 × 2 6 + 2 + × × 4 4 × 6 2 8 0 4 8 + 2 + 6 6 4 0 × 2 × × 4 2 4 4 × 0 + × 4 8 8 + 8 6 × 6 2 × 8 2 × 4 4 0 × × 0 6 0 6 8 × 8 × 8 2 8 × 6 0 6 0 + 2 × 6 + 8 6 2 + 6 6 2 2 4 + + × 2 6 8 2 0 + 6 0 × + 4 + + 4 8 8 + 6 4 6 4 8 × 4 0 × 8 2 0 8 0 8 2 6 + 2 8 × + 0 4 8 6 0 + 2 0 + 1 + 6 × 6 4 4 × + 0 8 2 8 × 6 2 0 4 6 4 8 4 4 2 × 8 × 6 4 6 2 8 2 8 6 4 × × 8 + × 4 + 4 × 6 4 8 + 0 4 × + 2 × 4 8 4 0 + 4 6 0 + 0 2 + 0 + 6 2 2 4 8 5 4 6 + × 8 6 + 8 8 + 4 8 0 8 0 + 8 4 8 2 6 2 2 0 4 × 0 4 2 × 0 8 8 2 2 × 6 + 2 + 4 2 8 6 + 4 6 2 6 8 4 × 6 6 8 6 8 + × 8 × + 0 2 8 0 + 2 6 8 8 × 6 + 4 6 6 4 8 2 6 × × 4 4 6 8 8 + 6 4 + 4 0 4 8 + 4 0 8 4 × + 4 8 4 2 + + 4 4 8 6 4 × 6 8 2 × + 8 2 0 6 4 + 4 6 4 × 2 2 × 6 0 6 × 8 0 × + 6 × 8 2 × × 4 8 8 0 × × + 4 × 2 2 0 + 8 2 + 8 0 4 × 0 × 4 1 + × + + 2 × × 6 0 4 6 6 2 0 + 0 8 2 2 6 × 6 6 8 6 8 8 + × 4 0 8 ",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false,
+                    "fontName": "LED Dot",
+                    "fontSize": "11px",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "letterSpacing": "0.25em",
+                    "textColor": "rgba(255, 255, 255, 0.1)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "uId2CH23h",
+            "type": "FrameNode",
+            "gap": "96px",
+            "height": "auto",
+            "layout": "stack",
+            "maxWidth": "1280px",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "zIndex": 1,
+            "children": [
+              {
+                "id": "sec8_headRow_0",
+                "type": "FrameNode",
+                "name": "Header Row",
+                "layout": "stack",
+                "stackDirection": "horizontal",
+                "stackAlignment": "center",
+                "stackDistribution": "space-between",
+                "stackWrapEnabled": false,
+                "gap": "40px",
+                "padding": "0px",
+                "position": "relative",
+                "width": "1fr",
+                "height": "auto",
+                "children": [
+                  {
+                    "id": "zoVhcFif8",
+                    "type": "FrameNode",
+                    "appearEffect": {
+                      "trigger": "onInView",
+                      "threshold": 0.15,
+                      "replay": true,
+                      "enter": {
+                        "opacity": 0,
+                        "x": 0,
+                        "y": 24,
+                        "scale": 1,
+                        "rotate": 0,
+                        "rotateX": 0,
+                        "rotateY": 0,
+                        "skewX": 0,
+                        "skewY": 0,
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.8s",
+                          "delay": "0s",
+                          "stagger": "0s"
+                        }
+                      },
+                      "exit": {
+                        "opacity": 0,
+                        "x": 0,
+                        "y": 24,
+                        "scale": 1,
+                        "rotate": 0,
+                        "rotateX": 0,
+                        "rotateY": 0,
+                        "skewX": 0,
+                        "skewY": 0,
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.8s",
+                          "delay": "0s",
+                          "stagger": "0s"
+                        }
+                      }
+                    },
+                    "gap": "20px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "sEbLVxEYQ",
+                        "type": "FrameNode",
+                        "name": "Eyebrow",
+                        "gap": "8px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "Pn6YiiIFf",
+                            "type": "FrameNode",
+                            "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "height": "6px",
+                            "name": null,
+                            "position": "relative",
+                            "radius": "3px",
+                            "width": "6px"
+                          },
+                          {
+                            "id": "qbI2gcD_U",
+                            "type": "RichTextNode",
+                            "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textStylePreset": "MilSWiIqT",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "tag": "p",
+                            "text": "Benefícios de uma parceria próxima",
+                            "width": "auto",
+                            "children": [
+                              {
+                                "id": "v:qbI2gcD_U:0",
+                                "type": "TextBlock",
+                                "tag": "p",
+                                "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                                "textStylePreset": "MilSWiIqT",
+                                "children": [
+                                  {
+                                    "id": "v:qbI2gcD_U:0:0",
+                                    "type": "TextRun",
+                                    "text": "Benefícios de uma parceria próxima",
+                                    "bold": false,
+                                    "italic": false,
+                                    "inlineCode": false,
+                                    "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "NeFO7Eb8K",
+                        "type": "RichTextNode",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "height": "auto",
+                        "maxWidth": "720px",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "h2",
+                        "text": "O que você ganha ao contar com a Castro.",
+                        "textEffect": {
+                          "threshold": 0.2,
+                          "trigger": "onInView",
+                          "tokenization": "word",
+                          "delay": "0.04s",
+                          "style": {
+                            "opacity": 0,
+                            "x": "0px",
+                            "y": "18px",
+                            "scale": 1,
+                            "rotate": "0deg",
+                            "skewX": "0deg",
+                            "skewY": "0deg",
+                            "blur": "6px",
+                            "transition": {
+                              "type": "tween",
+                              "ease": [
+                                0.2,
+                                0.8,
+                                0.2,
+                                1
+                              ],
+                              "duration": "0.7s",
+                              "delay": "0.05s"
+                            }
+                          }
+                        },
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:NeFO7Eb8K:0",
+                            "type": "TextBlock",
+                            "tag": "h2",
+                            "textAlignment": "start",
+                            "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                            "textStylePreset": "pH2qTmRkI",
+                            "children": [
+                              {
+                                "id": "v:NeFO7Eb8K:0:0",
+                                "type": "TextRun",
+                                "text": "O que você ganha ao contar com a Castro.",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "maxWidth": "560px"
+                  },
+                  {
+                    "id": "sec8_mockup_0",
+                    "type": "FrameNode",
+                    "name": "Dashboard Mockup 3D",
+                    "width": "440px",
+                    "height": "330px",
+                    "position": "relative",
+                    "pointerEvents": "none",
+                    "fill": "url(/images/castro-dashboard-3d.webp) center / cover no-repeat",
+                    "masks": [
+                      {
+                        "mask": "radial-gradient(ellipse 74% 74% at 50% 50%, rgba(0,0,0,1) 58%, rgba(0,0,0,0) 86%)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "LaPZ9KEe_",
+                "type": "FrameNode",
+                "gap": "40px 24px",
+                "gridAlignment": "start",
+                "gridColumnCount": 4,
+                "gridColumnMinWidth": "50px",
+                "gridRowCount": 1,
+                "gridRowHeight": "200px",
+                "gridRowHeightType": "auto",
+                "height": "auto",
+                "layout": "grid",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "sec8_pillar_0_0",
+                    "type": "FrameNode",
+                    "name": "Pillar 1",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_0_0",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_0_0",
+                            "type": "IconNode",
+                            "icon": "ChartBar",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "gEEcbmYUi",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "01",
+                        "$control__tZJiFIw9m": "Decisões com mais clareza",
+                        "$control__t5ivuJCg8": "Informações contábeis organizadas e traduzidas para ajudar você a compreender o momento da empresa e planejar os próximos passos."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sec8_pillar_0_1",
+                    "type": "FrameNode",
+                    "name": "Pillar 2",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_0_1",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_0_1",
+                            "type": "IconNode",
+                            "icon": "Clock",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "Rmlx3W4YX",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "02",
+                        "$control__tZJiFIw9m": "Mais tempo para o seu negócio",
+                        "$control__t5ivuJCg8": "Acompanhamos as rotinas e obrigações da empresa para que sua atenção permaneça onde gera mais valor: na operação e nas decisões."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sec8_pillar_0_2",
+                    "type": "FrameNode",
+                    "name": "Pillar 3",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_0_2",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_0_2",
+                            "type": "IconNode",
+                            "icon": "ShieldCheck",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "CXGGeZiQU",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "03",
+                        "$control__tZJiFIw9m": "Rotina contábil organizada",
+                        "$control__t5ivuJCg8": "Processos, documentos e prazos acompanhados com cuidado para reduzir ruídos e deixar o dia a dia mais previsível."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sec8_pillar_0_3",
+                    "type": "FrameNode",
+                    "name": "Pillar 4",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_0_3",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_0_3",
+                            "type": "IconNode",
+                            "icon": "Handshake",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "ZQshahpcD",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "04",
+                        "$control__tZJiFIw9m": "Parceria próxima de verdade",
+                        "$control__t5ivuJCg8": "Muito além de uma contabilidade em dia: mais organização, clareza e espaço para cuidar do crescimento do seu negócio."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aUJduosaLzmGKu7bT2",
+    "type": "FrameNode",
+    "name": "Difference",
+    "$originalId": "zmGKu7bT2",
+    "$replicaId": "aUJduosaL",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "8px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLT7uus75wB",
+        "type": "FrameNode",
+        "name": "Stage",
+        "$originalId": "T7uus75wB",
+        "$replicaId": "aUJduosaL",
+        "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "overflow": "clip",
+        "padding": "72px 24px 56px 24px",
+        "position": "relative",
+        "radius": "24px",
+        "stackAlignment": "center",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLhBNK9IqUC",
+            "type": "RichTextNode",
+            "name": "Texture",
+            "$originalId": "hBNK9IqUC",
+            "$replicaId": "aUJduosaL",
+            "fontName": "LED Dot",
+            "fontSize": "11px",
+            "fontStyle": "normal",
+            "fontWeight": 400,
+            "letterSpacing": "0.25em",
+            "lineHeight": "1.7em",
+            "textColor": "rgba(255, 255, 255, 0.1)",
+            "height": "auto",
+            "masks": [
+              {
+                "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 65%)",
+                "maskComposite": "add",
+                "maskMode": "luminance",
+                "maskResize": "cover",
+                "maskRepeat": "no-repeat",
+                "maskPosition": "center"
+              }
+            ],
+            "pointerEvents": "none",
+            "position": "absolute",
+            "tag": "p",
+            "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 0 4 2 2 8 6 4 + 8 × + × + + × × 0 4 4 8 × 0 + 2 8 × 8 6 6 2 6 6 2 × 0 8 × 4 4 × + + 6 + 2 6 + 6 × 2 × + × × + 8 + + + 4 × 8 + × + 8 4 + × 4 × 8 × 4 0 × 4 × 0 4 + 6 4 × 0 6 2 6 + 2 + 0 × + + 0 + 6 0 8 × 8 2 0 2 + 8 0 × 8 × 4 × × + 8 8 8 × 2 4 4 + 2 8 × × + 2 8 + × + + 8 × 6 8 × × + 4 + 2 × 4 6 0 4 + 8 6 6 2 9 2 8 + 8 2 6 2 8 2 8 2 + 0 6 6 0 6 0 + 8 2 2 4 6 4 8 8 + 8 + 6 6 × 2 6 + 2 + × × 4 4 × 6 2 8 0 4 8 + 2 + 6 6 4 0 × 2 × × 4 2 4 4 × 0 + × 4 8 8 + 8 6 × 6 2 × 8 2 × 4 4 0 × × 0 6 0 6 8 × 8 × 8 2 8 × 6 0 6 0 + 2 × 6 + 8 6 2 + 6 6 2 2 4 + + × 2 6 8 2 0 + 6 0 × + 4 + + 4 8 8 + 6 4 6 4 8 × 4 0 × 8 2 0 8 0 8 2 6 + 2 8 × + 0 4 8 6 0 + 2 0 + 1 + 6 × 6 4 4 × + 0 8 2 8 × 6 2 0 4 6 4 8 4 4 2 × 8 × 6 4 6 2 8 2 8 6 4 × × 8 + × 4 + 4 × 6 4 8 + 0 4 × + 2 × 4 8 4 0 + 4 6 0 + 0 2 + 0 + 6 2 2 4 8 5 4 6 + × 8 6 + 8 8 + 4 8 0 8 0 + 8 4 8 2 6 2 2 0 4 × 0 4 2 × 0 8 8 2 2 × 6 + 2 + 4 2 8 6 + 4 6 2 6 8 4 × 6 6 8 6 8 + × 8 × + 0 2 8 0 + 2 6 8 8 × 6 + 4 6 6 4 8 2 6 × × 4 4 6 8 8 + 6 4 + 4 0 4 8 + 4 0 8 4 × + 4 8 4 2 + + 4 4 8 6 4 × 6 8 2 × + 8 2 0 6 4 + 4 6 4 × 2 2 × 6 0 6 × 8 0 × + 6 × 8 2 × × 4 8 8 0 × × + 4 × 2 2 0 + 8 2 + 8 0 4 × 0 × 4 1 + × + + 2 × × 6 0 4 6 6 2 0 + 0 8 2 2 6 × 6 6 8 6 8 8 + × 4 0 8 ",
+            "userSelect": "none",
+            "width": "100%",
+            "children": [
+              {
+                "id": "v:aUJduosaLhBNK9IqUC:0",
+                "type": "TextBlock",
+                "tag": "p",
+                "fontName": "LED Dot",
+                "fontSize": "11px",
+                "fontStyle": "normal",
+                "fontWeight": 400,
+                "letterSpacing": "0.25em",
+                "lineHeight": "1.7em",
+                "textColor": "rgba(255, 255, 255, 0.1)",
+                "children": [
+                  {
+                    "id": "v:aUJduosaLhBNK9IqUC:0:0",
+                    "type": "TextRun",
+                    "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 0 4 2 2 8 6 4 + 8 × + × + + × × 0 4 4 8 × 0 + 2 8 × 8 6 6 2 6 6 2 × 0 8 × 4 4 × + + 6 + 2 6 + 6 × 2 × + × × + 8 + + + 4 × 8 + × + 8 4 + × 4 × 8 × 4 0 × 4 × 0 4 + 6 4 × 0 6 2 6 + 2 + 0 × + + 0 + 6 0 8 × 8 2 0 2 + 8 0 × 8 × 4 × × + 8 8 8 × 2 4 4 + 2 8 × × + 2 8 + × + + 8 × 6 8 × × + 4 + 2 × 4 6 0 4 + 8 6 6 2 9 2 8 + 8 2 6 2 8 2 8 2 + 0 6 6 0 6 0 + 8 2 2 4 6 4 8 8 + 8 + 6 6 × 2 6 + 2 + × × 4 4 × 6 2 8 0 4 8 + 2 + 6 6 4 0 × 2 × × 4 2 4 4 × 0 + × 4 8 8 + 8 6 × 6 2 × 8 2 × 4 4 0 × × 0 6 0 6 8 × 8 × 8 2 8 × 6 0 6 0 + 2 × 6 + 8 6 2 + 6 6 2 2 4 + + × 2 6 8 2 0 + 6 0 × + 4 + + 4 8 8 + 6 4 6 4 8 × 4 0 × 8 2 0 8 0 8 2 6 + 2 8 × + 0 4 8 6 0 + 2 0 + 1 + 6 × 6 4 4 × + 0 8 2 8 × 6 2 0 4 6 4 8 4 4 2 × 8 × 6 4 6 2 8 2 8 6 4 × × 8 + × 4 + 4 × 6 4 8 + 0 4 × + 2 × 4 8 4 0 + 4 6 0 + 0 2 + 0 + 6 2 2 4 8 5 4 6 + × 8 6 + 8 8 + 4 8 0 8 0 + 8 4 8 2 6 2 2 0 4 × 0 4 2 × 0 8 8 2 2 × 6 + 2 + 4 2 8 6 + 4 6 2 6 8 4 × 6 6 8 6 8 + × 8 × + 0 2 8 0 + 2 6 8 8 × 6 + 4 6 6 4 8 2 6 × × 4 4 6 8 8 + 6 4 + 4 0 4 8 + 4 0 8 4 × + 4 8 4 2 + + 4 4 8 6 4 × 6 8 2 × + 8 2 0 6 4 + 4 6 4 × 2 2 × 6 0 6 × 8 0 × + 6 × 8 2 × × 4 8 8 0 × × + 4 × 2 2 0 + 8 2 + 8 0 4 × 0 × 4 1 + × + + 2 × × 6 0 4 6 6 2 0 + 0 8 2 2 6 × 6 6 8 6 8 8 + × 4 0 8 ",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false,
+                    "fontName": "LED Dot",
+                    "fontSize": "11px",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "letterSpacing": "0.25em",
+                    "textColor": "rgba(255, 255, 255, 0.1)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aUJduosaLuId2CH23h",
+            "type": "FrameNode",
+            "$originalId": "uId2CH23h",
+            "$replicaId": "aUJduosaL",
+            "gap": "96px",
+            "height": "auto",
+            "layout": "stack",
+            "maxWidth": "1280px",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "zIndex": 1,
+            "children": [
+              {
+                "id": "sec8_headRow_1",
+                "type": "FrameNode",
+                "name": "Header Row",
+                "layout": "stack",
+                "stackDirection": "horizontal",
+                "stackAlignment": "center",
+                "stackDistribution": "space-between",
+                "stackWrapEnabled": false,
+                "gap": "40px",
+                "padding": "0px",
+                "position": "relative",
+                "width": "1fr",
+                "height": "auto",
+                "children": [
+                  {
+                    "id": "aUJduosaLzoVhcFif8",
+                    "type": "FrameNode",
+                    "$originalId": "zoVhcFif8",
+                    "$replicaId": "aUJduosaL",
+                    "appearEffect": {
+                      "trigger": "onInView",
+                      "threshold": 0.15,
+                      "replay": true,
+                      "enter": {
+                        "opacity": 0,
+                        "x": 0,
+                        "y": 24,
+                        "scale": 1,
+                        "rotate": 0,
+                        "rotateX": 0,
+                        "rotateY": 0,
+                        "skewX": 0,
+                        "skewY": 0,
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.8s",
+                          "delay": "0s",
+                          "stagger": "0s"
+                        }
+                      },
+                      "exit": {
+                        "opacity": 0,
+                        "x": 0,
+                        "y": 24,
+                        "scale": 1,
+                        "rotate": 0,
+                        "rotateX": 0,
+                        "rotateY": 0,
+                        "skewX": 0,
+                        "skewY": 0,
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.8s",
+                          "delay": "0s",
+                          "stagger": "0s"
+                        }
+                      }
+                    },
+                    "gap": "20px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "aUJduosaLsEbLVxEYQ",
+                        "type": "FrameNode",
+                        "name": "Eyebrow",
+                        "$originalId": "sEbLVxEYQ",
+                        "$replicaId": "aUJduosaL",
+                        "gap": "8px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "aUJduosaLPn6YiiIFf",
+                            "type": "FrameNode",
+                            "$originalId": "Pn6YiiIFf",
+                            "$replicaId": "aUJduosaL",
+                            "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "height": "6px",
+                            "name": null,
+                            "position": "relative",
+                            "radius": "3px",
+                            "width": "6px"
+                          },
+                          {
+                            "id": "aUJduosaLqbI2gcD_U",
+                            "type": "RichTextNode",
+                            "$originalId": "qbI2gcD_U",
+                            "$replicaId": "aUJduosaL",
+                            "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textStylePreset": "MilSWiIqT",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "tag": "p",
+                            "text": "Benefícios de uma parceria próxima",
+                            "width": "auto",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLqbI2gcD_U:0",
+                                "type": "TextBlock",
+                                "tag": "p",
+                                "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                                "textStylePreset": "MilSWiIqT",
+                                "children": [
+                                  {
+                                    "id": "v:aUJduosaLqbI2gcD_U:0:0",
+                                    "type": "TextRun",
+                                    "text": "Benefícios de uma parceria próxima",
+                                    "bold": false,
+                                    "italic": false,
+                                    "inlineCode": false,
+                                    "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "aUJduosaLNeFO7Eb8K",
+                        "type": "RichTextNode",
+                        "$originalId": "NeFO7Eb8K",
+                        "$replicaId": "aUJduosaL",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "height": "auto",
+                        "maxWidth": "720px",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "h2",
+                        "text": "O que você ganha ao contar com a Castro.",
+                        "textEffect": {
+                          "threshold": 0.2,
+                          "trigger": "onInView",
+                          "tokenization": "word",
+                          "delay": "0.04s",
+                          "style": {
+                            "opacity": 0,
+                            "x": "0px",
+                            "y": "18px",
+                            "scale": 1,
+                            "rotate": "0deg",
+                            "skewX": "0deg",
+                            "skewY": "0deg",
+                            "blur": "6px",
+                            "transition": {
+                              "type": "tween",
+                              "ease": [
+                                0.2,
+                                0.8,
+                                0.2,
+                                1
+                              ],
+                              "duration": "0.7s",
+                              "delay": "0.05s"
+                            }
+                          }
+                        },
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLNeFO7Eb8K:0",
+                            "type": "TextBlock",
+                            "tag": "h2",
+                            "textAlignment": "start",
+                            "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                            "textStylePreset": "pH2qTmRkI",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLNeFO7Eb8K:0:0",
+                                "type": "TextRun",
+                                "text": "O que você ganha ao contar com a Castro.",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "maxWidth": "400px"
+                  },
+                  {
+                    "id": "sec8_mockup_1",
+                    "type": "FrameNode",
+                    "name": "Dashboard Mockup 3D",
+                    "width": "300px",
+                    "height": "225px",
+                    "position": "relative",
+                    "pointerEvents": "none",
+                    "fill": "url(/images/castro-dashboard-3d.webp) center / cover no-repeat",
+                    "masks": [
+                      {
+                        "mask": "radial-gradient(ellipse 74% 74% at 50% 50%, rgba(0,0,0,1) 58%, rgba(0,0,0,0) 86%)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLLaPZ9KEe_",
+                "type": "FrameNode",
+                "$originalId": "LaPZ9KEe_",
+                "$replicaId": "aUJduosaL",
+                "gap": "40px 24px",
+                "gridAlignment": "start",
+                "gridColumnCount": 2,
+                "gridColumnMinWidth": "50px",
+                "gridRowCount": 1,
+                "gridRowHeight": "200px",
+                "gridRowHeightType": "auto",
+                "height": "auto",
+                "layout": "grid",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "sec8_pillar_1_0",
+                    "type": "FrameNode",
+                    "name": "Pillar 1",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_1_0",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_1_0",
+                            "type": "IconNode",
+                            "icon": "ChartBar",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "aUJduosaLgEEcbmYUi",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "$originalId": "gEEcbmYUi",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "01",
+                        "$control__tZJiFIw9m": "Decisões com mais clareza",
+                        "$control__t5ivuJCg8": "Informações contábeis organizadas e traduzidas para ajudar você a compreender o momento da empresa e planejar os próximos passos."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sec8_pillar_1_1",
+                    "type": "FrameNode",
+                    "name": "Pillar 2",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_1_1",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_1_1",
+                            "type": "IconNode",
+                            "icon": "Clock",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "aUJduosaLRmlx3W4YX",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "$originalId": "Rmlx3W4YX",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "02",
+                        "$control__tZJiFIw9m": "Mais tempo para o seu negócio",
+                        "$control__t5ivuJCg8": "Acompanhamos as rotinas e obrigações da empresa para que sua atenção permaneça onde gera mais valor: na operação e nas decisões."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sec8_pillar_1_2",
+                    "type": "FrameNode",
+                    "name": "Pillar 3",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_1_2",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_1_2",
+                            "type": "IconNode",
+                            "icon": "ShieldCheck",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "aUJduosaLCXGGeZiQU",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "$originalId": "CXGGeZiQU",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "03",
+                        "$control__tZJiFIw9m": "Rotina contábil organizada",
+                        "$control__t5ivuJCg8": "Processos, documentos e prazos acompanhados com cuidado para reduzir ruídos e deixar o dia a dia mais previsível."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sec8_pillar_1_3",
+                    "type": "FrameNode",
+                    "name": "Pillar 4",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_1_3",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_1_3",
+                            "type": "IconNode",
+                            "icon": "Handshake",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "aUJduosaLZQshahpcD",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "$originalId": "ZQshahpcD",
+                        "$replicaId": "aUJduosaL",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "04",
+                        "$control__tZJiFIw9m": "Parceria próxima de verdade",
+                        "$control__t5ivuJCg8": "Muito além de uma contabilidade em dia: mais organização, clareza e espaço para cuidar do crescimento do seu negócio."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VFRN02zstzmGKu7bT2",
+    "type": "FrameNode",
+    "name": "Difference",
+    "$originalId": "zmGKu7bT2",
+    "$replicaId": "VFRN02zst",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "8px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zstT7uus75wB",
+        "type": "FrameNode",
+        "name": "Stage",
+        "$originalId": "T7uus75wB",
+        "$replicaId": "VFRN02zst",
+        "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+        "gap": "0px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1424px",
+        "overflow": "clip",
+        "padding": "56px 12px 40px 12px",
+        "position": "relative",
+        "radius": "18px",
+        "stackAlignment": "center",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zsthBNK9IqUC",
+            "type": "RichTextNode",
+            "name": "Texture",
+            "$originalId": "hBNK9IqUC",
+            "$replicaId": "VFRN02zst",
+            "fontName": "LED Dot",
+            "fontSize": "11px",
+            "fontStyle": "normal",
+            "fontWeight": 400,
+            "letterSpacing": "0.25em",
+            "lineHeight": "1.7em",
+            "textColor": "rgba(255, 255, 255, 0.1)",
+            "height": "auto",
+            "masks": [
+              {
+                "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 65%)",
+                "maskComposite": "add",
+                "maskMode": "luminance",
+                "maskResize": "cover",
+                "maskRepeat": "no-repeat",
+                "maskPosition": "center"
+              }
+            ],
+            "pointerEvents": "none",
+            "position": "absolute",
+            "tag": "p",
+            "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 0 4 2 2 8 6 4 + 8 × + × + + × × 0 4 4 8 × 0 + 2 8 × 8 6 6 2 6 6 2 × 0 8 × 4 4 × + + 6 + 2 6 + 6 × 2 × + × × + 8 + + + 4 × 8 + × + 8 4 + × 4 × 8 × 4 0 × 4 × 0 4 + 6 4 × 0 6 2 6 + 2 + 0 × + + 0 + 6 0 8 × 8 2 0 2 + 8 0 × 8 × 4 × × + 8 8 8 × 2 4 4 + 2 8 × × + 2 8 + × + + 8 × 6 8 × × + 4 + 2 × 4 6 0 4 + 8 6 6 2 9 2 8 + 8 2 6 2 8 2 8 2 + 0 6 6 0 6 0 + 8 2 2 4 6 4 8 8 + 8 + 6 6 × 2 6 + 2 + × × 4 4 × 6 2 8 0 4 8 + 2 + 6 6 4 0 × 2 × × 4 2 4 4 × 0 + × 4 8 8 + 8 6 × 6 2 × 8 2 × 4 4 0 × × 0 6 0 6 8 × 8 × 8 2 8 × 6 0 6 0 + 2 × 6 + 8 6 2 + 6 6 2 2 4 + + × 2 6 8 2 0 + 6 0 × + 4 + + 4 8 8 + 6 4 6 4 8 × 4 0 × 8 2 0 8 0 8 2 6 + 2 8 × + 0 4 8 6 0 + 2 0 + 1 + 6 × 6 4 4 × + 0 8 2 8 × 6 2 0 4 6 4 8 4 4 2 × 8 × 6 4 6 2 8 2 8 6 4 × × 8 + × 4 + 4 × 6 4 8 + 0 4 × + 2 × 4 8 4 0 + 4 6 0 + 0 2 + 0 + 6 2 2 4 8 5 4 6 + × 8 6 + 8 8 + 4 8 0 8 0 + 8 4 8 2 6 2 2 0 4 × 0 4 2 × 0 8 8 2 2 × 6 + 2 + 4 2 8 6 + 4 6 2 6 8 4 × 6 6 8 6 8 + × 8 × + 0 2 8 0 + 2 6 8 8 × 6 + 4 6 6 4 8 2 6 × × 4 4 6 8 8 + 6 4 + 4 0 4 8 + 4 0 8 4 × + 4 8 4 2 + + 4 4 8 6 4 × 6 8 2 × + 8 2 0 6 4 + 4 6 4 × 2 2 × 6 0 6 × 8 0 × + 6 × 8 2 × × 4 8 8 0 × × + 4 × 2 2 0 + 8 2 + 8 0 4 × 0 × 4 1 + × + + 2 × × 6 0 4 6 6 2 0 + 0 8 2 2 6 × 6 6 8 6 8 8 + × 4 0 8 ",
+            "userSelect": "none",
+            "width": "100%",
+            "children": [
+              {
+                "id": "v:VFRN02zsthBNK9IqUC:0",
+                "type": "TextBlock",
+                "tag": "p",
+                "fontName": "LED Dot",
+                "fontSize": "11px",
+                "fontStyle": "normal",
+                "fontWeight": 400,
+                "letterSpacing": "0.25em",
+                "lineHeight": "1.7em",
+                "textColor": "rgba(255, 255, 255, 0.1)",
+                "children": [
+                  {
+                    "id": "v:VFRN02zsthBNK9IqUC:0:0",
+                    "type": "TextRun",
+                    "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 0 4 2 2 8 6 4 + 8 × + × + + × × 0 4 4 8 × 0 + 2 8 × 8 6 6 2 6 6 2 × 0 8 × 4 4 × + + 6 + 2 6 + 6 × 2 × + × × + 8 + + + 4 × 8 + × + 8 4 + × 4 × 8 × 4 0 × 4 × 0 4 + 6 4 × 0 6 2 6 + 2 + 0 × + + 0 + 6 0 8 × 8 2 0 2 + 8 0 × 8 × 4 × × + 8 8 8 × 2 4 4 + 2 8 × × + 2 8 + × + + 8 × 6 8 × × + 4 + 2 × 4 6 0 4 + 8 6 6 2 9 2 8 + 8 2 6 2 8 2 8 2 + 0 6 6 0 6 0 + 8 2 2 4 6 4 8 8 + 8 + 6 6 × 2 6 + 2 + × × 4 4 × 6 2 8 0 4 8 + 2 + 6 6 4 0 × 2 × × 4 2 4 4 × 0 + × 4 8 8 + 8 6 × 6 2 × 8 2 × 4 4 0 × × 0 6 0 6 8 × 8 × 8 2 8 × 6 0 6 0 + 2 × 6 + 8 6 2 + 6 6 2 2 4 + + × 2 6 8 2 0 + 6 0 × + 4 + + 4 8 8 + 6 4 6 4 8 × 4 0 × 8 2 0 8 0 8 2 6 + 2 8 × + 0 4 8 6 0 + 2 0 + 1 + 6 × 6 4 4 × + 0 8 2 8 × 6 2 0 4 6 4 8 4 4 2 × 8 × 6 4 6 2 8 2 8 6 4 × × 8 + × 4 + 4 × 6 4 8 + 0 4 × + 2 × 4 8 4 0 + 4 6 0 + 0 2 + 0 + 6 2 2 4 8 5 4 6 + × 8 6 + 8 8 + 4 8 0 8 0 + 8 4 8 2 6 2 2 0 4 × 0 4 2 × 0 8 8 2 2 × 6 + 2 + 4 2 8 6 + 4 6 2 6 8 4 × 6 6 8 6 8 + × 8 × + 0 2 8 0 + 2 6 8 8 × 6 + 4 6 6 4 8 2 6 × × 4 4 6 8 8 + 6 4 + 4 0 4 8 + 4 0 8 4 × + 4 8 4 2 + + 4 4 8 6 4 × 6 8 2 × + 8 2 0 6 4 + 4 6 4 × 2 2 × 6 0 6 × 8 0 × + 6 × 8 2 × × 4 8 8 0 × × + 4 × 2 2 0 + 8 2 + 8 0 4 × 0 × 4 1 + × + + 2 × × 6 0 4 6 6 2 0 + 0 8 2 2 6 × 6 6 8 6 8 8 + × 4 0 8 ",
+                    "bold": false,
+                    "italic": false,
+                    "inlineCode": false,
+                    "fontName": "LED Dot",
+                    "fontSize": "11px",
+                    "fontStyle": "normal",
+                    "fontWeight": 400,
+                    "letterSpacing": "0.25em",
+                    "textColor": "rgba(255, 255, 255, 0.1)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "VFRN02zstuId2CH23h",
+            "type": "FrameNode",
+            "$originalId": "uId2CH23h",
+            "$replicaId": "VFRN02zst",
+            "gap": "48px",
+            "height": "auto",
+            "layout": "stack",
+            "maxWidth": "1280px",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "zIndex": 1,
+            "children": [
+              {
+                "id": "sec8_headRow_2",
+                "type": "FrameNode",
+                "name": "Header Row",
+                "layout": "stack",
+                "stackDirection": "vertical",
+                "stackAlignment": "center",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "gap": "28px",
+                "padding": "0px",
+                "position": "relative",
+                "width": "1fr",
+                "height": "auto",
+                "children": [
+                  {
+                    "id": "VFRN02zstzoVhcFif8",
+                    "type": "FrameNode",
+                    "$originalId": "zoVhcFif8",
+                    "$replicaId": "VFRN02zst",
+                    "appearEffect": {
+                      "trigger": "onInView",
+                      "threshold": 0.15,
+                      "replay": true,
+                      "enter": {
+                        "opacity": 0,
+                        "x": 0,
+                        "y": 24,
+                        "scale": 1,
+                        "rotate": 0,
+                        "rotateX": 0,
+                        "rotateY": 0,
+                        "skewX": 0,
+                        "skewY": 0,
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.8s",
+                          "delay": "0s",
+                          "stagger": "0s"
+                        }
+                      },
+                      "exit": {
+                        "opacity": 0,
+                        "x": 0,
+                        "y": 24,
+                        "scale": 1,
+                        "rotate": 0,
+                        "rotateX": 0,
+                        "rotateY": 0,
+                        "skewX": 0,
+                        "skewY": 0,
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.8s",
+                          "delay": "0s",
+                          "stagger": "0s"
+                        }
+                      }
+                    },
+                    "gap": "20px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "name": null,
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "start",
+                    "stackDirection": "vertical",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "VFRN02zstsEbLVxEYQ",
+                        "type": "FrameNode",
+                        "name": "Eyebrow",
+                        "$originalId": "sEbLVxEYQ",
+                        "$replicaId": "VFRN02zst",
+                        "gap": "8px",
+                        "height": "auto",
+                        "layout": "stack",
+                        "padding": "0px",
+                        "position": "relative",
+                        "stackAlignment": "center",
+                        "stackDirection": "horizontal",
+                        "stackDistribution": "start",
+                        "stackWrapEnabled": false,
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "VFRN02zstPn6YiiIFf",
+                            "type": "FrameNode",
+                            "$originalId": "Pn6YiiIFf",
+                            "$replicaId": "VFRN02zst",
+                            "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "height": "6px",
+                            "name": null,
+                            "position": "relative",
+                            "radius": "3px",
+                            "width": "6px"
+                          },
+                          {
+                            "id": "VFRN02zstqbI2gcD_U",
+                            "type": "RichTextNode",
+                            "$originalId": "qbI2gcD_U",
+                            "$replicaId": "VFRN02zst",
+                            "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textStylePreset": "MilSWiIqT",
+                            "height": "auto",
+                            "name": null,
+                            "position": "relative",
+                            "tag": "p",
+                            "text": "Benefícios de uma parceria próxima",
+                            "width": "auto",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstqbI2gcD_U:0",
+                                "type": "TextBlock",
+                                "tag": "p",
+                                "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                                "textStylePreset": "MilSWiIqT",
+                                "children": [
+                                  {
+                                    "id": "v:VFRN02zstqbI2gcD_U:0:0",
+                                    "type": "TextRun",
+                                    "text": "Benefícios de uma parceria próxima",
+                                    "bold": false,
+                                    "italic": false,
+                                    "inlineCode": false,
+                                    "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "VFRN02zstNeFO7Eb8K",
+                        "type": "RichTextNode",
+                        "$originalId": "NeFO7Eb8K",
+                        "$replicaId": "VFRN02zst",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "height": "auto",
+                        "maxWidth": "720px",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "h2",
+                        "text": "O que você ganha ao contar com a Castro.",
+                        "textEffect": {
+                          "threshold": 0.2,
+                          "trigger": "onInView",
+                          "tokenization": "word",
+                          "delay": "0.04s",
+                          "style": {
+                            "opacity": 0,
+                            "x": "0px",
+                            "y": "18px",
+                            "scale": 1,
+                            "rotate": "0deg",
+                            "skewX": "0deg",
+                            "skewY": "0deg",
+                            "blur": "6px",
+                            "transition": {
+                              "type": "tween",
+                              "ease": [
+                                0.2,
+                                0.8,
+                                0.2,
+                                1
+                              ],
+                              "duration": "0.7s",
+                              "delay": "0.05s"
+                            }
+                          }
+                        },
+                        "width": "1fr",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstNeFO7Eb8K:0",
+                            "type": "TextBlock",
+                            "tag": "h2",
+                            "textAlignment": "start",
+                            "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                            "textStylePreset": "pH2qTmRkI",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstNeFO7Eb8K:0:0",
+                                "type": "TextRun",
+                                "text": "O que você ganha ao contar com a Castro.",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "maxWidth": "100%"
+                  },
+                  {
+                    "id": "sec8_mockup_2",
+                    "type": "FrameNode",
+                    "name": "Dashboard Mockup 3D",
+                    "width": "100%",
+                    "height": "240px",
+                    "maxWidth": "320px",
+                    "position": "relative",
+                    "pointerEvents": "none",
+                    "fill": "url(/images/castro-dashboard-3d.webp) center / cover no-repeat",
+                    "masks": [
+                      {
+                        "mask": "radial-gradient(ellipse 74% 74% at 50% 50%, rgba(0,0,0,1) 58%, rgba(0,0,0,0) 86%)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstLaPZ9KEe_",
+                "type": "FrameNode",
+                "$originalId": "LaPZ9KEe_",
+                "$replicaId": "VFRN02zst",
+                "gap": "28px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "sec8_pillar_2_0",
+                    "type": "FrameNode",
+                    "name": "Pillar 1",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_2_0",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_2_0",
+                            "type": "IconNode",
+                            "icon": "ChartBar",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "VFRN02zstgEEcbmYUi",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "$originalId": "gEEcbmYUi",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "01",
+                        "$control__tZJiFIw9m": "Decisões com mais clareza",
+                        "$control__t5ivuJCg8": "Informações contábeis organizadas e traduzidas para ajudar você a compreender o momento da empresa e planejar os próximos passos."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sec8_pillar_2_1",
+                    "type": "FrameNode",
+                    "name": "Pillar 2",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_2_1",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_2_1",
+                            "type": "IconNode",
+                            "icon": "Clock",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "VFRN02zstRmlx3W4YX",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "$originalId": "Rmlx3W4YX",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "02",
+                        "$control__tZJiFIw9m": "Mais tempo para o seu negócio",
+                        "$control__t5ivuJCg8": "Acompanhamos as rotinas e obrigações da empresa para que sua atenção permaneça onde gera mais valor: na operação e nas decisões."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sec8_pillar_2_2",
+                    "type": "FrameNode",
+                    "name": "Pillar 3",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_2_2",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_2_2",
+                            "type": "IconNode",
+                            "icon": "ShieldCheck",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "VFRN02zstCXGGeZiQU",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "$originalId": "CXGGeZiQU",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "03",
+                        "$control__tZJiFIw9m": "Rotina contábil organizada",
+                        "$control__t5ivuJCg8": "Processos, documentos e prazos acompanhados com cuidado para reduzir ruídos e deixar o dia a dia mais previsível."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sec8_pillar_2_3",
+                    "type": "FrameNode",
+                    "name": "Pillar 4",
+                    "layout": "stack",
+                    "stackDirection": "vertical",
+                    "stackAlignment": "start",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "gap": "16px",
+                    "padding": "0px",
+                    "position": "relative",
+                    "width": "1fr",
+                    "height": "auto",
+                    "children": [
+                      {
+                        "id": "sec8_badge_2_3",
+                        "type": "FrameNode",
+                        "name": "Icon Badge",
+                        "layout": "stack",
+                        "stackDirection": "horizontal",
+                        "stackAlignment": "center",
+                        "stackDistribution": "center",
+                        "width": "38px",
+                        "height": "38px",
+                        "radius": "10px",
+                        "fill": "rgba(24, 153, 98, 0.14)",
+                        "border": "1px solid rgba(24, 153, 98, 0.34)",
+                        "position": "relative",
+                        "children": [
+                          {
+                            "id": "sec8_icon_2_3",
+                            "type": "IconNode",
+                            "icon": "Handshake",
+                            "width": "18px",
+                            "height": "18px",
+                            "position": "relative",
+                            "$control__ezTt3ayMo": "rgb(24, 153, 98)"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "VFRN02zstZQshahpcD",
+                        "type": "ComponentInstanceNode",
+                        "$componentDisplayName": "Feature Item",
+                        "$originalId": "ZQshahpcD",
+                        "$replicaId": "VFRN02zst",
+                        "paginationVariants": null,
+                        "component": "EdeCrwGpM",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "width": "1fr",
+                        "$control__variant": "W1bRdUMx2",
+                        "$control__P7Pw6JbSE": "04",
+                        "$control__tZJiFIw9m": "Parceria próxima de verdade",
+                        "$control__t5ivuJCg8": "Muito além de uma contabilidade em dia: mais organização, clareza e espaço para cuidar do crescimento do seu negócio."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

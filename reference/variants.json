@@ -1,0 +1,879 @@
+[
+  {
+    "name": "Button",
+    "id": "zQFLIJJh9",
+    "primary": "Light",
+    "variants": [
+      {
+        "name": "Light",
+        "id": "dBua6WgpV",
+        "changes": {}
+      },
+      {
+        "name": "Dark",
+        "id": "h9wYzz5lo",
+        "changes": {
+          "name": "Dark",
+          "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+          "children.0.fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.0.children.0.$control__ezTt3ayMo": "rgb(38,38,38)",
+          "children.1.textAlignment": "start",
+          "children.1.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+        }
+      },
+      {
+        "name": "Outline",
+        "id": "aRC0NCEu6",
+        "changes": {
+          "name": "Outline",
+          "border": "1px solid var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+          "borderBottom": "1px",
+          "borderLeft": "1px",
+          "borderRight": "1px",
+          "borderWidth": "1px",
+          "borderTop": "1px"
+        }
+      },
+      {
+        "name": "Glass",
+        "id": "e6s_T0ucQ",
+        "changes": {
+          "name": "Glass",
+          "backgroundBlur": "14px",
+          "fill": "rgba(255,255,255,0.16)",
+          "children.0.fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.0.children.0.$control__ezTt3ayMo": "rgb(38,38,38)",
+          "children.1.textAlignment": "start",
+          "children.1.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+        }
+      },
+      {
+        "name": "Light",
+        "id": "lIrTlVMEV",
+        "changes": {
+          "gesture": "hover",
+          "children.0.fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+        }
+      },
+      {
+        "name": "Dark",
+        "id": "ugZB6EYtu",
+        "changes": {
+          "name": "Dark",
+          "gesture": "hover",
+          "fill": "var(--token-f12c44f8-0b15-4c04-abb8-2c6b4566e46a)",
+          "children.0.fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+          "children.0.children.0.$control__ezTt3ayMo": "rgb(38,38,38)",
+          "children.1.textAlignment": "start",
+          "children.1.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+        }
+      },
+      {
+        "name": "Outline",
+        "id": "of58ET8oG",
+        "changes": {
+          "name": "Outline",
+          "gesture": "hover",
+          "border": "1px solid var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)",
+          "borderBottom": "1px",
+          "borderLeft": "1px",
+          "borderRight": "1px",
+          "borderWidth": "1px",
+          "borderTop": "1px",
+          "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+          "children.0.fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+        }
+      },
+      {
+        "name": "Glass",
+        "id": "sxYdQy3wn",
+        "changes": {
+          "name": "Glass",
+          "gesture": "hover",
+          "backgroundBlur": "14px",
+          "fill": "rgba(255,255,255,0.28)",
+          "children.0.fill": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.0.children.0.$control__ezTt3ayMo": "rgb(38,38,38)",
+          "children.1.textAlignment": "start",
+          "children.1.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+        }
+      }
+    ]
+  },
+  {
+    "name": "FAQ Item",
+    "id": "dwqgJwzYl",
+    "primary": "Open",
+    "variants": [
+      {
+        "name": "Open",
+        "id": "VxH9O9wYp",
+        "changes": {}
+      },
+      {
+        "name": "Closed",
+        "id": "IYJ024dKS",
+        "changes": {
+          "name": "Closed",
+          "children.0.children.1.fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+          "children.0.children.1.children.0.icon": "Plus",
+          "children.0.children.1.children.0.$control__ezTt3ayMo": "rgb(38,38,38)",
+          "children.1.visible": false
+        }
+      }
+    ]
+  },
+  {
+    "name": "Filter Tab",
+    "id": "tLDDdMDgS",
+    "primary": "Default",
+    "variants": [
+      {
+        "name": "Default",
+        "id": "wovPQSbUB",
+        "changes": {}
+      },
+      {
+        "name": "Active",
+        "id": "HjwvpAXNj",
+        "changes": {
+          "name": "Active",
+          "boxShadows.0": "0px 6px 16px 0px rgba(14,14,16,0.18)",
+          "fill": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+          "children.0.textAlignment": "start",
+          "children.0.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+        }
+      },
+      {
+        "name": "Default",
+        "id": "Hjmnd1YEj",
+        "changes": {
+          "gesture": "hover",
+          "fill": "var(--token-e2aa2e39-29d4-4745-874a-00ebfbe0d895)"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Submit Button",
+    "id": "bbwJTj5ne",
+    "primary": "Default",
+    "variants": [
+      {
+        "name": "Default",
+        "id": "xYRCJgrx1",
+        "changes": {}
+      },
+      {
+        "name": "Pending",
+        "id": "FzHXMTnF0",
+        "changes": {
+          "name": "Pending",
+          "opacity": 0.7,
+          "children.0.children.0.icon": "Clock",
+          "children.1.text": "Sending…",
+          "children.1.children.0.type": "TextBlock",
+          "children.1.children.0.tag": "p",
+          "children.1.children.0.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.1.children.0.children.0.type": "TextRun",
+          "children.1.children.0.children.0.text": "Sending…",
+          "children.1.children.0.children.0.bold": false,
+          "children.1.children.0.children.0.italic": false,
+          "children.1.children.0.children.0.inlineCode": false,
+          "children.1.children.0.children.0.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.1.textAlignment": null,
+          "children.1.textStylePreset": null,
+          "children.1.text.type": null,
+          "children.1.text.providerId": null
+        }
+      },
+      {
+        "name": "Success",
+        "id": "AJIpTPpiE",
+        "changes": {
+          "name": "Success",
+          "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+          "children.0.children.0.icon": "Check",
+          "children.1.text": "Thank you — we’ll be in touch",
+          "children.1.children.0.type": "TextBlock",
+          "children.1.children.0.tag": "p",
+          "children.1.children.0.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.1.children.0.children.0.type": "TextRun",
+          "children.1.children.0.children.0.text": "Thank you — we’ll be in touch",
+          "children.1.children.0.children.0.bold": false,
+          "children.1.children.0.children.0.italic": false,
+          "children.1.children.0.children.0.inlineCode": false,
+          "children.1.children.0.children.0.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.1.textAlignment": null,
+          "children.1.textStylePreset": null,
+          "children.1.text.type": null,
+          "children.1.text.providerId": null
+        }
+      },
+      {
+        "name": "Error",
+        "id": "tRD7OyTyG",
+        "changes": {
+          "name": "Error",
+          "children.0.children.0.icon": "X",
+          "children.1.text": "Something went wrong — try again",
+          "children.1.children.0.type": "TextBlock",
+          "children.1.children.0.tag": "p",
+          "children.1.children.0.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.1.children.0.children.0.type": "TextRun",
+          "children.1.children.0.children.0.text": "Something went wrong — try again",
+          "children.1.children.0.children.0.bold": false,
+          "children.1.children.0.children.0.italic": false,
+          "children.1.children.0.children.0.inlineCode": false,
+          "children.1.children.0.children.0.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.1.textAlignment": null,
+          "children.1.textStylePreset": null,
+          "children.1.text.type": null,
+          "children.1.text.providerId": null
+        }
+      },
+      {
+        "name": "Default",
+        "id": "ungQGCPls",
+        "changes": {
+          "gesture": "hover",
+          "fill": "var(--token-f12c44f8-0b15-4c04-abb8-2c6b4566e46a)",
+          "children.0.fill": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Navigation",
+    "id": "QcpEXLowL",
+    "primary": "Desktop",
+    "variants": [
+      {
+        "name": "Desktop",
+        "id": "O5WNarJcj",
+        "changes": {}
+      },
+      {
+        "name": "Phone",
+        "id": "UFVUhWkhq",
+        "changes": {
+          "name": "Phone",
+          "height": "56px",
+          "padding": "0px 6px 0px 14px",
+          "width": "390px",
+          "children.0.children.1.visible": false,
+          "children.0.children.2.children.0.visible": false,
+          "children.0.children.2.children.1.onTap.0.action": "SET_VARIANT",
+          "children.0.children.2.children.1.onTap.0.controls.variant": "M0jqApHb1",
+          "children.0.children.2.children.1.visible": true,
+          "children.1.visible": true
+        }
+      },
+      {
+        "name": "Phone Open",
+        "id": "M0jqApHb1",
+        "changes": {
+          "name": "Phone Open",
+          "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+          "padding": "0px 6px 0px 14px",
+          "width": "390px",
+          "children.0.children.0.onTap.0.action": "SET_VARIANT",
+          "children.0.children.0.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.0.children.1.visible": false,
+          "children.0.children.2.children.0.visible": false,
+          "children.0.children.2.children.1.onTap.0.action": "SET_VARIANT",
+          "children.0.children.2.children.1.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.0.children.2.children.1.visible": true,
+          "children.0.children.2.children.1.children.0.icon": "X",
+          "children.1.onTap.0.action": "SET_VARIANT",
+          "children.1.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.1.visible": true,
+          "children.1.children.0.name": "Nav Item",
+          "children.1.children.0.onTap.0.action": "SET_VARIANT",
+          "children.1.children.0.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.1.children.0.children.0.name": "Link Text",
+          "children.1.children.1.name": "Nav Item",
+          "children.1.children.1.onTap.0.action": "SET_VARIANT",
+          "children.1.children.1.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.1.children.1.children.0.name": "Link Text",
+          "children.1.children.2.name": "Nav Item",
+          "children.1.children.2.onTap.0.action": "SET_VARIANT",
+          "children.1.children.2.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.1.children.2.children.0.name": "Link Text",
+          "children.1.children.3.name": "Nav Item",
+          "children.1.children.3.onTap.0.action": "SET_VARIANT",
+          "children.1.children.3.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.1.children.3.children.0.name": "Link Text",
+          "children.1.children.4.name": "Nav Item",
+          "children.1.children.4.onTap.0.action": "SET_VARIANT",
+          "children.1.children.4.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.1.children.4.children.0.name": "Link Text",
+          "children.1.children.5.name": "Nav Item",
+          "children.1.children.5.onTap.0.action": "SET_VARIANT",
+          "children.1.children.5.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.1.children.5.children.0.name": "Link Text",
+          "children.1.children.6.name": "Nav Item",
+          "children.1.children.6.onTap.0.action": "SET_VARIANT",
+          "children.1.children.6.onTap.0.controls.variant": "UFVUhWkhq",
+          "children.1.children.6.rotation": "0deg",
+          "children.1.children.6.rotateZ": "0deg",
+          "children.1.children.6.children.0.name": "Link Text",
+          "children.1.children.7.name": "Action Button Stack",
+          "children.1.children.7.visible": false,
+          "children.1.children.7.children.0.name": "Button Container"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Service Card",
+    "id": "BJFTQvifP",
+    "primary": "Default",
+    "variants": [
+      {
+        "name": "Default",
+        "id": "yNUILR4qC",
+        "changes": {}
+      },
+      {
+        "name": "Default",
+        "id": "RTAu7rkUR",
+        "changes": {
+          "gesture": "hover",
+          "fill": "var(--token-f12c44f8-0b15-4c04-abb8-2c6b4566e46a)",
+          "children.1.children.1.fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+          "children.1.children.1.children.0.$control__ezTt3ayMo": "rgb(255,255,255)"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Case Card",
+    "id": "rDJqgcBh4",
+    "primary": "Default",
+    "variants": [
+      {
+        "name": "Default",
+        "id": "xXJm_LgN4",
+        "changes": {}
+      },
+      {
+        "name": "Default",
+        "id": "h0lAT9dsj",
+        "changes": {
+          "gesture": "hover",
+          "children.0.children.2.children.0.fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Team Card",
+    "id": "e7EHN186b",
+    "primary": "Default",
+    "variants": [
+      {
+        "name": "Default",
+        "id": "hoaIApayD",
+        "changes": {}
+      },
+      {
+        "name": "Profile",
+        "id": "gTNhG7Mn4",
+        "changes": {
+          "name": "Profile",
+          "children.1.visible": true
+        }
+      }
+    ]
+  },
+  {
+    "name": "Insight Card",
+    "id": "JlCKBvOK9",
+    "primary": "Default",
+    "variants": [
+      {
+        "name": "Default",
+        "id": "r1ZgFwzDC",
+        "changes": {}
+      },
+      {
+        "name": "Default",
+        "id": "frFrtzhfI",
+        "changes": {
+          "gesture": "hover",
+          "children.0.opacity": 0.9,
+          "children.1.children.0.textAlignment": "start",
+          "children.1.children.0.textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+        }
+      }
+    ]
+  },
+  {
+    "name": "CTA Banner",
+    "id": "ftm0rGKrm",
+    "primary": "Desktop",
+    "variants": [
+      {
+        "name": "Desktop",
+        "id": "yeEBKdwqi",
+        "changes": {}
+      },
+      {
+        "name": "Phone",
+        "id": "ASIN1iFqD",
+        "changes": {
+          "name": "Phone",
+          "minHeight": "460px",
+          "padding": "40px 20px 32px 20px",
+          "radius": "18px",
+          "width": "374px",
+          "children.1.fill": "linear-gradient(180deg, rgba(10,30,70,0.35) 0%, rgba(10,30,70,0.72) 100%)"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Testimonials",
+    "id": "x2TfUsPyR",
+    "primary": "Desktop 1",
+    "variants": [
+      {
+        "name": "Desktop 1",
+        "id": "qu2RryAKo",
+        "changes": {}
+      },
+      {
+        "name": "Desktop 2",
+        "id": "sRlLfHpoG",
+        "changes": {
+          "name": "Desktop 2",
+          "children.0.children.0.children.0.children.1.visible": false,
+          "children.0.children.0.children.1.children.1.visible": true,
+          "children.0.children.1.children.0.onTap.0.controls.variant": "qu2RryAKo",
+          "children.0.children.1.children.1.onTap.0.controls.variant": "SkhBlIp87",
+          "children.1.children.0.children.2.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.fontSize": "34px",
+          "children.1.children.0.children.2.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.0.lineHeight": "1.3em",
+          "children.1.children.0.children.2.children.0.text": "“They don’t just bring ideas. They bring structure, perspective, and a clear path to execution.”",
+          "children.1.children.0.children.2.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.children.0.fontSize": "34px",
+          "children.1.children.0.children.2.children.0.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.0.children.0.lineHeight": "1.3em",
+          "children.1.children.0.children.2.children.0.children.0.children.0.text": "“They don’t just bring ideas. They bring structure, perspective, and a clear path to execution.”",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontSize": "34px",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.children.0.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.1.$control__mLChxkvv0.collectionItem": "vertex",
+          "children.1.children.1.children.0.fill": "data:framer/asset-reference,ocpEmMFZjsBrMtVCfIk1CGUVk.jpg?originalFilename=photo-1582896911227-c966f6e7fb93%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1200",
+          "children.1.children.1.children.1.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.0.lineHeight": "1.55em",
+          "children.1.children.1.children.1.children.0.text": "Emma Wilson",
+          "children.1.children.1.children.1.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.0.children.0.lineHeight": "1.55em",
+          "children.1.children.1.children.1.children.0.children.0.children.0.text": "Emma Wilson",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.children.0.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.1.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.letterSpacing": "-0.015em",
+          "children.1.children.1.children.1.children.1.lineHeight": "1.5em",
+          "children.1.children.1.children.1.children.1.text": "COO, VERTEX",
+          "children.1.children.1.children.1.children.1.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.children.0.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.children.0.letterSpacing": "-0.015em",
+          "children.1.children.1.children.1.children.1.children.0.lineHeight": "1.5em",
+          "children.1.children.1.children.1.children.1.children.0.children.0.text": "COO, VERTEX",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.children.0.children.0.letterSpacing": "-0.015em",
+          "children.1.children.0.children.2.children.0.textAlignment": null,
+          "children.1.children.0.children.2.children.0.textStylePreset": null,
+          "children.1.children.0.children.2.children.0.children.0.textAlignment": null,
+          "children.1.children.0.children.2.children.0.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.0.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.1.textStylePreset": null,
+          "children.1.children.1.children.1.children.1.children.0.textStylePreset": null
+        }
+      },
+      {
+        "name": "Desktop 3",
+        "id": "SkhBlIp87",
+        "changes": {
+          "name": "Desktop 3",
+          "children.0.children.0.children.0.children.1.visible": false,
+          "children.0.children.0.children.2.children.1.visible": true,
+          "children.0.children.1.children.0.onTap.0.controls.variant": "sRlLfHpoG",
+          "children.0.children.1.children.1.onTap.0.controls.variant": "qu2RryAKo",
+          "children.1.children.0.children.2.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.fontSize": "34px",
+          "children.1.children.0.children.2.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.0.lineHeight": "1.3em",
+          "children.1.children.0.children.2.children.0.text": "“Within weeks, we had a strategy that our entire organization could understand and act on.”",
+          "children.1.children.0.children.2.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.children.0.fontSize": "34px",
+          "children.1.children.0.children.2.children.0.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.0.children.0.lineHeight": "1.3em",
+          "children.1.children.0.children.2.children.0.children.0.children.0.text": "“Within weeks, we had a strategy that our entire organization could understand and act on.”",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontSize": "34px",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.children.0.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.1.$control__mLChxkvv0.collectionItem": "aurel",
+          "children.1.children.1.children.0.fill": "data:framer/asset-reference,Y4sK8e3I5XxNkeOrHstcLckQMlU.jpg?originalFilename=photo-1543132220-3ec99c6094dc%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1350",
+          "children.1.children.1.children.1.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.0.lineHeight": "1.55em",
+          "children.1.children.1.children.1.children.0.text": "Michael Grant",
+          "children.1.children.1.children.1.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.0.children.0.lineHeight": "1.55em",
+          "children.1.children.1.children.1.children.0.children.0.children.0.text": "Michael Grant",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.children.0.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.1.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.letterSpacing": "-0.015em",
+          "children.1.children.1.children.1.children.1.lineHeight": "1.5em",
+          "children.1.children.1.children.1.children.1.text": "Founder, AUREL",
+          "children.1.children.1.children.1.children.1.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.children.0.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.children.0.letterSpacing": "-0.015em",
+          "children.1.children.1.children.1.children.1.children.0.lineHeight": "1.5em",
+          "children.1.children.1.children.1.children.1.children.0.children.0.text": "Founder, AUREL",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.children.0.children.0.letterSpacing": "-0.015em",
+          "children.1.children.0.children.2.children.0.textAlignment": null,
+          "children.1.children.0.children.2.children.0.textStylePreset": null,
+          "children.1.children.0.children.2.children.0.children.0.textAlignment": null,
+          "children.1.children.0.children.2.children.0.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.0.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.1.textStylePreset": null,
+          "children.1.children.1.children.1.children.1.children.0.textStylePreset": null
+        }
+      },
+      {
+        "name": "Phone 1",
+        "id": "ocSnoSJfc",
+        "changes": {
+          "name": "Phone 1",
+          "width": "350px",
+          "children.0.children.0.children.0.onTap.0.controls.variant": "ocSnoSJfc",
+          "children.0.children.0.children.0.children.1.visible": false,
+          "children.0.children.0.children.1.onTap.0.controls.variant": "qwpGxpn4b",
+          "children.0.children.0.children.2.onTap.0.controls.variant": "nF5G8FecS",
+          "children.0.children.1.children.0.onTap.0.controls.variant": "nF5G8FecS",
+          "children.0.children.1.children.1.onTap.0.controls.variant": "qwpGxpn4b",
+          "children.1.stackDirection": "vertical",
+          "children.1.children.0.gap": "40px",
+          "children.1.children.0.height": "auto",
+          "children.1.children.0.minHeight": "340px",
+          "children.1.children.0.padding": "24px",
+          "children.1.children.0.paddingBottom": "24px",
+          "children.1.children.0.paddingLeft": "24px",
+          "children.1.children.0.paddingRight": "24px",
+          "children.1.children.0.paddingTop": "24px",
+          "children.1.children.0.stackDistribution": "start",
+          "children.1.children.0.width": "1fr",
+          "children.1.children.1.height": "380px"
+        }
+      },
+      {
+        "name": "Phone 2",
+        "id": "qwpGxpn4b",
+        "changes": {
+          "name": "Phone 2",
+          "width": "350px",
+          "children.0.children.0.children.0.onTap.0.controls.variant": "ocSnoSJfc",
+          "children.0.children.0.children.0.children.1.visible": false,
+          "children.0.children.0.children.1.onTap.0.controls.variant": "qwpGxpn4b",
+          "children.0.children.0.children.2.onTap.0.controls.variant": "nF5G8FecS",
+          "children.0.children.1.children.0.onTap.0.controls.variant": "ocSnoSJfc",
+          "children.0.children.1.children.1.onTap.0.controls.variant": "nF5G8FecS",
+          "children.1.stackDirection": "vertical",
+          "children.1.children.0.gap": "40px",
+          "children.1.children.0.height": "auto",
+          "children.1.children.0.minHeight": "340px",
+          "children.1.children.0.padding": "24px",
+          "children.1.children.0.paddingBottom": "24px",
+          "children.1.children.0.paddingLeft": "24px",
+          "children.1.children.0.paddingRight": "24px",
+          "children.1.children.0.paddingTop": "24px",
+          "children.1.children.0.stackDistribution": "start",
+          "children.1.children.0.width": "1fr",
+          "children.1.children.0.children.2.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.fontSize": "22px",
+          "children.1.children.0.children.2.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.0.lineHeight": "1.3em",
+          "children.1.children.0.children.2.children.0.text": "“They don’t just bring ideas. They bring structure, perspective, and a clear path to execution.”",
+          "children.1.children.0.children.2.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.children.0.fontSize": "22px",
+          "children.1.children.0.children.2.children.0.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.0.children.0.lineHeight": "1.3em",
+          "children.1.children.0.children.2.children.0.children.0.children.0.text": "“They don’t just bring ideas. They bring structure, perspective, and a clear path to execution.”",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontSize": "22px",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.children.0.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.1.$control__mLChxkvv0.collectionItem": "vertex",
+          "children.1.children.1.height": "380px",
+          "children.1.children.1.children.0.fill": "data:framer/asset-reference,ocpEmMFZjsBrMtVCfIk1CGUVk.jpg?originalFilename=photo-1582896911227-c966f6e7fb93%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1200",
+          "children.1.children.1.children.1.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.0.lineHeight": "1.55em",
+          "children.1.children.1.children.1.children.0.text": "Emma Wilson",
+          "children.1.children.1.children.1.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.0.children.0.lineHeight": "1.55em",
+          "children.1.children.1.children.1.children.0.children.0.children.0.text": "Emma Wilson",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.children.0.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.1.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.letterSpacing": "-0.015em",
+          "children.1.children.1.children.1.children.1.lineHeight": "1.5em",
+          "children.1.children.1.children.1.children.1.text": "COO, VERTEX",
+          "children.1.children.1.children.1.children.1.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.children.0.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.children.0.letterSpacing": "-0.015em",
+          "children.1.children.1.children.1.children.1.children.0.lineHeight": "1.5em",
+          "children.1.children.1.children.1.children.1.children.0.children.0.text": "COO, VERTEX",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.children.0.children.0.letterSpacing": "-0.015em",
+          "children.1.children.0.children.2.children.0.textAlignment": null,
+          "children.1.children.0.children.2.children.0.textStylePreset": null,
+          "children.1.children.0.children.2.children.0.children.0.textAlignment": null,
+          "children.1.children.0.children.2.children.0.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.0.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.1.textStylePreset": null,
+          "children.1.children.1.children.1.children.1.children.0.textStylePreset": null
+        }
+      },
+      {
+        "name": "Phone 3",
+        "id": "nF5G8FecS",
+        "changes": {
+          "name": "Phone 3",
+          "width": "350px",
+          "children.0.children.0.children.0.onTap.0.controls.variant": "ocSnoSJfc",
+          "children.0.children.0.children.0.children.1.visible": false,
+          "children.0.children.0.children.1.onTap.0.controls.variant": "qwpGxpn4b",
+          "children.0.children.0.children.2.onTap.0.controls.variant": "nF5G8FecS",
+          "children.0.children.1.children.0.onTap.0.controls.variant": "qwpGxpn4b",
+          "children.0.children.1.children.1.onTap.0.controls.variant": "ocSnoSJfc",
+          "children.1.stackDirection": "vertical",
+          "children.1.children.0.gap": "40px",
+          "children.1.children.0.height": "auto",
+          "children.1.children.0.minHeight": "340px",
+          "children.1.children.0.padding": "24px",
+          "children.1.children.0.paddingBottom": "24px",
+          "children.1.children.0.paddingLeft": "24px",
+          "children.1.children.0.paddingRight": "24px",
+          "children.1.children.0.paddingTop": "24px",
+          "children.1.children.0.stackDistribution": "start",
+          "children.1.children.0.width": "1fr",
+          "children.1.children.0.children.2.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.fontSize": "22px",
+          "children.1.children.0.children.2.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.0.lineHeight": "1.3em",
+          "children.1.children.0.children.2.children.0.text": "“Within weeks, we had a strategy that our entire organization could understand and act on.”",
+          "children.1.children.0.children.2.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.children.0.fontSize": "22px",
+          "children.1.children.0.children.2.children.0.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.0.children.0.lineHeight": "1.3em",
+          "children.1.children.0.children.2.children.0.children.0.children.0.text": "“Within weeks, we had a strategy that our entire organization could understand and act on.”",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontSize": "22px",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontStyle": "normal",
+          "children.1.children.0.children.2.children.0.children.0.children.0.fontWeight": 400,
+          "children.1.children.0.children.2.children.0.children.0.children.0.letterSpacing": "-0.05em",
+          "children.1.children.0.children.2.children.1.$control__mLChxkvv0.collectionItem": "aurel",
+          "children.1.children.1.height": "380px",
+          "children.1.children.1.children.0.fill": "data:framer/asset-reference,Y4sK8e3I5XxNkeOrHstcLckQMlU.jpg?originalFilename=photo-1543132220-3ec99c6094dc%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=900&height=1350",
+          "children.1.children.1.children.1.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.0.lineHeight": "1.55em",
+          "children.1.children.1.children.1.children.0.text": "Michael Grant",
+          "children.1.children.1.children.1.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.0.children.0.lineHeight": "1.55em",
+          "children.1.children.1.children.1.children.0.children.0.children.0.text": "Michael Grant",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.0.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.0.children.0.children.0.letterSpacing": "-0.02em",
+          "children.1.children.1.children.1.children.1.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.letterSpacing": "-0.015em",
+          "children.1.children.1.children.1.children.1.lineHeight": "1.5em",
+          "children.1.children.1.children.1.children.1.text": "Founder, AUREL",
+          "children.1.children.1.children.1.children.1.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.children.0.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.children.0.letterSpacing": "-0.015em",
+          "children.1.children.1.children.1.children.1.children.0.lineHeight": "1.5em",
+          "children.1.children.1.children.1.children.1.children.0.children.0.text": "Founder, AUREL",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontName": "Inter Display",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontSize": "14px",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontStyle": "normal",
+          "children.1.children.1.children.1.children.1.children.0.children.0.fontWeight": 400,
+          "children.1.children.1.children.1.children.1.children.0.children.0.letterSpacing": "-0.015em",
+          "children.1.children.0.children.2.children.0.textAlignment": null,
+          "children.1.children.0.children.2.children.0.textStylePreset": null,
+          "children.1.children.0.children.2.children.0.children.0.textAlignment": null,
+          "children.1.children.0.children.2.children.0.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.0.children.0.textStylePreset": null,
+          "children.1.children.1.children.1.children.1.textStylePreset": null,
+          "children.1.children.1.children.1.children.1.children.0.textStylePreset": null
+        }
+      }
+    ]
+  },
+  {
+    "name": "Stat Card",
+    "id": "ejDVvntJ7",
+    "primary": "Default",
+    "variants": [
+      {
+        "name": "Default",
+        "id": "wuafTq86k",
+        "changes": {}
+      }
+    ]
+  },
+  {
+    "name": "Step Row",
+    "id": "tS58QB1DM",
+    "primary": "Default",
+    "variants": [
+      {
+        "name": "Default",
+        "id": "mNOZC8LAj",
+        "changes": {}
+      }
+    ]
+  },
+  {
+    "name": "Feature Item",
+    "id": "EdeCrwGpM",
+    "primary": "Light",
+    "variants": [
+      {
+        "name": "Light",
+        "id": "gVfE3X5s0",
+        "changes": {}
+      },
+      {
+        "name": "Dark",
+        "id": "W1bRdUMx2",
+        "changes": {
+          "name": "Dark",
+          "borderColor": "var(--token-ef833ab4-6ec9-4b25-968c-74606b8fec84)",
+          "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+          "children.0.textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+          "children.1.textAlignment": "start",
+          "children.1.textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+          "children.2.textAlignment": "start",
+          "children.2.textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Challenge Row",
+    "id": "FCRtPrIfZ",
+    "primary": "Default",
+    "variants": [
+      {
+        "name": "Default",
+        "id": "nZ0Va1YTW",
+        "changes": {}
+      },
+      {
+        "name": "Default",
+        "id": "crJOrUb9B",
+        "changes": {
+          "gesture": "hover",
+          "padding": "10px 0px 10px 10px",
+          "children.1.textAlignment": "start",
+          "children.1.textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+          "children.2.fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+          "children.2.children.0.icon": "Arrow Up Right",
+          "children.2.children.0.$control__ezTt3ayMo": "rgb(255,255,255)"
+        }
+      }
+    ]
+  }
+]

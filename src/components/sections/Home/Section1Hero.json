@@ -1,0 +1,995 @@
+[
+  {
+    "id": "OKT7ZFQo4",
+    "type": "FrameNode",
+    "name": "Hero",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "gBSujBmE5",
+        "type": "FrameNode",
+        "name": "Home Hero",
+        "gap": "0px",
+        "layout": "stack",
+        "overflow": "clip",
+        "position": "relative",
+        "stackAlignment": "center",
+        "stackDirection": "vertical",
+        "stackDistribution": "center",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "LUaW1tQ9k",
+            "type": "FrameNode",
+            "name": "Hero Content",
+            "height": "auto",
+            "layout": "stack",
+            "maxWidth": "1280px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "zIndex": 2,
+            "children": [
+              {
+                "id": "JtHPJ2keW",
+                "type": "FrameNode",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "yGhqgpBAi",
+                    "type": "FrameNode",
+                    "fill": "#08754e",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "jmdFvzOgD",
+                    "type": "RichTextNode",
+                    "textColor": "#086043",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Contabilidade Empresarial e Assessoria Fiscal",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:jmdFvzOgD:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:jmdFvzOgD:0:0",
+                            "type": "TextRun",
+                            "text": "Contabilidade Empresarial e Assessoria Fiscal",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "or0aOkjT0",
+                "type": "RichTextNode",
+                "textColor": "#103b30",
+                "textStylePreset": "VSnQ4jmQa",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "h1",
+                "text": "Contabilidade segura para o crescimento da sua empresa.",
+                "textEffect": {
+                  "trigger": "onMount",
+                  "tokenization": "word",
+                  "delay": "0.06s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "24px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "8px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.9s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:or0aOkjT0:0",
+                    "type": "TextBlock",
+                    "tag": "h1",
+                    "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "textStylePreset": "VSnQ4jmQa",
+                    "children": [
+                      {
+                        "id": "v:or0aOkjT0:0:0",
+                        "type": "TextRun",
+                        "text": "Contabilidade segura para o crescimento da sua empresa.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "F5snDoIgP",
+                "type": "RichTextNode",
+                "textAlignment": "start",
+                "textColor": "#344840",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "maxWidth": "500px",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Atuamos ao lado de empresários com rigor técnico, clareza tributária e acompanhamento próximo para proteger o patrimônio e apoiar decisões seguras.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:F5snDoIgP:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "rgba(255, 255, 255, 0.88)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:F5snDoIgP:0:0",
+                        "type": "TextRun",
+                        "text": "Atuamos ao lado de empresários com rigor técnico, clareza tributária e acompanhamento próximo para proteger o patrimônio e apoiar decisões seguras.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "rgba(255, 255, 255, 0.88)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "jv7n_6PpR",
+                "type": "FrameNode",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "name": "Hero Actions",
+                "padding": "6px 0px 0px 0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": true,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "Pv1CmdgKQ",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Agendar Reunião",
+                    "$control__mLChxkvv0": "/book-a-consultation",
+                    "fill": "#09543e"
+                  },
+                  {
+                    "id": "ik6IxbXyB",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "aRC0NCEu6",
+                    "$control__bNkEyTSCI": "Conheça Nossos Serviços",
+                    "$control__mLChxkvv0": "/services"
+                  }
+                ]
+              },
+              {
+                "id": "mw81DBLp6",
+                "type": "RichTextNode",
+                "textColor": "#40564d",
+                "textStylePreset": "lyQqjbu2a",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Contabilidade • Fiscal • Tributário",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:mw81DBLp6:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textColor": "rgba(255, 255, 255, 0.7)",
+                    "textStylePreset": "lyQqjbu2a",
+                    "children": [
+                      {
+                        "id": "v:mw81DBLp6:0:0",
+                        "type": "TextRun",
+                        "text": "Contabilidade • Fiscal • Tributário",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "rgba(255, 255, 255, 0.7)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "GjFVxODmp",
+            "type": "RichTextNode",
+            "name": "Hero Signature",
+            "text": "CASTRO ASSESSORIA",
+            "link": {
+              "href": "/case-studies"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aUJduosaLOKT7ZFQo4",
+    "type": "FrameNode",
+    "name": "Hero",
+    "$originalId": "OKT7ZFQo4",
+    "$replicaId": "aUJduosaL",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLgBSujBmE5",
+        "type": "FrameNode",
+        "name": "Home Hero",
+        "$originalId": "gBSujBmE5",
+        "$replicaId": "aUJduosaL",
+        "gap": "0px",
+        "layout": "stack",
+        "overflow": "clip",
+        "position": "relative",
+        "stackAlignment": "center",
+        "stackDirection": "vertical",
+        "stackDistribution": "center",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLLUaW1tQ9k",
+            "type": "FrameNode",
+            "name": "Hero Content",
+            "$originalId": "LUaW1tQ9k",
+            "$replicaId": "aUJduosaL",
+            "height": "auto",
+            "layout": "stack",
+            "maxWidth": "1280px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "zIndex": 2,
+            "children": [
+              {
+                "id": "aUJduosaLJtHPJ2keW",
+                "type": "FrameNode",
+                "$originalId": "JtHPJ2keW",
+                "$replicaId": "aUJduosaL",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLyGhqgpBAi",
+                    "type": "FrameNode",
+                    "$originalId": "yGhqgpBAi",
+                    "$replicaId": "aUJduosaL",
+                    "fill": "#08754e",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "aUJduosaLjmdFvzOgD",
+                    "type": "RichTextNode",
+                    "$originalId": "jmdFvzOgD",
+                    "$replicaId": "aUJduosaL",
+                    "textColor": "#086043",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Contabilidade Empresarial e Assessoria Fiscal",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLjmdFvzOgD:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLjmdFvzOgD:0:0",
+                            "type": "TextRun",
+                            "text": "Contabilidade Empresarial e Assessoria Fiscal",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLor0aOkjT0",
+                "type": "RichTextNode",
+                "$originalId": "or0aOkjT0",
+                "$replicaId": "aUJduosaL",
+                "textColor": "#103b30",
+                "textStylePreset": "VSnQ4jmQa",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "h1",
+                "text": "Contabilidade segura para o crescimento da sua empresa.",
+                "textEffect": {
+                  "trigger": "onMount",
+                  "tokenization": "word",
+                  "delay": "0.06s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "24px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "8px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.9s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:aUJduosaLor0aOkjT0:0",
+                    "type": "TextBlock",
+                    "tag": "h1",
+                    "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "textStylePreset": "VSnQ4jmQa",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLor0aOkjT0:0:0",
+                        "type": "TextRun",
+                        "text": "Contabilidade segura para o crescimento da sua empresa.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLF5snDoIgP",
+                "type": "RichTextNode",
+                "$originalId": "F5snDoIgP",
+                "$replicaId": "aUJduosaL",
+                "textAlignment": "start",
+                "textColor": "#344840",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "maxWidth": "500px",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Atuamos ao lado de empresários com rigor técnico, clareza tributária e acompanhamento próximo para proteger o patrimônio e apoiar decisões seguras.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:aUJduosaLF5snDoIgP:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "rgba(255, 255, 255, 0.88)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLF5snDoIgP:0:0",
+                        "type": "TextRun",
+                        "text": "Atuamos ao lado de empresários com rigor técnico, clareza tributária e acompanhamento próximo para proteger o patrimônio e apoiar decisões seguras.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "rgba(255, 255, 255, 0.88)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLjv7n_6PpR",
+                "type": "FrameNode",
+                "$originalId": "jv7n_6PpR",
+                "$replicaId": "aUJduosaL",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "name": "Hero Actions",
+                "padding": "6px 0px 0px 0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": true,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLPv1CmdgKQ",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "Pv1CmdgKQ",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Agendar Reunião",
+                    "$control__mLChxkvv0": "/book-a-consultation",
+                    "fill": "#09543e"
+                  },
+                  {
+                    "id": "aUJduosaLik6IxbXyB",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "ik6IxbXyB",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "aRC0NCEu6",
+                    "$control__bNkEyTSCI": "Conheça Nossos Serviços",
+                    "$control__mLChxkvv0": "/services"
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLmw81DBLp6",
+                "type": "RichTextNode",
+                "$originalId": "mw81DBLp6",
+                "$replicaId": "aUJduosaL",
+                "textColor": "#40564d",
+                "textStylePreset": "lyQqjbu2a",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Contabilidade • Fiscal • Tributário",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:aUJduosaLmw81DBLp6:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textColor": "rgba(255, 255, 255, 0.7)",
+                    "textStylePreset": "lyQqjbu2a",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLmw81DBLp6:0:0",
+                        "type": "TextRun",
+                        "text": "Contabilidade • Fiscal • Tributário",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "rgba(255, 255, 255, 0.7)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aUJduosaLGjFVxODmp",
+            "type": "RichTextNode",
+            "name": "Hero Signature",
+            "text": "CASTRO ASSESSORIA",
+            "link": {
+              "href": "/case-studies"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VFRN02zstOKT7ZFQo4",
+    "type": "FrameNode",
+    "name": "Hero",
+    "$originalId": "OKT7ZFQo4",
+    "$replicaId": "VFRN02zst",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zstgBSujBmE5",
+        "type": "FrameNode",
+        "name": "Home Hero",
+        "$originalId": "gBSujBmE5",
+        "$replicaId": "VFRN02zst",
+        "gap": "0px",
+        "layout": "stack",
+        "overflow": "clip",
+        "position": "relative",
+        "stackAlignment": "center",
+        "stackDirection": "vertical",
+        "stackDistribution": "center",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zstLUaW1tQ9k",
+            "type": "FrameNode",
+            "name": "Hero Content",
+            "$originalId": "LUaW1tQ9k",
+            "$replicaId": "VFRN02zst",
+            "height": "auto",
+            "layout": "stack",
+            "maxWidth": "1280px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "zIndex": 2,
+            "children": [
+              {
+                "id": "VFRN02zstJtHPJ2keW",
+                "type": "FrameNode",
+                "$originalId": "JtHPJ2keW",
+                "$replicaId": "VFRN02zst",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstyGhqgpBAi",
+                    "type": "FrameNode",
+                    "$originalId": "yGhqgpBAi",
+                    "$replicaId": "VFRN02zst",
+                    "fill": "#08754e",
+                    "height": "6px",
+                    "name": null,
+                    "position": "relative",
+                    "radius": "3px",
+                    "width": "6px"
+                  },
+                  {
+                    "id": "VFRN02zstjmdFvzOgD",
+                    "type": "RichTextNode",
+                    "$originalId": "jmdFvzOgD",
+                    "$replicaId": "VFRN02zst",
+                    "textColor": "#086043",
+                    "textStylePreset": "MilSWiIqT",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "Contabilidade Empresarial e Assessoria Fiscal",
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstjmdFvzOgD:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                        "textStylePreset": "MilSWiIqT",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstjmdFvzOgD:0:0",
+                            "type": "TextRun",
+                            "text": "Contabilidade Empresarial e Assessoria Fiscal",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstor0aOkjT0",
+                "type": "RichTextNode",
+                "$originalId": "or0aOkjT0",
+                "$replicaId": "VFRN02zst",
+                "textColor": "#103b30",
+                "textStylePreset": "VSnQ4jmQa",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "h1",
+                "text": "Contabilidade segura para o crescimento da sua empresa.",
+                "textEffect": {
+                  "trigger": "onMount",
+                  "tokenization": "word",
+                  "delay": "0.06s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "24px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "8px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.9s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:VFRN02zstor0aOkjT0:0",
+                    "type": "TextBlock",
+                    "tag": "h1",
+                    "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                    "textStylePreset": "VSnQ4jmQa",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstor0aOkjT0:0:0",
+                        "type": "TextRun",
+                        "text": "Contabilidade segura para o crescimento da sua empresa.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstF5snDoIgP",
+                "type": "RichTextNode",
+                "$originalId": "F5snDoIgP",
+                "$replicaId": "VFRN02zst",
+                "textAlignment": "start",
+                "textColor": "#344840",
+                "textStylePreset": "mHpl3Y__X",
+                "height": "auto",
+                "maxWidth": "500px",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Atuamos ao lado de empresários com rigor técnico, clareza tributária e acompanhamento próximo para proteger o patrimônio e apoiar decisões seguras.",
+                "textEffect": {
+                  "threshold": 0.2,
+                  "trigger": "onInView",
+                  "tokenization": "line",
+                  "delay": "0.08s",
+                  "style": {
+                    "opacity": 0,
+                    "x": "0px",
+                    "y": "18px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "blur": "6px",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.7s",
+                      "delay": "0.05s"
+                    }
+                  }
+                },
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:VFRN02zstF5snDoIgP:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textAlignment": "start",
+                    "textColor": "rgba(255, 255, 255, 0.88)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstF5snDoIgP:0:0",
+                        "type": "TextRun",
+                        "text": "Atuamos ao lado de empresários com rigor técnico, clareza tributária e acompanhamento próximo para proteger o patrimônio e apoiar decisões seguras.",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "rgba(255, 255, 255, 0.88)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstjv7n_6PpR",
+                "type": "FrameNode",
+                "$originalId": "jv7n_6PpR",
+                "$replicaId": "VFRN02zst",
+                "gap": "8px",
+                "height": "auto",
+                "layout": "stack",
+                "name": "Hero Actions",
+                "padding": "6px 0px 0px 0px",
+                "position": "relative",
+                "stackAlignment": "center",
+                "stackDirection": "horizontal",
+                "stackDistribution": "start",
+                "stackWrapEnabled": true,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstPv1CmdgKQ",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "Pv1CmdgKQ",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Agendar Reunião",
+                    "$control__mLChxkvv0": "/book-a-consultation",
+                    "fill": "#09543e"
+                  },
+                  {
+                    "id": "VFRN02zstik6IxbXyB",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "ik6IxbXyB",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "aRC0NCEu6",
+                    "$control__bNkEyTSCI": "Conheça Nossos Serviços",
+                    "$control__mLChxkvv0": "/services"
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstmw81DBLp6",
+                "type": "RichTextNode",
+                "$originalId": "mw81DBLp6",
+                "$replicaId": "VFRN02zst",
+                "textColor": "#40564d",
+                "textStylePreset": "lyQqjbu2a",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "tag": "p",
+                "text": "Contabilidade • Fiscal • Tributário",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "v:VFRN02zstmw81DBLp6:0",
+                    "type": "TextBlock",
+                    "tag": "p",
+                    "textColor": "rgba(255, 255, 255, 0.7)",
+                    "textStylePreset": "lyQqjbu2a",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstmw81DBLp6:0:0",
+                        "type": "TextRun",
+                        "text": "Contabilidade • Fiscal • Tributário",
+                        "bold": false,
+                        "italic": false,
+                        "inlineCode": false,
+                        "textColor": "rgba(255, 255, 255, 0.7)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "VFRN02zstGjFVxODmp",
+            "type": "RichTextNode",
+            "name": "Hero Signature",
+            "text": "CASTRO ASSESSORIA"
+          }
+        ]
+      }
+    ]
+  }
+]

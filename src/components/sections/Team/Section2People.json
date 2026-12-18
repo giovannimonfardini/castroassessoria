@@ -1,0 +1,495 @@
+[
+  {
+    "id": "JSgIlFwoY",
+    "type": "FrameNode",
+    "name": "People",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "120px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "wCg4ra5v3",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "40px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "otF6d0Nrl",
+            "type": "FrameNode",
+            "name": "Filters",
+            "gap": "8px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": true,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "oC1w5G_g2",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "CategoryTabs",
+                "paginationVariants": null,
+                "component": "codeFile/gPafqma:default",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__tabs": "Todos, Liderança, Estratégia, Crescimento, Operações",
+                "$control__activeFill": "#000000",
+                "$control__activeText": "#FFFFFF",
+                "$control__fill": "#F3F3F5",
+                "$control__text": "#0E0E10",
+                "$control__radius": 9,
+                "$control__gap": 8,
+                "$control__font": {
+                  "variant": "Medium",
+                  "fontSize": "15px",
+                  "letterSpacing": "-0.03em",
+                  "lineHeight": "1em"
+                }
+              }
+            ]
+          },
+          {
+            "id": "r9zwdpDkc",
+            "type": "FrameNode",
+            "name": "Team List",
+            "collectionList": {
+              "collection": "SJuRaGBDM",
+              "repeatedDescendantId": "eHubn3O0X",
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "a2ahUrLCz",
+                    "providerId": "r9zwdpDkc"
+                  },
+                  "direction": "asc"
+                }
+              ]
+            },
+            "gap": "48px 12px",
+            "gridAlignment": "start",
+            "gridColumnCount": 3,
+            "gridColumnMinWidth": "50px",
+            "height": "auto",
+            "layout": "grid",
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "eHubn3O0X",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Team Card",
+                "paginationVariants": null,
+                "component": "e7EHN186b",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gTNhG7Mn4",
+                "$control__iidSC2nim": {
+                  "type": "reference",
+                  "id": "dFeI5a2RG",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__eocrFktPI": {
+                  "type": "reference",
+                  "id": "e2Byswk7P",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__GAtwKqJFK": {
+                  "type": "reference",
+                  "id": "uaQoNYu_6",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__FKkx6zEhZ": {
+                  "type": "reference",
+                  "id": "JE5K6o3mh",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__LOCxmF1Mz": {
+                  "type": "reference",
+                  "id": "g9DGRfSmp",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__k1GlyXo4e": {
+                  "from": {
+                    "type": "reference",
+                    "id": "SEkTvvkg1",
+                    "providerId": "r9zwdpDkc"
+                  },
+                  "transforms": [
+                    {
+                      "name": "optionToDisplayName"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DRzsicKnlJSgIlFwoY",
+    "type": "FrameNode",
+    "name": "People",
+    "$originalId": "JSgIlFwoY",
+    "$replicaId": "DRzsicKnl",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "88px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "DRzsicKnlwCg4ra5v3",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "wCg4ra5v3",
+        "$replicaId": "DRzsicKnl",
+        "gap": "40px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "DRzsicKnlotF6d0Nrl",
+            "type": "FrameNode",
+            "name": "Filters",
+            "$originalId": "otF6d0Nrl",
+            "$replicaId": "DRzsicKnl",
+            "gap": "8px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": true,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "DRzsicKnloC1w5G_g2",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "CategoryTabs",
+                "$originalId": "oC1w5G_g2",
+                "$replicaId": "DRzsicKnl",
+                "paginationVariants": null,
+                "component": "codeFile/gPafqma:default",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__tabs": "Todos, Liderança, Estratégia, Crescimento, Operações",
+                "$control__activeFill": "#000000",
+                "$control__activeText": "#FFFFFF",
+                "$control__fill": "#F3F3F5",
+                "$control__text": "#0E0E10",
+                "$control__radius": 9,
+                "$control__gap": 8,
+                "$control__font": {
+                  "variant": "Medium",
+                  "fontSize": "15px",
+                  "letterSpacing": "-0.03em",
+                  "lineHeight": "1em"
+                }
+              }
+            ]
+          },
+          {
+            "id": "DRzsicKnlr9zwdpDkc",
+            "type": "FrameNode",
+            "name": "Team List",
+            "$originalId": "r9zwdpDkc",
+            "$replicaId": "DRzsicKnl",
+            "collectionList": {
+              "collection": "SJuRaGBDM",
+              "repeatedDescendantId": "eHubn3O0X",
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "a2ahUrLCz",
+                    "providerId": "DRzsicKnlr9zwdpDkc"
+                  },
+                  "direction": "asc"
+                }
+              ]
+            },
+            "gap": "48px 12px",
+            "gridAlignment": "start",
+            "gridColumnCount": 2,
+            "gridColumnMinWidth": "50px",
+            "height": "auto",
+            "layout": "grid",
+            "padding": "0px",
+            "position": "relative",
+            "width": "1fr",
+            "children": [
+              {
+                "id": "DRzsicKnleHubn3O0X",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Team Card",
+                "$originalId": "eHubn3O0X",
+                "$replicaId": "DRzsicKnl",
+                "paginationVariants": null,
+                "component": "e7EHN186b",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gTNhG7Mn4",
+                "$control__iidSC2nim": {
+                  "type": "reference",
+                  "id": "dFeI5a2RG",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__eocrFktPI": {
+                  "type": "reference",
+                  "id": "e2Byswk7P",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__GAtwKqJFK": {
+                  "type": "reference",
+                  "id": "uaQoNYu_6",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__FKkx6zEhZ": {
+                  "type": "reference",
+                  "id": "JE5K6o3mh",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__LOCxmF1Mz": {
+                  "type": "reference",
+                  "id": "g9DGRfSmp",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__k1GlyXo4e": {
+                  "from": {
+                    "type": "reference",
+                    "id": "SEkTvvkg1",
+                    "providerId": "r9zwdpDkc"
+                  },
+                  "transforms": [
+                    {
+                      "name": "optionToDisplayName"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AxBFTFUmUJSgIlFwoY",
+    "type": "FrameNode",
+    "name": "People",
+    "$originalId": "JSgIlFwoY",
+    "$replicaId": "AxBFTFUmU",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "64px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "AxBFTFUmUwCg4ra5v3",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "wCg4ra5v3",
+        "$replicaId": "AxBFTFUmU",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "AxBFTFUmUotF6d0Nrl",
+            "type": "FrameNode",
+            "name": "Filters",
+            "$originalId": "otF6d0Nrl",
+            "$replicaId": "AxBFTFUmU",
+            "gap": "8px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": true,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "AxBFTFUmUoC1w5G_g2",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "CategoryTabs",
+                "$originalId": "oC1w5G_g2",
+                "$replicaId": "AxBFTFUmU",
+                "paginationVariants": null,
+                "component": "codeFile/gPafqma:default",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__tabs": "Todos, Liderança, Estratégia, Crescimento, Operações",
+                "$control__activeFill": "#000000",
+                "$control__activeText": "#FFFFFF",
+                "$control__fill": "#F3F3F5",
+                "$control__text": "#0E0E10",
+                "$control__radius": 9,
+                "$control__gap": 8,
+                "$control__font": {
+                  "variant": "Medium",
+                  "fontSize": "15px",
+                  "letterSpacing": "-0.03em",
+                  "lineHeight": "1em"
+                }
+              }
+            ]
+          },
+          {
+            "id": "AxBFTFUmUr9zwdpDkc",
+            "type": "FrameNode",
+            "name": "Team List",
+            "$originalId": "r9zwdpDkc",
+            "$replicaId": "AxBFTFUmU",
+            "collectionList": {
+              "collection": "SJuRaGBDM",
+              "repeatedDescendantId": "eHubn3O0X",
+              "sorting": [
+                {
+                  "variable": {
+                    "type": "reference",
+                    "id": "a2ahUrLCz",
+                    "providerId": "AxBFTFUmUr9zwdpDkc"
+                  },
+                  "direction": "asc"
+                }
+              ]
+            },
+            "gap": "36px",
+            "height": "auto",
+            "layout": "stack",
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "start",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "AxBFTFUmUeHubn3O0X",
+                "type": "ComponentInstanceNode",
+                "$componentDisplayName": "Team Card",
+                "$originalId": "eHubn3O0X",
+                "$replicaId": "AxBFTFUmU",
+                "paginationVariants": null,
+                "component": "e7EHN186b",
+                "height": "auto",
+                "name": null,
+                "position": "relative",
+                "width": "1fr",
+                "$control__variant": "gTNhG7Mn4",
+                "$control__iidSC2nim": {
+                  "type": "reference",
+                  "id": "dFeI5a2RG",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__eocrFktPI": {
+                  "type": "reference",
+                  "id": "e2Byswk7P",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__GAtwKqJFK": {
+                  "type": "reference",
+                  "id": "uaQoNYu_6",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__FKkx6zEhZ": {
+                  "type": "reference",
+                  "id": "JE5K6o3mh",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__LOCxmF1Mz": {
+                  "type": "reference",
+                  "id": "g9DGRfSmp",
+                  "providerId": "r9zwdpDkc"
+                },
+                "$control__k1GlyXo4e": {
+                  "from": {
+                    "type": "reference",
+                    "id": "SEkTvvkg1",
+                    "providerId": "r9zwdpDkc"
+                  },
+                  "transforms": [
+                    {
+                      "name": "optionToDisplayName"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,2322 @@
+{
+  "id": "pFhpjVT2I",
+  "type": "WebPageNode",
+  "name": "Case Studies",
+  "$breakpoints": [
+    {
+      "id": "qlELQ8uAe",
+      "name": "Desktop",
+      "mediaQueryRange": "(min-width: 1200px)"
+    },
+    {
+      "id": "BSUXI9z42",
+      "name": "Tablet",
+      "mediaQueryRange": "(min-width: 810px) and (max-width: 1199.98px)"
+    },
+    {
+      "id": "iOaMZtykE",
+      "name": "Phone",
+      "mediaQueryRange": "(max-width: 809.98px)"
+    }
+  ],
+  "$layoutTemplateDisplayName": "Main Layout",
+  "$layoutTemplateId": "yyXYJL1tJ",
+  "layoutTemplate": "yyXYJL1tJ",
+  "path": "/case-studies",
+  "variables": [
+    {
+      "optional": true,
+      "expectedType": "enum",
+      "type": "controlReference",
+      "name": "Category",
+      "id": "riQCP7f_r",
+      "source": "paU2CLuFw",
+      "control": "knfVBHuaD"
+    }
+  ],
+  "children": [
+    {
+      "id": "qlELQ8uAe",
+      "type": "FrameNode",
+      "name": "Desktop",
+      "$isPrimary": true,
+      "$layoutTemplateDisplayName": "Main Layout",
+      "$layoutTemplateId": "yyXYJL1tJ",
+      "fill": "#ffffff",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "1200px",
+      "children": [
+        {
+          "id": "VVIwPAo7j",
+          "type": "FrameNode",
+          "name": "Hero",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "8px 8px 0px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "m4LuHZM2s",
+              "type": "FrameNode",
+              "name": "Stage",
+              "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1424px",
+              "overflow": "clip",
+              "padding": "200px 48px 72px 48px",
+              "position": "relative",
+              "radius": "24px",
+              "stackAlignment": "center",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "bQCfsCFTl",
+                  "type": "RichTextNode",
+                  "name": "Texture",
+                  "fontName": "LED Dot",
+                  "fontSize": "11px",
+                  "fontStyle": "normal",
+                  "fontWeight": 400,
+                  "letterSpacing": "0.25em",
+                  "lineHeight": "1.7em",
+                  "textColor": "rgba(255, 255, 255, 0.1)",
+                  "height": "auto",
+                  "masks": [
+                    {
+                      "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 70%)",
+                      "maskComposite": "add",
+                      "maskMode": "luminance",
+                      "maskResize": "cover",
+                      "maskRepeat": "no-repeat",
+                      "maskPosition": "center"
+                    }
+                  ],
+                  "pointerEvents": "none",
+                  "position": "absolute",
+                  "tag": "p",
+                  "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                  "userSelect": "none",
+                  "width": "100%",
+                  "children": [
+                    {
+                      "id": "v:bQCfsCFTl:0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "LED Dot",
+                      "fontSize": "11px",
+                      "fontStyle": "normal",
+                      "fontWeight": 400,
+                      "letterSpacing": "0.25em",
+                      "lineHeight": "1.7em",
+                      "textColor": "rgba(255, 255, 255, 0.1)",
+                      "children": [
+                        {
+                          "id": "v:bQCfsCFTl:0:0",
+                          "type": "TextRun",
+                          "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "LED Dot",
+                          "fontSize": "11px",
+                          "fontStyle": "normal",
+                          "fontWeight": 400,
+                          "letterSpacing": "0.25em",
+                          "textColor": "rgba(255, 255, 255, 0.1)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "HrPL0J9ll",
+                  "type": "FrameNode",
+                  "name": "Hero Content",
+                  "gap": "28px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "maxWidth": "1280px",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "zIndex": 1,
+                  "children": [
+                    {
+                      "id": "Ua9lhULQs",
+                      "type": "FrameNode",
+                      "name": "Eyebrow",
+                      "gap": "8px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "NcaPx_hyx",
+                          "type": "FrameNode",
+                          "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                          "height": "6px",
+                          "name": null,
+                          "position": "relative",
+                          "radius": "3px",
+                          "width": "6px",
+                          "$rect": {
+                            "x": -3,
+                            "y": -3,
+                            "width": 6,
+                            "height": 6
+                          }
+                        },
+                        {
+                          "id": "H9nhcfpgN",
+                          "type": "RichTextNode",
+                          "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                          "textStylePreset": "MilSWiIqT",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Estudos de caso",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:H9nhcfpgN:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                              "textStylePreset": "MilSWiIqT",
+                              "children": [
+                                {
+                                  "id": "v:H9nhcfpgN:0:0",
+                                  "type": "TextRun",
+                                  "text": "Estudos de caso",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "VMv98GaGw",
+                      "type": "RichTextNode",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                      "textStylePreset": "VSnQ4jmQa",
+                      "height": "auto",
+                      "maxWidth": "1000px",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h1",
+                      "text": "Desafios reais. Soluções estratégicas. Resultados mensuráveis.",
+                      "textEffect": {
+                        "threshold": 0.2,
+                        "trigger": "onInView",
+                        "tokenization": "word",
+                        "delay": "0.04s",
+                        "style": {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "18px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg",
+                          "blur": "6px",
+                          "transition": {
+                            "type": "tween",
+                            "ease": [
+                              0.2,
+                              0.8,
+                              0.2,
+                              1
+                            ],
+                            "duration": "0.7s",
+                            "delay": "0.05s"
+                          }
+                        }
+                      },
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:VMv98GaGw:0",
+                          "type": "TextBlock",
+                          "tag": "h1",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                          "textStylePreset": "VSnQ4jmQa",
+                          "children": [
+                            {
+                              "id": "v:VMv98GaGw:0:0",
+                              "type": "TextRun",
+                              "text": "Desafios reais. Soluções estratégicas. Resultados mensuráveis.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "DSIQkntqx",
+                      "type": "FrameNode",
+                      "height": "auto",
+                      "layout": "stack",
+                      "name": null,
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "end",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "space-between",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "pPPiqLNGI",
+                          "type": "RichTextNode",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                          "textStylePreset": "mHpl3Y__X",
+                          "height": "auto",
+                          "maxWidth": "520px",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Uma seleção de projetos em estratégia, crescimento, transformação e operações.",
+                          "textEffect": {
+                            "threshold": 0.2,
+                            "trigger": "onInView",
+                            "tokenization": "line",
+                            "delay": "0.08s",
+                            "style": {
+                              "opacity": 0,
+                              "x": "0px",
+                              "y": "18px",
+                              "scale": 1,
+                              "rotate": "0deg",
+                              "skewX": "0deg",
+                              "skewY": "0deg",
+                              "blur": "6px",
+                              "transition": {
+                                "type": "tween",
+                                "ease": [
+                                  0.2,
+                                  0.8,
+                                  0.2,
+                                  1
+                                ],
+                                "duration": "0.7s",
+                                "delay": "0.05s"
+                              }
+                            }
+                          },
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:pPPiqLNGI:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textAlignment": "start",
+                              "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                              "textStylePreset": "mHpl3Y__X",
+                              "children": [
+                                {
+                                  "id": "v:pPPiqLNGI:0:0",
+                                  "type": "TextRun",
+                                  "text": "Uma seleção de projetos em estratégia, crescimento, transformação e operações.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "QpxbXi5kW",
+                          "type": "ComponentInstanceNode",
+                          "$componentDisplayName": "Button",
+                          "paginationVariants": null,
+                          "component": "zQFLIJJh9",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "width": "auto",
+                          "$control__variant": "dBua6WgpV",
+                          "$control__bNkEyTSCI": "Agendar Consultoria",
+                          "$control__mLChxkvv0": "/book-a-consultation",
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "RTMgi8DZR",
+          "type": "FrameNode",
+          "name": "Work",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "120px 56px 120px 56px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "xQ6cLPuYQ",
+              "type": "FrameNode",
+              "name": "Container",
+              "gap": "40px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1280px",
+              "padding": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "yRBsIESmb",
+                  "type": "FrameNode",
+                  "name": "Filters",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": true,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "ZkmxIxvcU",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "CategoryTabs",
+                      "paginationVariants": null,
+                      "component": "codeFile/gPafqma:default",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__tabs": "Todos, Estratégia, Crescimento, Transformação, Operações",
+                      "$control__activeFill": "#000000",
+                      "$control__activeText": "#FFFFFF",
+                      "$control__fill": "#F3F3F5",
+                      "$control__text": "#0E0E10",
+                      "$control__radius": 9,
+                      "$control__gap": 8,
+                      "$control__font": {
+                        "variant": "Medium",
+                        "fontSize": "15px",
+                        "letterSpacing": "-0.03em",
+                        "lineHeight": "1em"
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "VqH0ZEn2B",
+                  "type": "FrameNode",
+                  "name": "Case List",
+                  "collectionList": {
+                    "collection": "paU2CLuFw",
+                    "repeatedDescendantId": "CElaaQ14H",
+                    "sorting": [
+                      {
+                        "variable": {
+                          "type": "reference",
+                          "id": "HumGIbZbg",
+                          "providerId": "VqH0ZEn2B"
+                        },
+                        "direction": "asc"
+                      }
+                    ]
+                  },
+                  "gap": "48px 12px",
+                  "gridAlignment": "start",
+                  "gridColumnCount": 3,
+                  "gridColumnMinWidth": "50px",
+                  "height": "auto",
+                  "layout": "grid",
+                  "padding": "0px",
+                  "position": "relative",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "CElaaQ14H",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Case Card",
+                      "paginationVariants": null,
+                      "component": "rDJqgcBh4",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__ZxvJcsnkp": {
+                        "type": "reference",
+                        "id": "fDMDq6cz7",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__PpHQ9ubKh": {
+                        "type": "reference",
+                        "id": "QM6ilWNp1",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__kc9mAyOlL": {
+                        "from": {
+                          "type": "reference",
+                          "id": "knfVBHuaD",
+                          "providerId": "VqH0ZEn2B"
+                        },
+                        "transforms": [
+                          {
+                            "name": "optionToDisplayName"
+                          }
+                        ]
+                      },
+                      "$control__cOtXPDZBD": {
+                        "type": "reference",
+                        "id": "D3eW15l_Q",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__gEHcn5bZa": {
+                        "type": "reference",
+                        "id": "A4PKYegCH",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__LKPmOVjL6": {
+                        "type": "reference",
+                        "id": "jWgBhrOXN",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__BTrassXTJ": {
+                        "type": "reference",
+                        "id": "GPHAIVx0R",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__vN8BHChxs": {
+                        "href": "/case-studies/:paU2CLuFw",
+                        "collectionItem": {
+                          "type": "reference",
+                          "id": "lro2ZpNhX",
+                          "providerId": "VqH0ZEn2B"
+                        }
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "qsbd6Hghe",
+          "type": "FrameNode",
+          "name": "CTA",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "0px 8px 8px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "PbDj8ycQb",
+              "type": "ComponentInstanceNode",
+              "$componentDisplayName": "CTA Banner",
+              "appearEffect": {
+                "trigger": "onInView",
+                "threshold": 0.15,
+                "replay": true,
+                "enter": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                },
+                "exit": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                }
+              },
+              "paginationVariants": null,
+              "component": "ftm0rGKrm",
+              "height": "auto",
+              "maxWidth": "1424px",
+              "name": null,
+              "position": "relative",
+              "width": "1fr",
+              "$control__variant": "yeEBKdwqi",
+              "$control__a_tMwJpoE": "Pronto para avançar?",
+              "$control__RJb5LgG_x": "Vamos transformar seu próximo desafio em uma oportunidade.",
+              "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+              "$control__BzIxSGzoQ": "Agendar Consultoria",
+              "$control__nTfNSLe5H": "/book-a-consultation",
+              "$control__DmE1fNn1I": "data:framer/asset-reference,Nl5ND0uNxdrXzT6zX341haQWAw.jpg?originalFilename=photo-1493397212122-2b85dda8106b%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1600",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 200
+      }
+    },
+    {
+      "id": "BSUXI9z42",
+      "type": "FrameNode",
+      "name": "Tablet",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Main Layout",
+      "$layoutTemplateId": "yyXYJL1tJ",
+      "$originalId": "qlELQ8uAe",
+      "fill": "#ffffff",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "1400px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "810px",
+      "children": [
+        {
+          "id": "BSUXI9z42VVIwPAo7j",
+          "type": "FrameNode",
+          "name": "Hero",
+          "$originalId": "VVIwPAo7j",
+          "$replicaId": "BSUXI9z42",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "8px 8px 0px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "BSUXI9z42m4LuHZM2s",
+              "type": "FrameNode",
+              "name": "Stage",
+              "$originalId": "m4LuHZM2s",
+              "$replicaId": "BSUXI9z42",
+              "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1424px",
+              "overflow": "clip",
+              "padding": "170px 24px 56px 24px",
+              "position": "relative",
+              "radius": "24px",
+              "stackAlignment": "center",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "BSUXI9z42bQCfsCFTl",
+                  "type": "RichTextNode",
+                  "name": "Texture",
+                  "$originalId": "bQCfsCFTl",
+                  "$replicaId": "BSUXI9z42",
+                  "fontName": "LED Dot",
+                  "fontSize": "11px",
+                  "fontStyle": "normal",
+                  "fontWeight": 400,
+                  "letterSpacing": "0.25em",
+                  "lineHeight": "1.7em",
+                  "textColor": "rgba(255, 255, 255, 0.1)",
+                  "height": "auto",
+                  "masks": [
+                    {
+                      "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 70%)",
+                      "maskComposite": "add",
+                      "maskMode": "luminance",
+                      "maskResize": "cover",
+                      "maskRepeat": "no-repeat",
+                      "maskPosition": "center"
+                    }
+                  ],
+                  "pointerEvents": "none",
+                  "position": "absolute",
+                  "tag": "p",
+                  "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                  "userSelect": "none",
+                  "width": "100%",
+                  "children": [
+                    {
+                      "id": "v:BSUXI9z42bQCfsCFTl:0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "LED Dot",
+                      "fontSize": "11px",
+                      "fontStyle": "normal",
+                      "fontWeight": 400,
+                      "letterSpacing": "0.25em",
+                      "lineHeight": "1.7em",
+                      "textColor": "rgba(255, 255, 255, 0.1)",
+                      "children": [
+                        {
+                          "id": "v:BSUXI9z42bQCfsCFTl:0:0",
+                          "type": "TextRun",
+                          "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "LED Dot",
+                          "fontSize": "11px",
+                          "fontStyle": "normal",
+                          "fontWeight": 400,
+                          "letterSpacing": "0.25em",
+                          "textColor": "rgba(255, 255, 255, 0.1)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "BSUXI9z42HrPL0J9ll",
+                  "type": "FrameNode",
+                  "name": "Hero Content",
+                  "$originalId": "HrPL0J9ll",
+                  "$replicaId": "BSUXI9z42",
+                  "gap": "28px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "maxWidth": "1280px",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "zIndex": 1,
+                  "children": [
+                    {
+                      "id": "BSUXI9z42Ua9lhULQs",
+                      "type": "FrameNode",
+                      "name": "Eyebrow",
+                      "$originalId": "Ua9lhULQs",
+                      "$replicaId": "BSUXI9z42",
+                      "gap": "8px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "BSUXI9z42NcaPx_hyx",
+                          "type": "FrameNode",
+                          "$originalId": "NcaPx_hyx",
+                          "$replicaId": "BSUXI9z42",
+                          "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                          "height": "6px",
+                          "name": null,
+                          "position": "relative",
+                          "radius": "3px",
+                          "width": "6px",
+                          "$rect": {
+                            "x": -3,
+                            "y": -3,
+                            "width": 6,
+                            "height": 6
+                          }
+                        },
+                        {
+                          "id": "BSUXI9z42H9nhcfpgN",
+                          "type": "RichTextNode",
+                          "$originalId": "H9nhcfpgN",
+                          "$replicaId": "BSUXI9z42",
+                          "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                          "textStylePreset": "MilSWiIqT",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Estudos de caso",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:BSUXI9z42H9nhcfpgN:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                              "textStylePreset": "MilSWiIqT",
+                              "children": [
+                                {
+                                  "id": "v:BSUXI9z42H9nhcfpgN:0:0",
+                                  "type": "TextRun",
+                                  "text": "Estudos de caso",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "BSUXI9z42VMv98GaGw",
+                      "type": "RichTextNode",
+                      "$originalId": "VMv98GaGw",
+                      "$replicaId": "BSUXI9z42",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                      "textStylePreset": "VSnQ4jmQa",
+                      "height": "auto",
+                      "maxWidth": "1000px",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h1",
+                      "text": "Desafios reais. Soluções estratégicas. Resultados mensuráveis.",
+                      "textEffect": {
+                        "threshold": 0.2,
+                        "trigger": "onInView",
+                        "tokenization": "word",
+                        "delay": "0.04s",
+                        "style": {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "18px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg",
+                          "blur": "6px",
+                          "transition": {
+                            "type": "tween",
+                            "ease": [
+                              0.2,
+                              0.8,
+                              0.2,
+                              1
+                            ],
+                            "duration": "0.7s",
+                            "delay": "0.05s"
+                          }
+                        }
+                      },
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:BSUXI9z42VMv98GaGw:0",
+                          "type": "TextBlock",
+                          "tag": "h1",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                          "textStylePreset": "VSnQ4jmQa",
+                          "children": [
+                            {
+                              "id": "v:BSUXI9z42VMv98GaGw:0:0",
+                              "type": "TextRun",
+                              "text": "Desafios reais. Soluções estratégicas. Resultados mensuráveis.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "BSUXI9z42DSIQkntqx",
+                      "type": "FrameNode",
+                      "$originalId": "DSIQkntqx",
+                      "$replicaId": "BSUXI9z42",
+                      "height": "auto",
+                      "layout": "stack",
+                      "name": null,
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "end",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "space-between",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "BSUXI9z42pPPiqLNGI",
+                          "type": "RichTextNode",
+                          "$originalId": "pPPiqLNGI",
+                          "$replicaId": "BSUXI9z42",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                          "textStylePreset": "mHpl3Y__X",
+                          "height": "auto",
+                          "maxWidth": "520px",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Uma seleção de projetos em estratégia, crescimento, transformação e operações.",
+                          "textEffect": {
+                            "threshold": 0.2,
+                            "trigger": "onInView",
+                            "tokenization": "line",
+                            "delay": "0.08s",
+                            "style": {
+                              "opacity": 0,
+                              "x": "0px",
+                              "y": "18px",
+                              "scale": 1,
+                              "rotate": "0deg",
+                              "skewX": "0deg",
+                              "skewY": "0deg",
+                              "blur": "6px",
+                              "transition": {
+                                "type": "tween",
+                                "ease": [
+                                  0.2,
+                                  0.8,
+                                  0.2,
+                                  1
+                                ],
+                                "duration": "0.7s",
+                                "delay": "0.05s"
+                              }
+                            }
+                          },
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:BSUXI9z42pPPiqLNGI:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textAlignment": "start",
+                              "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                              "textStylePreset": "mHpl3Y__X",
+                              "children": [
+                                {
+                                  "id": "v:BSUXI9z42pPPiqLNGI:0:0",
+                                  "type": "TextRun",
+                                  "text": "Uma seleção de projetos em estratégia, crescimento, transformação e operações.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "BSUXI9z42QpxbXi5kW",
+                          "type": "ComponentInstanceNode",
+                          "$componentDisplayName": "Button",
+                          "$originalId": "QpxbXi5kW",
+                          "$replicaId": "BSUXI9z42",
+                          "paginationVariants": null,
+                          "component": "zQFLIJJh9",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "width": "auto",
+                          "$control__variant": "dBua6WgpV",
+                          "$control__bNkEyTSCI": "Agendar Consultoria",
+                          "$control__mLChxkvv0": "/book-a-consultation",
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "BSUXI9z42RTMgi8DZR",
+          "type": "FrameNode",
+          "name": "Work",
+          "$originalId": "RTMgi8DZR",
+          "$replicaId": "BSUXI9z42",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "88px 32px 88px 32px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "BSUXI9z42xQ6cLPuYQ",
+              "type": "FrameNode",
+              "name": "Container",
+              "$originalId": "xQ6cLPuYQ",
+              "$replicaId": "BSUXI9z42",
+              "gap": "40px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1280px",
+              "padding": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "BSUXI9z42yRBsIESmb",
+                  "type": "FrameNode",
+                  "name": "Filters",
+                  "$originalId": "yRBsIESmb",
+                  "$replicaId": "BSUXI9z42",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": true,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "BSUXI9z42ZkmxIxvcU",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "CategoryTabs",
+                      "$originalId": "ZkmxIxvcU",
+                      "$replicaId": "BSUXI9z42",
+                      "paginationVariants": null,
+                      "component": "codeFile/gPafqma:default",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__tabs": "Todos, Estratégia, Crescimento, Transformação, Operações",
+                      "$control__activeFill": "#000000",
+                      "$control__activeText": "#FFFFFF",
+                      "$control__fill": "#F3F3F5",
+                      "$control__text": "#0E0E10",
+                      "$control__radius": 9,
+                      "$control__gap": 8,
+                      "$control__font": {
+                        "variant": "Medium",
+                        "fontSize": "15px",
+                        "letterSpacing": "-0.03em",
+                        "lineHeight": "1em"
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "BSUXI9z42VqH0ZEn2B",
+                  "type": "FrameNode",
+                  "name": "Case List",
+                  "$originalId": "VqH0ZEn2B",
+                  "$replicaId": "BSUXI9z42",
+                  "collectionList": {
+                    "collection": "paU2CLuFw",
+                    "repeatedDescendantId": "CElaaQ14H",
+                    "sorting": [
+                      {
+                        "variable": {
+                          "type": "reference",
+                          "id": "HumGIbZbg",
+                          "providerId": "BSUXI9z42VqH0ZEn2B"
+                        },
+                        "direction": "asc"
+                      }
+                    ]
+                  },
+                  "gap": "48px 12px",
+                  "gridAlignment": "start",
+                  "gridColumnCount": 2,
+                  "gridColumnMinWidth": "50px",
+                  "height": "auto",
+                  "layout": "grid",
+                  "padding": "0px",
+                  "position": "relative",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "BSUXI9z42CElaaQ14H",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Case Card",
+                      "$originalId": "CElaaQ14H",
+                      "$replicaId": "BSUXI9z42",
+                      "paginationVariants": null,
+                      "component": "rDJqgcBh4",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__ZxvJcsnkp": {
+                        "type": "reference",
+                        "id": "fDMDq6cz7",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__PpHQ9ubKh": {
+                        "type": "reference",
+                        "id": "QM6ilWNp1",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__kc9mAyOlL": {
+                        "from": {
+                          "type": "reference",
+                          "id": "knfVBHuaD",
+                          "providerId": "VqH0ZEn2B"
+                        },
+                        "transforms": [
+                          {
+                            "name": "optionToDisplayName"
+                          }
+                        ]
+                      },
+                      "$control__cOtXPDZBD": {
+                        "type": "reference",
+                        "id": "D3eW15l_Q",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__gEHcn5bZa": {
+                        "type": "reference",
+                        "id": "A4PKYegCH",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__LKPmOVjL6": {
+                        "type": "reference",
+                        "id": "jWgBhrOXN",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__BTrassXTJ": {
+                        "type": "reference",
+                        "id": "GPHAIVx0R",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__vN8BHChxs": {
+                        "href": "/case-studies/:paU2CLuFw",
+                        "collectionItem": {
+                          "type": "reference",
+                          "id": "lro2ZpNhX",
+                          "providerId": "VqH0ZEn2B"
+                        }
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "BSUXI9z42qsbd6Hghe",
+          "type": "FrameNode",
+          "name": "CTA",
+          "$originalId": "qsbd6Hghe",
+          "$replicaId": "BSUXI9z42",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "0px 8px 8px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "BSUXI9z42PbDj8ycQb",
+              "type": "ComponentInstanceNode",
+              "$componentDisplayName": "CTA Banner",
+              "$originalId": "PbDj8ycQb",
+              "$replicaId": "BSUXI9z42",
+              "appearEffect": {
+                "trigger": "onInView",
+                "threshold": 0.15,
+                "replay": true,
+                "enter": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                },
+                "exit": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                }
+              },
+              "paginationVariants": null,
+              "component": "ftm0rGKrm",
+              "height": "auto",
+              "maxWidth": "1424px",
+              "name": null,
+              "position": "relative",
+              "width": "1fr",
+              "$control__variant": "yeEBKdwqi",
+              "$control__a_tMwJpoE": "Pronto para avançar?",
+              "$control__RJb5LgG_x": "Vamos transformar seu próximo desafio em uma oportunidade.",
+              "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+              "$control__BzIxSGzoQ": "Agendar Consultoria",
+              "$control__nTfNSLe5H": "/book-a-consultation",
+              "$control__DmE1fNn1I": "data:framer/asset-reference,Nl5ND0uNxdrXzT6zX341haQWAw.jpg?originalFilename=photo-1493397212122-2b85dda8106b%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1600",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 1400,
+        "y": 0,
+        "width": 810,
+        "height": 200
+      }
+    },
+    {
+      "id": "iOaMZtykE",
+      "type": "FrameNode",
+      "name": "Phone",
+      "$isReplica": true,
+      "$layoutTemplateDisplayName": "Main Layout",
+      "$layoutTemplateId": "yyXYJL1tJ",
+      "$originalId": "qlELQ8uAe",
+      "fill": "#ffffff",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "2400px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "390px",
+      "children": [
+        {
+          "id": "iOaMZtykEVVIwPAo7j",
+          "type": "FrameNode",
+          "name": "Hero",
+          "$originalId": "VVIwPAo7j",
+          "$replicaId": "iOaMZtykE",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "8px 8px 0px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "iOaMZtykEm4LuHZM2s",
+              "type": "FrameNode",
+              "name": "Stage",
+              "$originalId": "m4LuHZM2s",
+              "$replicaId": "iOaMZtykE",
+              "fill": "var(--token-a59f7344-9581-496a-b564-3b1c9f25e5db)",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1424px",
+              "overflow": "clip",
+              "padding": "150px 12px 40px 12px",
+              "position": "relative",
+              "radius": "18px",
+              "stackAlignment": "center",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "iOaMZtykEbQCfsCFTl",
+                  "type": "RichTextNode",
+                  "name": "Texture",
+                  "$originalId": "bQCfsCFTl",
+                  "$replicaId": "iOaMZtykE",
+                  "fontName": "LED Dot",
+                  "fontSize": "11px",
+                  "fontStyle": "normal",
+                  "fontWeight": 400,
+                  "letterSpacing": "0.25em",
+                  "lineHeight": "1.7em",
+                  "textColor": "rgba(255, 255, 255, 0.1)",
+                  "height": "auto",
+                  "masks": [
+                    {
+                      "mask": "linear-gradient(200deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 70%)",
+                      "maskComposite": "add",
+                      "maskMode": "luminance",
+                      "maskResize": "cover",
+                      "maskRepeat": "no-repeat",
+                      "maskPosition": "center"
+                    }
+                  ],
+                  "pointerEvents": "none",
+                  "position": "absolute",
+                  "tag": "p",
+                  "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                  "userSelect": "none",
+                  "width": "100%",
+                  "children": [
+                    {
+                      "id": "v:iOaMZtykEbQCfsCFTl:0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "LED Dot",
+                      "fontSize": "11px",
+                      "fontStyle": "normal",
+                      "fontWeight": 400,
+                      "letterSpacing": "0.25em",
+                      "lineHeight": "1.7em",
+                      "textColor": "rgba(255, 255, 255, 0.1)",
+                      "children": [
+                        {
+                          "id": "v:iOaMZtykEbQCfsCFTl:0:0",
+                          "type": "TextRun",
+                          "text": "× 6 + + 2 8 2 8 8 + × 4 0 + 2 0 0 + × 0 4 + 6 4 2 + 2 0 + 2 4 4 2 0 0 8 2 0 4 2 6 + 4 6 × × 6 4 2 8 4 + + + 2 + + 6 + 0 6 6 6 + 8 × 0 + + 8 × 6 0 4 4 × 0 8 × 8 × + % × 6 × 4 × 2 + 6 4 × 6 0 4 6 0 × 0 0 4 2 2 8 · + 4 8 8 8 0 0 4 8 2 0 8 + + 0 2 × 8 4 × 8 4 0 + 6 × 6 0 0 + 0 + 4 8 8 × 6 × 0 2 0 + 8 0 4 6 6 + 2 2 8 4 8 0 × × × 2 × + 4 8 6 2 × 0 2 4 4 0 × 2 6 4 0 6 2 × + 2 2 6 2 × 4 6 2 0 2 4 6 0 0 + 8 2 0 + × 0 8 2 8 4 % 2 + 2 4 + 0 4 6 0 × 2 6 2 0 0 8 6 4 4 4 6 6 + 8 6 8 0 0 2 4 × × 4 6 6 4 6 × 6 0 0 2 × × 0 0 0 × 6 4 0 0 2 6 + 0 0 4 × 8 0 × 8 6 6 + 6 8 0 + 6 + 0 × 2 0 0 2 8 6 4 6 2 0 0 8 4 2 + 8 0 6 6 8 0 2 + × 8 × 4 6 0 + 8 0 2 × × 6 + + + 4 + 2 0 0 × 2 4 × 0 × 0 + × 6 + 0 0 × + 2 + 6 0 6 8 8 8 × + + 2 2 2 2 8 + 0 4 + × 8 + × 2 2 + 4 + + 4 0 8 6 × 0 0 6 4 + 4 0 4 × + × 8 + 2 × 4 0 4 6 4 8 2 × 8 4 0 6 0 × 4 × × 8 6 2 + % 0 × + 2 0 0 6 × + 8 2 8 4 4 0 + 4 0 × + × 2 + × × 8 + 4 × + + 8 6 6 2 6 8 6 8 2 4 2 + + 8 2 2 × 2 × × 8 4 0 4 0 4 9 8 8 4 0 2 0 6 × 8 + 8 + 6 4 × 4 × + + 8 0 × 2 0 2 + 0 0 × 2 2 8 4 6 8 0 + 4 4 6 6 × 2 2 × 2 × 4 2 8 × 4 4 2 0 6 + 4 × 0 8 8 + 8 4 6 8 × + 4 × 4 4 × 8 2 2 8 4 6 6 8 0 6 8 4 2 + 0 8 8 + 6 × + 4 × 4 + 0 8 6 4 0 4 0 2 8 × × 6 8 0 4 6 × 6 2 0 × 2 2 2 6 × + 8 + + × × 3 2 2 6 8 6 4 4 2 4 2 0 6 × 4 8 0 + 6 2 × 2 + 2 8 6 0 2 8 6 4 + 4 × 6 8 0 0 2 6 2 4 6 4 2 4 4 0 8 + 6 8 2 + × × × 2 + 6 6 0 0 8 0 6 0 0 4 + 4 8 4 2 4 4 2 8 6 2 + × 6 8 8 6 × 8 + 4 2 + × 4 4 × 8 7 0 6 + + 0 4 6 2 6 × 2 2 6 2 6 × 2 6 6 8 8 × 0 8 4 × 0 4 2 0 2 8 2 6 + 2 8 2 2 + × + 4 8 8 × × 2 6 6 4 × + 8 4 8 × 0 8 2 × 4 + 2 6 6 8 × + × 8 × × + 4 2 6 + 4 + × × 8 0 + × 0 0 6 × 2 6 6 4 + 4 0 0 0 6 2 0 + × · 0 2 6 × 6 8 0 4 4 8 4 2 + × 2 × 6 × 6 8 + 2 2 4 4 8 6 8 × 4 6 2 4 × 4 2 0 + × 0 2 0 8 2 × × × 6 2 4 × + × 8 0 6 8 6 6 4 × 6 8 + 0 + 8 2 + 6 × × 0 + × 0 × 8 8 0 + × 8 2 4 8 × 8 6 4 2 × 2 8 0 2 0 × 0 × 0 × 4 × + + × × 0 6 0 4 4 + 0 4 0 6 2 6 × 6 0 6 × 6 2 6 8 + 8 6 + 2 + 2 2 2 2 0 × 4 + 4 2 6 2 6 4 8 6 × 6 0 4 8 2 4 4 × 6 0 6 4 4 8 0 0 × 4 + + 4 4 + 8 8 × 0 × 8 + 6 4 8 8 6 0 8 4 0 0 2 0 × × 8 8 6 2 4 4 4 × 6 6 0 2 0 6 6 4 × 6 2 × + 2 × + 4 2 4 8 6 × × % + + 0 + + 0 6 6 4 2 + 4 2 0 + 8 4 8 6 + 8 6 × 0 2 + 8 2 × 4 × 2 + × 6 2 4 6 4 2 2 6 8 0 + 4 4 4 2 6 6 6 6 8 4 6 8 + 0 2 6 8 4 4 × 2 4 2 6 × 6 0 8 0 2 6 × 0 2 0 4 4 6 + 0 6 8 + × 4 + + + × 0 · × 0 + + 0 2 4 2 2 × 4 + 0 × 2 4 4 8 + + 0 7 6 0 0 + 4 2 + 6 2 4 0 + + × × 2 4 0 0 + 0 + + × + 6 0 6 4 4 × 4 6 8 4 4 + 0 + 0 8 4 4 + × 6 0 0 × 4 6 + + 4 6 6 4 4 8 × 4 4 6 + 8 1 4 8 × × 8 2 8 8 + + 6 4 × × × 0 6 0 0 5 6 0 + × 2 × × 4 × 4 8 6 2 + × + 6 + 2 × 2 + 6 × 8 4 + + 6 8 2 0 6 6 4 × + 4 + 4 2 + 4 2 0 0 4 + 6 0 6 4 0 2 0 × 2 8 0 × 0 + + 2 8 0 2 8 4 2 4 0 2 8 6 + 4 4 × × 2 × 2 0 8 4 2 0 × 6 8 6 6 + + 4 4 + + 6 × × 8 2 2 0 0 6 2 + 6 8 2 4 4 + 4 8 4 8 0 0 0 4 0 8 × 2 + 2 6 6 4 6 0 8 0 4 4 + 4 6 6 × 2 + 2 0 4 × + 0 4 8 8 8 4 6 4 2 2 × + 4 0 + × 0 4 6 8 0 2 × × 2 4 0 2 6 2 × + + 8 8 2 6 × 8 4 2 8 4 × + 6 8 6 4 2 + 0 4 × 0 6 2 0 4 × 4 8 × × + + 4 8 + 2 × 6 4 4 0 8 2 8 2 0 0 0 0 6 6 2 0 6 × 2 4 8 2 6 + 6 2 × 4 + 4 0 × × 0 × + + × 8 + × + + 0 2 · + 2 6 2 0 4 6 8 6 2 4 2 0 4 4 2 × 4 8 + 4 × 8 + + 4 × 4 4 4 2 4 2 8 6 4 + + 8 0 6 8 6 × 2 4 × + 6 2 6 0 2 6 6 0 6 2 + 8 × 0 × + 8 + 2 6 + 4 8 8 4 8 0 4 0 4 4 0 2 2 4 0 8 0 2 4 × 6 4 × 0 8 0 2 4 + 0 2 × 8 8 × + 2 6 2 0 + × 0 4 + 4 0 × 0 6 6 4 4 + + × × 4 × 4 × 4 + × 4 8 6 6 × 4 × 8 2 4 + 4 8 0 + + 0 6 + + + 4 2 × + 8 2 + 8 8 0 6 + × 2 0 + × 0 8 0 6 0 4 0 6 2 2 2 2 6 × 6 + + 6 + 6 2 × 0 8 0 4 × 4 + 2 + 2 4 × × × + × 6 + + 0 × 4 8 4 + + 0 6 4 4 4 2 0 2 × 8 8 4 6 2 0 × 6 2 6 8 4 + + 6 × 6 × 8 8 8 6 2 + × 0 + 6 6 2 × 6 × 8 + 2 + 4 6 + 4 8 4 × 6 4 × 4 + 4 × 0 6 + × × + + 6 2 6 + 0 6 × 4 0 6 2 4 0 8 8 6 4 + × 6 × 2 0 × 8 6 6 8 2 + + 6 8 2 0 4 2 + + + 0 × 4 × + 4 + 8 4 0 1 × 6 8 6 2 6 + 6 0 4 2 × + 0 + 8 + 2 0 × 2 2 4 4 6 4 2 × 8 4 + 6 + 2 × 8 8 2 4 0 6 4 2 × 8 8 0 6 8 8 × + 8 2 6 × × 0 + + 0 6 6 × 0 2 0 6 + 8 2 4 6 4 0 4 2 + 6 2 + 4 8 8 2 4 8 0 2 + + + 0 0 6 + 0 6 0 0 × 4 4 + + × 4 × × 8 6 6 + 6 2 × 6 2 8 6 2 + 0 8 2 + 6 × 4 4 8 6 2 2 + 2 + 6 8 × 6 8 4 0 8 2 6 6 4 4 4 8 × + 2 0 + 2 2 × × 6 4 + 2 2 0 2 + 8 6 8 6 0 6 6 6 8 × 8 × 2 0 8 4 + + 2 + + 2 × × 2 2 6 4 6 × 8 4 6 0 8 × × 4 2 + × 0 0 × 6 × 6 8 × 4 0 4 + 2 × 8 2 8 + × 0 6 6 6 6 8 2 2 + + 6 2 6 8 8 + 0 8 4 0 4 6 8 0 + + 6 4 8 + × 8 6 2 2 6 0 × + 7 × 4 + 8 0 0 4 2 2 6 8 0 2 0 + 8 4 2 0 × + 8 × 2 8 6 × 4 4 + 8 × 8 6 8 0 8 + 0 × 6 8 + + + 8 0 4 8 8 6 8 8 2 2 + 6 2 0 8 4 × + × + 8 0 × 4 6 × × × 2 2 2 2 0 8 0 0 + 8 + + × 4 4 + 6 8 6 8 + × 4 2 0 6 × 4 2 0 6 0 × 8 0 4 6 0 × 2 8 8 × 4 2 4 6 6 × × 6 8 6 4 4 + 6 + 4 8 0 6 + 2 4 4 6 + 2 4 0 0 6 0 8 4 0 + + 8 2 8 × 8 6 8 8 + × × 2 8 0 0 × 2 0 2 × + 0 8 + 4 2 × 8 0 2 4 6 0 × 4 + 8 0 8 × 0 + 8 6 2 + + 0 + 6 8 0 × 4 × 8 8 8 0 4 6 + + + + 6 2 2 4 2 8 · 2 2 2 8 8 6 2 × + × 4 + 2 6 × 0 8 6 2 0 × 4 4 + + × × × × 6 2 0 6 6 4 2 2 2 0 2 6 × 6 4 6 8 4 × 2 6 6 0 4 × 0 × 2 × 6 8 + 6 4 0 0 6 + 0 + + 4 0 8 × 8 8 2 × 4 × × 8 × + + 8 × + 8 6 + 4 8 2 2 4 × 6 4 0 × + 6 6 + 4 6 8 2 8 + 8 × 4 4 + 8 8 0 8 0 + × × 2 0 6 + 4 0 × 2 6 6 2 × × 6 6 + × + + 4 0 8 4 × × 4 + 6 8 + 2 0 4 2 × + 4 4 × × + 0 × 0 6 2 2 0 2 2 × 8 0 2 8 × 4 2 4 + 0 + 2 6 × 6 × 0 + 6 × 0 8 4 0 2 + 8 4 6 2 8 4 8 0 × 0 4 8 4 8 2 6 × 2 × 6 8 8 2 2 + 2 6 8 + 4 + 0 2 0 + 8 6 6 2 0 4 × 2 6 0 0 8 + + 4 × 8 2 8 0 0 × 0 6 2 0 ",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "LED Dot",
+                          "fontSize": "11px",
+                          "fontStyle": "normal",
+                          "fontWeight": 400,
+                          "letterSpacing": "0.25em",
+                          "textColor": "rgba(255, 255, 255, 0.1)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "iOaMZtykEHrPL0J9ll",
+                  "type": "FrameNode",
+                  "name": "Hero Content",
+                  "$originalId": "HrPL0J9ll",
+                  "$replicaId": "iOaMZtykE",
+                  "gap": "28px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "maxWidth": "1280px",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "zIndex": 1,
+                  "children": [
+                    {
+                      "id": "iOaMZtykEUa9lhULQs",
+                      "type": "FrameNode",
+                      "name": "Eyebrow",
+                      "$originalId": "Ua9lhULQs",
+                      "$replicaId": "iOaMZtykE",
+                      "gap": "8px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "iOaMZtykENcaPx_hyx",
+                          "type": "FrameNode",
+                          "$originalId": "NcaPx_hyx",
+                          "$replicaId": "iOaMZtykE",
+                          "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                          "height": "6px",
+                          "name": null,
+                          "position": "relative",
+                          "radius": "3px",
+                          "width": "6px",
+                          "$rect": {
+                            "x": -3,
+                            "y": -3,
+                            "width": 6,
+                            "height": 6
+                          }
+                        },
+                        {
+                          "id": "iOaMZtykEH9nhcfpgN",
+                          "type": "RichTextNode",
+                          "$originalId": "H9nhcfpgN",
+                          "$replicaId": "iOaMZtykE",
+                          "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                          "textStylePreset": "MilSWiIqT",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Estudos de caso",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:iOaMZtykEH9nhcfpgN:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                              "textStylePreset": "MilSWiIqT",
+                              "children": [
+                                {
+                                  "id": "v:iOaMZtykEH9nhcfpgN:0:0",
+                                  "type": "TextRun",
+                                  "text": "Estudos de caso",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "iOaMZtykEVMv98GaGw",
+                      "type": "RichTextNode",
+                      "$originalId": "VMv98GaGw",
+                      "$replicaId": "iOaMZtykE",
+                      "textAlignment": "start",
+                      "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                      "textStylePreset": "VSnQ4jmQa",
+                      "height": "auto",
+                      "maxWidth": "1000px",
+                      "name": null,
+                      "position": "relative",
+                      "tag": "h1",
+                      "text": "Desafios reais. Soluções estratégicas. Resultados mensuráveis.",
+                      "textEffect": {
+                        "threshold": 0.2,
+                        "trigger": "onInView",
+                        "tokenization": "word",
+                        "delay": "0.04s",
+                        "style": {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "18px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg",
+                          "blur": "6px",
+                          "transition": {
+                            "type": "tween",
+                            "ease": [
+                              0.2,
+                              0.8,
+                              0.2,
+                              1
+                            ],
+                            "duration": "0.7s",
+                            "delay": "0.05s"
+                          }
+                        }
+                      },
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "v:iOaMZtykEVMv98GaGw:0",
+                          "type": "TextBlock",
+                          "tag": "h1",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)",
+                          "textStylePreset": "VSnQ4jmQa",
+                          "children": [
+                            {
+                              "id": "v:iOaMZtykEVMv98GaGw:0:0",
+                              "type": "TextRun",
+                              "text": "Desafios reais. Soluções estratégicas. Resultados mensuráveis.",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "textColor": "var(--token-e6897ce7-23b4-4406-9b25-94e1d6dae056)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "iOaMZtykEDSIQkntqx",
+                      "type": "FrameNode",
+                      "$originalId": "DSIQkntqx",
+                      "$replicaId": "iOaMZtykE",
+                      "gap": "24px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "name": null,
+                      "padding": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "iOaMZtykEpPPiqLNGI",
+                          "type": "RichTextNode",
+                          "$originalId": "pPPiqLNGI",
+                          "$replicaId": "iOaMZtykE",
+                          "textAlignment": "start",
+                          "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                          "textStylePreset": "mHpl3Y__X",
+                          "height": "auto",
+                          "maxWidth": "520px",
+                          "name": null,
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Uma seleção de projetos em estratégia, crescimento, transformação e operações.",
+                          "textEffect": {
+                            "threshold": 0.2,
+                            "trigger": "onInView",
+                            "tokenization": "line",
+                            "delay": "0.08s",
+                            "style": {
+                              "opacity": 0,
+                              "x": "0px",
+                              "y": "18px",
+                              "scale": 1,
+                              "rotate": "0deg",
+                              "skewX": "0deg",
+                              "skewY": "0deg",
+                              "blur": "6px",
+                              "transition": {
+                                "type": "tween",
+                                "ease": [
+                                  0.2,
+                                  0.8,
+                                  0.2,
+                                  1
+                                ],
+                                "duration": "0.7s",
+                                "delay": "0.05s"
+                              }
+                            }
+                          },
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:iOaMZtykEpPPiqLNGI:0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textAlignment": "start",
+                              "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)",
+                              "textStylePreset": "mHpl3Y__X",
+                              "children": [
+                                {
+                                  "id": "v:iOaMZtykEpPPiqLNGI:0:0",
+                                  "type": "TextRun",
+                                  "text": "Uma seleção de projetos em estratégia, crescimento, transformação e operações.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "textColor": "var(--token-f33ce301-51bd-492e-bd98-4c667929340d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "iOaMZtykEQpxbXi5kW",
+                          "type": "ComponentInstanceNode",
+                          "$componentDisplayName": "Button",
+                          "$originalId": "QpxbXi5kW",
+                          "$replicaId": "iOaMZtykE",
+                          "paginationVariants": null,
+                          "component": "zQFLIJJh9",
+                          "height": "auto",
+                          "name": null,
+                          "position": "relative",
+                          "width": "auto",
+                          "$control__variant": "dBua6WgpV",
+                          "$control__bNkEyTSCI": "Agendar Consultoria",
+                          "$control__mLChxkvv0": "/book-a-consultation",
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "iOaMZtykERTMgi8DZR",
+          "type": "FrameNode",
+          "name": "Work",
+          "$originalId": "RTMgi8DZR",
+          "$replicaId": "iOaMZtykE",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "64px 20px 64px 20px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "iOaMZtykExQ6cLPuYQ",
+              "type": "FrameNode",
+              "name": "Container",
+              "$originalId": "xQ6cLPuYQ",
+              "$replicaId": "iOaMZtykE",
+              "gap": "36px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "1280px",
+              "padding": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "iOaMZtykEyRBsIESmb",
+                  "type": "FrameNode",
+                  "name": "Filters",
+                  "$originalId": "yRBsIESmb",
+                  "$replicaId": "iOaMZtykE",
+                  "gap": "8px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": true,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "iOaMZtykEZkmxIxvcU",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "CategoryTabs",
+                      "$originalId": "ZkmxIxvcU",
+                      "$replicaId": "iOaMZtykE",
+                      "paginationVariants": null,
+                      "component": "codeFile/gPafqma:default",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__tabs": "Todos, Estratégia, Crescimento, Transformação, Operações",
+                      "$control__activeFill": "#000000",
+                      "$control__activeText": "#FFFFFF",
+                      "$control__fill": "#F3F3F5",
+                      "$control__text": "#0E0E10",
+                      "$control__radius": 9,
+                      "$control__gap": 8,
+                      "$control__font": {
+                        "variant": "Medium",
+                        "fontSize": "15px",
+                        "letterSpacing": "-0.03em",
+                        "lineHeight": "1em"
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "iOaMZtykEVqH0ZEn2B",
+                  "type": "FrameNode",
+                  "name": "Case List",
+                  "$originalId": "VqH0ZEn2B",
+                  "$replicaId": "iOaMZtykE",
+                  "collectionList": {
+                    "collection": "paU2CLuFw",
+                    "repeatedDescendantId": "CElaaQ14H",
+                    "sorting": [
+                      {
+                        "variable": {
+                          "type": "reference",
+                          "id": "HumGIbZbg",
+                          "providerId": "iOaMZtykEVqH0ZEn2B"
+                        },
+                        "direction": "asc"
+                      }
+                    ]
+                  },
+                  "gap": "36px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "padding": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "iOaMZtykECElaaQ14H",
+                      "type": "ComponentInstanceNode",
+                      "$componentDisplayName": "Case Card",
+                      "$originalId": "CElaaQ14H",
+                      "$replicaId": "iOaMZtykE",
+                      "paginationVariants": null,
+                      "component": "rDJqgcBh4",
+                      "height": "auto",
+                      "name": null,
+                      "position": "relative",
+                      "width": "1fr",
+                      "$control__ZxvJcsnkp": {
+                        "type": "reference",
+                        "id": "fDMDq6cz7",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__PpHQ9ubKh": {
+                        "type": "reference",
+                        "id": "QM6ilWNp1",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__kc9mAyOlL": {
+                        "from": {
+                          "type": "reference",
+                          "id": "knfVBHuaD",
+                          "providerId": "VqH0ZEn2B"
+                        },
+                        "transforms": [
+                          {
+                            "name": "optionToDisplayName"
+                          }
+                        ]
+                      },
+                      "$control__cOtXPDZBD": {
+                        "type": "reference",
+                        "id": "D3eW15l_Q",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__gEHcn5bZa": {
+                        "type": "reference",
+                        "id": "A4PKYegCH",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__LKPmOVjL6": {
+                        "type": "reference",
+                        "id": "jWgBhrOXN",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__BTrassXTJ": {
+                        "type": "reference",
+                        "id": "GPHAIVx0R",
+                        "providerId": "VqH0ZEn2B"
+                      },
+                      "$control__vN8BHChxs": {
+                        "href": "/case-studies/:paU2CLuFw",
+                        "collectionItem": {
+                          "type": "reference",
+                          "id": "lro2ZpNhX",
+                          "providerId": "VqH0ZEn2B"
+                        }
+                      },
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "iOaMZtykEqsbd6Hghe",
+          "type": "FrameNode",
+          "name": "CTA",
+          "$originalId": "qsbd6Hghe",
+          "$replicaId": "iOaMZtykE",
+          "gap": "0px",
+          "height": "auto",
+          "htmlTag": "section",
+          "layout": "stack",
+          "padding": "0px 8px 8px 8px",
+          "position": "relative",
+          "stackAlignment": "center",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "iOaMZtykEPbDj8ycQb",
+              "type": "ComponentInstanceNode",
+              "$componentDisplayName": "CTA Banner",
+              "$originalId": "PbDj8ycQb",
+              "$replicaId": "iOaMZtykE",
+              "appearEffect": {
+                "trigger": "onInView",
+                "threshold": 0.15,
+                "replay": true,
+                "enter": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                },
+                "exit": {
+                  "opacity": 0,
+                  "x": 0,
+                  "y": 24,
+                  "scale": 1,
+                  "rotate": 0,
+                  "rotateX": 0,
+                  "rotateY": 0,
+                  "skewX": 0,
+                  "skewY": 0,
+                  "transition": {
+                    "type": "tween",
+                    "ease": [
+                      0.2,
+                      0.8,
+                      0.2,
+                      1
+                    ],
+                    "duration": "0.8s",
+                    "delay": "0s",
+                    "stagger": "0s"
+                  }
+                }
+              },
+              "paginationVariants": null,
+              "component": "ftm0rGKrm",
+              "height": "auto",
+              "maxWidth": "1424px",
+              "name": null,
+              "position": "relative",
+              "width": "1fr",
+              "$control__variant": "ASIN1iFqD",
+              "$control__a_tMwJpoE": "Pronto para avançar?",
+              "$control__RJb5LgG_x": "Vamos transformar seu próximo desafio em uma oportunidade.",
+              "$control__b76A3zOte": "Conte-nos onde sua empresa está hoje, aonde você quer chegar e o que está no caminho.",
+              "$control__BzIxSGzoQ": "Agendar Consultoria",
+              "$control__nTfNSLe5H": "/book-a-consultation",
+              "$control__DmE1fNn1I": "data:framer/asset-reference,Nl5ND0uNxdrXzT6zX341haQWAw.jpg?originalFilename=photo-1493397212122-2b85dda8106b%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=2400&height=1600",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 2400,
+        "y": 0,
+        "width": 390,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

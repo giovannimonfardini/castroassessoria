@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "Jh8Cl9wnK",
+    "type": "FrameNode",
+    "name": "About",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "120px 56px 120px 56px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "ZwJ7IRze1",
+        "type": "FrameNode",
+        "name": "Container",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "rM2A0iiQ6",
+            "type": "FrameNode",
+            "gap": "64px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "u4kdJYml3",
+                "type": "FrameNode",
+                "name": "Image",
+                "appearEffect": {
+                  "trigger": "onInView",
+                  "threshold": 0.15,
+                  "replay": true,
+                  "enter": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0s",
+                      "stagger": "0s"
+                    }
+                  },
+                  "exit": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0s",
+                      "stagger": "0s"
+                    }
+                  }
+                },
+                "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+                "height": "520px",
+                "overflow": "clip",
+                "position": "relative",
+                "radius": "24px",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "rspGpx1iy",
+                    "type": "FrameNode",
+                    "name": "Photo",
+                    "fill": "data:framer/asset-reference,castro-assessoria.webp?width=1363&height=2048",
+                    "fillImagePositionY": "15%",
+                    "height": "100%",
+                    "styleTransformEffect": {
+                      "trigger": "onInView",
+                      "viewport": "start",
+                      "sections": [
+                        {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1.1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        },
+                        {
+                          "opacity": 1,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        }
+                      ]
+                    },
+                    "width": "100%"
+                  }
+                ]
+              },
+              {
+                "id": "uq_HmOMnz",
+                "type": "FrameNode",
+                "appearEffect": {
+                  "trigger": "onInView",
+                  "threshold": 0.15,
+                  "replay": true,
+                  "enter": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0.1s",
+                      "stagger": "0s"
+                    }
+                  },
+                  "exit": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0.1s",
+                      "stagger": "0s"
+                    }
+                  }
+                },
+                "gap": "24px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "cxpDngqqp",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "GkSRRibNx",
+                        "type": "FrameNode",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "zWhzaFSMD",
+                        "type": "RichTextNode",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Sobre a Castro Assessoria",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:zWhzaFSMD:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:zWhzaFSMD:0:0",
+                                "type": "TextRun",
+                                "text": "Sobre a Castro Assessoria",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "Jnai4Bh3J",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Acreditamos que negócios melhores começam com decisões melhores.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:Jnai4Bh3J:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:Jnai4Bh3J:0:0",
+                            "type": "TextRun",
+                            "text": "Acreditamos que negócios melhores começam com ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:Jnai4Bh3J:0:1",
+                            "type": "TextRun",
+                            "text": "decisões melhores.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "LESYeQu6H",
+                    "type": "RichTextNode",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "height": "auto",
+                    "maxWidth": "480px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "A Castro Assessoria é uma consultoria empresarial independente que ajuda organizações ambiciosas a navegar mudanças, destravar crescimento e construir negócios mais fortes.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "line",
+                      "delay": "0.08s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:LESYeQu6H:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "mHpl3Y__X",
+                        "children": [
+                          {
+                            "id": "v:LESYeQu6H:0:0",
+                            "type": "TextRun",
+                            "text": "A Castro Assessoria é uma consultoria empresarial independente que ajuda organizações ambiciosas a navegar mudanças, destravar crescimento e construir negócios mais fortes.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "wt5ozsReS",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Mais Sobre a Castro Assessoria",
+                    "$control__mLChxkvv0": "/about"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aUJduosaLJh8Cl9wnK",
+    "type": "FrameNode",
+    "name": "About",
+    "$originalId": "Jh8Cl9wnK",
+    "$replicaId": "aUJduosaL",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "88px 32px 88px 32px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "aUJduosaLZwJ7IRze1",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "ZwJ7IRze1",
+        "$replicaId": "aUJduosaL",
+        "gap": "56px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "aUJduosaLrM2A0iiQ6",
+            "type": "FrameNode",
+            "$originalId": "rM2A0iiQ6",
+            "$replicaId": "aUJduosaL",
+            "gap": "32px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "horizontal",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "aUJduosaLu4kdJYml3",
+                "type": "FrameNode",
+                "name": "Image",
+                "$originalId": "u4kdJYml3",
+                "$replicaId": "aUJduosaL",
+                "appearEffect": {
+                  "trigger": "onInView",
+                  "threshold": 0.15,
+                  "replay": true,
+                  "enter": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0s",
+                      "stagger": "0s"
+                    }
+                  },
+                  "exit": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0s",
+                      "stagger": "0s"
+                    }
+                  }
+                },
+                "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+                "height": "420px",
+                "overflow": "clip",
+                "position": "relative",
+                "radius": "24px",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLrspGpx1iy",
+                    "type": "FrameNode",
+                    "name": "Photo",
+                    "$originalId": "rspGpx1iy",
+                    "$replicaId": "aUJduosaL",
+                    "fill": "data:framer/asset-reference,castro-assessoria.webp?width=1363&height=2048",
+                    "fillImagePositionY": "15%",
+                    "height": "100%",
+                    "styleTransformEffect": {
+                      "trigger": "onInView",
+                      "viewport": "start",
+                      "sections": [
+                        {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1.1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        },
+                        {
+                          "opacity": 1,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        }
+                      ]
+                    },
+                    "width": "100%"
+                  }
+                ]
+              },
+              {
+                "id": "aUJduosaLuq_HmOMnz",
+                "type": "FrameNode",
+                "$originalId": "uq_HmOMnz",
+                "$replicaId": "aUJduosaL",
+                "appearEffect": {
+                  "trigger": "onInView",
+                  "threshold": 0.15,
+                  "replay": true,
+                  "enter": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0.1s",
+                      "stagger": "0s"
+                    }
+                  },
+                  "exit": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0.1s",
+                      "stagger": "0s"
+                    }
+                  }
+                },
+                "gap": "24px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "aUJduosaLcxpDngqqp",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "cxpDngqqp",
+                    "$replicaId": "aUJduosaL",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "aUJduosaLGkSRRibNx",
+                        "type": "FrameNode",
+                        "$originalId": "GkSRRibNx",
+                        "$replicaId": "aUJduosaL",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "aUJduosaLzWhzaFSMD",
+                        "type": "RichTextNode",
+                        "$originalId": "zWhzaFSMD",
+                        "$replicaId": "aUJduosaL",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Sobre a Castro Assessoria",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLzWhzaFSMD:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:aUJduosaLzWhzaFSMD:0:0",
+                                "type": "TextRun",
+                                "text": "Sobre a Castro Assessoria",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLJnai4Bh3J",
+                    "type": "RichTextNode",
+                    "$originalId": "Jnai4Bh3J",
+                    "$replicaId": "aUJduosaL",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Acreditamos que negócios melhores começam com decisões melhores.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLJnai4Bh3J:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLJnai4Bh3J:0:0",
+                            "type": "TextRun",
+                            "text": "Acreditamos que negócios melhores começam com ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:aUJduosaLJnai4Bh3J:0:1",
+                            "type": "TextRun",
+                            "text": "decisões melhores.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLLESYeQu6H",
+                    "type": "RichTextNode",
+                    "$originalId": "LESYeQu6H",
+                    "$replicaId": "aUJduosaL",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "height": "auto",
+                    "maxWidth": "480px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "A Castro Assessoria é uma consultoria empresarial independente que ajuda organizações ambiciosas a navegar mudanças, destravar crescimento e construir negócios mais fortes.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "line",
+                      "delay": "0.08s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:aUJduosaLLESYeQu6H:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "mHpl3Y__X",
+                        "children": [
+                          {
+                            "id": "v:aUJduosaLLESYeQu6H:0:0",
+                            "type": "TextRun",
+                            "text": "A Castro Assessoria é uma consultoria empresarial independente que ajuda organizações ambiciosas a navegar mudanças, destravar crescimento e construir negócios mais fortes.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aUJduosaLwt5ozsReS",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "wt5ozsReS",
+                    "$replicaId": "aUJduosaL",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Mais Sobre a Castro Assessoria",
+                    "$control__mLChxkvv0": "/about"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VFRN02zstJh8Cl9wnK",
+    "type": "FrameNode",
+    "name": "About",
+    "$originalId": "Jh8Cl9wnK",
+    "$replicaId": "VFRN02zst",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "64px 20px 64px 20px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "VFRN02zstZwJ7IRze1",
+        "type": "FrameNode",
+        "name": "Container",
+        "$originalId": "ZwJ7IRze1",
+        "$replicaId": "VFRN02zst",
+        "gap": "36px",
+        "height": "auto",
+        "layout": "stack",
+        "maxWidth": "1280px",
+        "padding": "0px",
+        "position": "relative",
+        "stackAlignment": "start",
+        "stackDirection": "vertical",
+        "stackDistribution": "start",
+        "stackWrapEnabled": false,
+        "width": "1fr",
+        "children": [
+          {
+            "id": "VFRN02zstrM2A0iiQ6",
+            "type": "FrameNode",
+            "$originalId": "rM2A0iiQ6",
+            "$replicaId": "VFRN02zst",
+            "gap": "32px",
+            "height": "auto",
+            "layout": "stack",
+            "name": null,
+            "padding": "0px",
+            "position": "relative",
+            "stackAlignment": "center",
+            "stackDirection": "vertical",
+            "stackDistribution": "start",
+            "stackWrapEnabled": false,
+            "width": "1fr",
+            "children": [
+              {
+                "id": "VFRN02zstu4kdJYml3",
+                "type": "FrameNode",
+                "name": "Image",
+                "$originalId": "u4kdJYml3",
+                "$replicaId": "VFRN02zst",
+                "appearEffect": {
+                  "trigger": "onInView",
+                  "threshold": 0.15,
+                  "replay": true,
+                  "enter": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0s",
+                      "stagger": "0s"
+                    }
+                  },
+                  "exit": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0s",
+                      "stagger": "0s"
+                    }
+                  }
+                },
+                "fill": "var(--token-575f95b7-05c2-4ba2-a553-97e773d848b7)",
+                "height": "300px",
+                "overflow": "clip",
+                "position": "relative",
+                "radius": "18px",
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstrspGpx1iy",
+                    "type": "FrameNode",
+                    "name": "Photo",
+                    "$originalId": "rspGpx1iy",
+                    "$replicaId": "VFRN02zst",
+                    "fill": "data:framer/asset-reference,castro-assessoria.webp?width=1363&height=2048",
+                    "fillImagePositionY": "15%",
+                    "height": "100%",
+                    "styleTransformEffect": {
+                      "trigger": "onInView",
+                      "viewport": "start",
+                      "sections": [
+                        {
+                          "opacity": 0,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1.1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        },
+                        {
+                          "opacity": 1,
+                          "x": "0px",
+                          "y": "0px",
+                          "scale": 1,
+                          "rotate": "0deg",
+                          "skewX": "0deg",
+                          "skewY": "0deg"
+                        }
+                      ]
+                    },
+                    "width": "100%"
+                  }
+                ]
+              },
+              {
+                "id": "VFRN02zstuq_HmOMnz",
+                "type": "FrameNode",
+                "$originalId": "uq_HmOMnz",
+                "$replicaId": "VFRN02zst",
+                "appearEffect": {
+                  "trigger": "onInView",
+                  "threshold": 0.15,
+                  "replay": true,
+                  "enter": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0.1s",
+                      "stagger": "0s"
+                    }
+                  },
+                  "exit": {
+                    "opacity": 0,
+                    "x": 0,
+                    "y": 24,
+                    "scale": 1,
+                    "rotate": 0,
+                    "rotateX": 0,
+                    "rotateY": 0,
+                    "skewX": 0,
+                    "skewY": 0,
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.2,
+                        0.8,
+                        0.2,
+                        1
+                      ],
+                      "duration": "0.8s",
+                      "delay": "0.1s",
+                      "stagger": "0s"
+                    }
+                  }
+                },
+                "gap": "24px",
+                "height": "auto",
+                "layout": "stack",
+                "name": null,
+                "padding": "0px",
+                "position": "relative",
+                "stackAlignment": "start",
+                "stackDirection": "vertical",
+                "stackDistribution": "start",
+                "stackWrapEnabled": false,
+                "width": "1fr",
+                "children": [
+                  {
+                    "id": "VFRN02zstcxpDngqqp",
+                    "type": "FrameNode",
+                    "name": "Eyebrow",
+                    "$originalId": "cxpDngqqp",
+                    "$replicaId": "VFRN02zst",
+                    "gap": "8px",
+                    "height": "auto",
+                    "layout": "stack",
+                    "padding": "0px",
+                    "position": "relative",
+                    "stackAlignment": "center",
+                    "stackDirection": "horizontal",
+                    "stackDistribution": "start",
+                    "stackWrapEnabled": false,
+                    "width": "auto",
+                    "children": [
+                      {
+                        "id": "VFRN02zstGkSRRibNx",
+                        "type": "FrameNode",
+                        "$originalId": "GkSRRibNx",
+                        "$replicaId": "VFRN02zst",
+                        "fill": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "height": "6px",
+                        "name": null,
+                        "position": "relative",
+                        "radius": "3px",
+                        "width": "6px"
+                      },
+                      {
+                        "id": "VFRN02zstzWhzaFSMD",
+                        "type": "RichTextNode",
+                        "$originalId": "zWhzaFSMD",
+                        "$replicaId": "VFRN02zst",
+                        "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                        "textStylePreset": "MilSWiIqT",
+                        "height": "auto",
+                        "name": null,
+                        "position": "relative",
+                        "tag": "p",
+                        "text": "Sobre a Castro Assessoria",
+                        "width": "auto",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstzWhzaFSMD:0",
+                            "type": "TextBlock",
+                            "tag": "p",
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textStylePreset": "MilSWiIqT",
+                            "children": [
+                              {
+                                "id": "v:VFRN02zstzWhzaFSMD:0:0",
+                                "type": "TextRun",
+                                "text": "Sobre a Castro Assessoria",
+                                "bold": false,
+                                "italic": false,
+                                "inlineCode": false,
+                                "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstJnai4Bh3J",
+                    "type": "RichTextNode",
+                    "$originalId": "Jnai4Bh3J",
+                    "$replicaId": "VFRN02zst",
+                    "textAlignment": "start",
+                    "textStylePreset": "pH2qTmRkI",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "h2",
+                    "text": "Acreditamos que negócios melhores começam com decisões melhores.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "word",
+                      "delay": "0.04s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstJnai4Bh3J:0",
+                        "type": "TextBlock",
+                        "tag": "h2",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)",
+                        "textStylePreset": "pH2qTmRkI",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstJnai4Bh3J:0:0",
+                            "type": "TextRun",
+                            "text": "Acreditamos que negócios melhores começam com ",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-9abf9513-018c-4dd9-85e6-c9203690f4fa)"
+                          },
+                          {
+                            "id": "v:VFRN02zstJnai4Bh3J:0:1",
+                            "type": "TextRun",
+                            "text": "decisões melhores.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-56f34ea9-7afc-436a-bd25-3b147676eccb)",
+                            "textBackgroundColor": "var(--token-6e7152f9-1c86-4ad1-bf85-522dfe4660d1)",
+                            "textBackgroundRadius": "6px",
+                            "textBackgroundPadding": "0px 5px 0px 5px"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstLESYeQu6H",
+                    "type": "RichTextNode",
+                    "$originalId": "LESYeQu6H",
+                    "$replicaId": "VFRN02zst",
+                    "textAlignment": "start",
+                    "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                    "textStylePreset": "mHpl3Y__X",
+                    "height": "auto",
+                    "maxWidth": "480px",
+                    "name": null,
+                    "position": "relative",
+                    "tag": "p",
+                    "text": "A Castro Assessoria é uma consultoria empresarial independente que ajuda organizações ambiciosas a navegar mudanças, destravar crescimento e construir negócios mais fortes.",
+                    "textEffect": {
+                      "threshold": 0.2,
+                      "trigger": "onInView",
+                      "tokenization": "line",
+                      "delay": "0.08s",
+                      "style": {
+                        "opacity": 0,
+                        "x": "0px",
+                        "y": "18px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "blur": "6px",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.2,
+                            0.8,
+                            0.2,
+                            1
+                          ],
+                          "duration": "0.7s",
+                          "delay": "0.05s"
+                        }
+                      }
+                    },
+                    "width": "1fr",
+                    "children": [
+                      {
+                        "id": "v:VFRN02zstLESYeQu6H:0",
+                        "type": "TextBlock",
+                        "tag": "p",
+                        "textAlignment": "start",
+                        "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)",
+                        "textStylePreset": "mHpl3Y__X",
+                        "children": [
+                          {
+                            "id": "v:VFRN02zstLESYeQu6H:0:0",
+                            "type": "TextRun",
+                            "text": "A Castro Assessoria é uma consultoria empresarial independente que ajuda organizações ambiciosas a navegar mudanças, destravar crescimento e construir negócios mais fortes.",
+                            "bold": false,
+                            "italic": false,
+                            "inlineCode": false,
+                            "textColor": "var(--token-a9e5e742-b398-44ef-b341-0b8545303418)"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "VFRN02zstwt5ozsReS",
+                    "type": "ComponentInstanceNode",
+                    "$componentDisplayName": "Button",
+                    "$originalId": "wt5ozsReS",
+                    "$replicaId": "VFRN02zst",
+                    "paginationVariants": null,
+                    "component": "zQFLIJJh9",
+                    "height": "auto",
+                    "name": null,
+                    "position": "relative",
+                    "width": "auto",
+                    "$control__variant": "h9wYzz5lo",
+                    "$control__bNkEyTSCI": "Mais Sobre a Castro Assessoria",
+                    "$control__mLChxkvv0": "/about"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "amPB6eL8I",
+    "type": "FrameNode",
+    "name": "Image",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "8px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "sbnwKgORP",
+        "type": "FrameNode",
+        "name": "Photo",
+        "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.15,
+          "replay": true,
+          "enter": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          },
+          "exit": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          }
+        },
+        "fill": "data:framer/asset-reference,fuuG8yLxi4DiZkwNnbKi5ZDxLPA.jpg?originalFilename=photo-1573879034406-75858991ba97%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+        "height": "560px",
+        "maxWidth": "1424px",
+        "overflow": "clip",
+        "position": "relative",
+        "radius": "24px",
+        "width": "1fr",
+        "children": [
+          {
+            "id": "twdabta5X",
+            "type": "FrameNode",
+            "name": "Image",
+            "fill": "data:framer/asset-reference,fuuG8yLxi4DiZkwNnbKi5ZDxLPA.jpg?originalFilename=photo-1573879034406-75858991ba97%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+            "height": "100%",
+            "styleTransformEffect": {
+              "trigger": "onInView",
+              "viewport": "start",
+              "sections": [
+                {
+                  "opacity": 0,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1.1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                },
+                {
+                  "opacity": 1,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                }
+              ]
+            },
+            "width": "100%"
+          }
+        ]
+      }
+    ],
+    "visible": false
+  },
+  {
+    "id": "WzOd6l8yIamPB6eL8I",
+    "type": "FrameNode",
+    "name": "Image",
+    "$originalId": "amPB6eL8I",
+    "$replicaId": "WzOd6l8yI",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "8px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "WzOd6l8yIsbnwKgORP",
+        "type": "FrameNode",
+        "name": "Photo",
+        "$originalId": "sbnwKgORP",
+        "$replicaId": "WzOd6l8yI",
+        "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.15,
+          "replay": true,
+          "enter": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          },
+          "exit": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          }
+        },
+        "fill": "data:framer/asset-reference,fuuG8yLxi4DiZkwNnbKi5ZDxLPA.jpg?originalFilename=photo-1573879034406-75858991ba97%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+        "height": "420px",
+        "maxWidth": "1424px",
+        "overflow": "clip",
+        "position": "relative",
+        "radius": "24px",
+        "width": "1fr",
+        "children": [
+          {
+            "id": "WzOd6l8yItwdabta5X",
+            "type": "FrameNode",
+            "name": "Image",
+            "$originalId": "twdabta5X",
+            "$replicaId": "WzOd6l8yI",
+            "fill": "data:framer/asset-reference,fuuG8yLxi4DiZkwNnbKi5ZDxLPA.jpg?originalFilename=photo-1573879034406-75858991ba97%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+            "height": "100%",
+            "styleTransformEffect": {
+              "trigger": "onInView",
+              "viewport": "start",
+              "sections": [
+                {
+                  "opacity": 0,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1.1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                },
+                {
+                  "opacity": 1,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                }
+              ]
+            },
+            "width": "100%"
+          }
+        ]
+      }
+    ],
+    "visible": false
+  },
+  {
+    "id": "Uj8YRuk9YamPB6eL8I",
+    "type": "FrameNode",
+    "name": "Image",
+    "$originalId": "amPB6eL8I",
+    "$replicaId": "Uj8YRuk9Y",
+    "gap": "0px",
+    "height": "auto",
+    "htmlTag": "section",
+    "layout": "stack",
+    "padding": "8px 8px 0px 8px",
+    "position": "relative",
+    "stackAlignment": "center",
+    "stackDirection": "vertical",
+    "stackDistribution": "start",
+    "stackWrapEnabled": false,
+    "width": "1fr",
+    "children": [
+      {
+        "id": "Uj8YRuk9YsbnwKgORP",
+        "type": "FrameNode",
+        "name": "Photo",
+        "$originalId": "sbnwKgORP",
+        "$replicaId": "Uj8YRuk9Y",
+        "appearEffect": {
+          "trigger": "onInView",
+          "threshold": 0.15,
+          "replay": true,
+          "enter": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          },
+          "exit": {
+            "opacity": 0,
+            "x": 0,
+            "y": 24,
+            "scale": 1,
+            "rotate": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "skewX": 0,
+            "skewY": 0,
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.2,
+                0.8,
+                0.2,
+                1
+              ],
+              "duration": "0.8s",
+              "delay": "0s",
+              "stagger": "0s"
+            }
+          }
+        },
+        "fill": "data:framer/asset-reference,fuuG8yLxi4DiZkwNnbKi5ZDxLPA.jpg?originalFilename=photo-1573879034406-75858991ba97%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+        "height": "280px",
+        "maxWidth": "1424px",
+        "overflow": "clip",
+        "position": "relative",
+        "radius": "18px",
+        "width": "1fr",
+        "children": [
+          {
+            "id": "Uj8YRuk9Ytwdabta5X",
+            "type": "FrameNode",
+            "name": "Image",
+            "$originalId": "twdabta5X",
+            "$replicaId": "Uj8YRuk9Y",
+            "fill": "data:framer/asset-reference,fuuG8yLxi4DiZkwNnbKi5ZDxLPA.jpg?originalFilename=photo-1573879034406-75858991ba97%3Fcrop%3Dentropy%26cs%3Dsrgb%26fm%3Djpg%26ixlib%3Drb-4.1.jpg&width=1600&height=1067",
+            "height": "100%",
+            "styleTransformEffect": {
+              "trigger": "onInView",
+              "viewport": "start",
+              "sections": [
+                {
+                  "opacity": 0,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1.1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                },
+                {
+                  "opacity": 1,
+                  "x": "0px",
+                  "y": "0px",
+                  "scale": 1,
+                  "rotate": "0deg",
+                  "skewX": "0deg",
+                  "skewY": "0deg"
+                }
+              ]
+            },
+            "width": "100%"
+          }
+        ]
+      }
+    ],
+    "visible": false
+  }
+]
